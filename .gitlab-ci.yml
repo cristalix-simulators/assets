@@ -1,0 +1,38 @@
+image: python:3.11-slim
+
+stages:
+  - build
+  - deploy
+
+build_resourcepack:
+  stage: build
+  script:
+    - python builder.py --output-dir build/resourcepack --output-name sha1hex
+  artifacts:
+    name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
+    paths:
+      - build/resourcepack/*.zip
+    expire_in: 7 days
+
+deploy_resourcepack:
+  stage: deploy
+  needs:
+    - job: build_resourcepack
+      artifacts: true
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends openssh-client
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - printf '%s' "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/deploy_key
+    - chmod 600 ~/.ssh/deploy_key
+  script:
+    - PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' | head -n 1)"
+    - test -n "$PACK_SOURCE"
+    - PACK_NAME="$(basename "$PACK_SOURCE")"
+    - |
+      sftp -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" <<EOF
+      put "$PACK_SOURCE" "$DEPLOY_PATH/$PACK_NAME"
+      EOF
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
