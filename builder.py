@@ -146,7 +146,9 @@ class PackBuilder:
         in_minecraft_dir = self.config.input_dir / "assets" / "minecraft"
         if not in_minecraft_dir.exists():
             raise FileNotFoundError(
-                f"assets/minecraft directory was not found: {in_minecraft_dir}"
+                f"assets/minecraft directory was not found: {in_minecraft_dir}. "
+                "Make sure resourcepack/assets is committed and the configured input_dir "
+                "points to the resource pack root."
             )
 
         self.config.output_zip.parent.mkdir(parents=True, exist_ok=True)
