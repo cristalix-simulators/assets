@@ -4,6 +4,19 @@ stages:
   - build
   - deploy
 
+variables:
+  STORAGE_SOURCE_DIR: "storage"
+  STORAGE_REMOTE_PATH: ""
+
+.ssh_setup:
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends openssh-client rsync
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - printf '%s' "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/deploy_key
+    - chmod 600 ~/.ssh/deploy_key
+
 build_resourcepack:
   stage: build
   script:
@@ -16,16 +29,10 @@ build_resourcepack:
 
 deploy_resourcepack:
   stage: deploy
+  extends: .ssh_setup
   needs:
     - job: build_resourcepack
       artifacts: true
-  before_script:
-    - apt-get update
-    - apt-get install -y --no-install-recommends openssh-client
-    - mkdir -p ~/.ssh
-    - chmod 700 ~/.ssh
-    - printf '%s' "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/deploy_key
-    - chmod 600 ~/.ssh/deploy_key
   script:
     - PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' | head -n 1)"
     - test -n "$PACK_SOURCE"
@@ -34,5 +41,17 @@ deploy_resourcepack:
       sftp -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" <<EOF
       put "$PACK_SOURCE" "$DEPLOY_PATH/$PACK_NAME"
       EOF
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+
+deploy_storage:
+  stage: deploy
+  extends: .ssh_setup
+  script:
+    - test -d "$STORAGE_SOURCE_DIR"
+    - test -n "$STORAGE_REMOTE_PATH"
+    - REMOTE_STORAGE_PATH="${STORAGE_REMOTE_PATH%/}"
+    - ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$REMOTE_STORAGE_PATH'"
+    - rsync -az -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key" "$STORAGE_SOURCE_DIR/" "$DEPLOY_USER@$DEPLOY_HOST:$REMOTE_STORAGE_PATH/"
   rules:
     - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
