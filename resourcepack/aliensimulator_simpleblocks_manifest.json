@@ -1,6 +1,6 @@
 {
   "start_id": 7400,
-  "count": 74,
+  "count": 63,
   "blocks": [
     {
       "id": 7400,
@@ -442,84 +442,6 @@
       "model": "assets/minecraft/bedrock/incubator/incubator.model",
       "java_model": "assets/minecraft/models/block/simple_block_7462.json",
       "texture": "assets/minecraft/textures/blocks/simple_block_7462.png"
-    },
-    {
-      "id": 7463,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7463.json",
-      "model": "assets/minecraft/bedrock/portal/portal1.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7463.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7463.png"
-    },
-    {
-      "id": 7464,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7464.json",
-      "model": "assets/minecraft/bedrock/portal/portal2.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7464.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7464.png"
-    },
-    {
-      "id": 7465,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7465.json",
-      "model": "assets/minecraft/bedrock/portal/portal3.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7465.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7465.png"
-    },
-    {
-      "id": 7466,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7466.json",
-      "model": "assets/minecraft/bedrock/portal/portal4.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7466.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7466.png"
-    },
-    {
-      "id": 7467,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7467.json",
-      "model": "assets/minecraft/bedrock/portal/portal5.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7467.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7467.png"
-    },
-    {
-      "id": 7468,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7468.json",
-      "model": "assets/minecraft/bedrock/portal/portal6.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7468.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7468.png"
-    },
-    {
-      "id": 7469,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7469.json",
-      "model": "assets/minecraft/bedrock/portal/portal7.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7469.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7469.png"
-    },
-    {
-      "id": 7470,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7470.json",
-      "model": "assets/minecraft/bedrock/portal/portal8.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7470.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7470.png"
-    },
-    {
-      "id": 7471,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7471.json",
-      "model": "assets/minecraft/bedrock/portal/portal9.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7471.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7471.png"
-    },
-    {
-      "id": 7472,
-      "blockstate": "assets/minecraft/blockstates/simple_block_7472.json",
-      "model": "assets/minecraft/bedrock/portal/portal10.model",
-      "java_model": "assets/minecraft/models/block/simple_block_7472.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7472.png"
-    },
-    {
-      "id": 6741,
-      "blockstate": "assets/minecraft/blockstates/simple_block_6741.json",
-      "model": "assets/minecraft/bedrock/portal/portal1.model",
-      "java_model": "assets/minecraft/models/block/simple_block_6741.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_6741.png",
-      "override": true
     }
   ]
 }
