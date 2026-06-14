@@ -342,7 +342,11 @@ class PackBuilder:
                 shutil.copy2(src, dst)
 
     def _copy_root_pack_files(self, temp_dir: Path) -> None:
-        for extra in ("pack.mcmeta", "pack.png"):
+        for extra in (
+            "pack.mcmeta",
+            "pack.png",
+            "aliensimulator_simpleblocks_manifest.json",
+        ):
             src = self.config.input_dir / extra
             if src.exists():
                 shutil.copy2(src, temp_dir / extra)

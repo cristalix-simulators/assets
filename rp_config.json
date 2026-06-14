@@ -7,7 +7,7 @@
   },
   "paths": {
     "input_dir": "resourcepack",
-    "output_dir": "build/resourcepack"
+    "output_dir": "C:/Users/zbodn/.cristalix/updates/Minigames-staging-java21/resourcepacks"
   },
   "exact_types": {
     "wood": "CLAY_BALL",

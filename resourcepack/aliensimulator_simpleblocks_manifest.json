@@ -1,0 +1,525 @@
+{
+  "start_id": 7400,
+  "count": 74,
+  "blocks": [
+    {
+      "id": 7400,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7400.json",
+      "model": "assets/minecraft/bedrock/alien/alien1.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7400.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7400.png"
+    },
+    {
+      "id": 7401,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7401.json",
+      "model": "assets/minecraft/bedrock/alien/alien2.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7401.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7401.png"
+    },
+    {
+      "id": 7402,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7402.json",
+      "model": "assets/minecraft/bedrock/alien/alien3.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7402.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7402.png"
+    },
+    {
+      "id": 7403,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7403.json",
+      "model": "assets/minecraft/bedrock/alien/alien4.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7403.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7403.png"
+    },
+    {
+      "id": 7404,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7404.json",
+      "model": "assets/minecraft/bedrock/alien/alien5.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7404.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7404.png"
+    },
+    {
+      "id": 7405,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7405.json",
+      "model": "assets/minecraft/bedrock/alien/alien6.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7405.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7405.png"
+    },
+    {
+      "id": 7406,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7406.json",
+      "model": "assets/minecraft/bedrock/alien/alien7.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7406.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7406.png"
+    },
+    {
+      "id": 7407,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7407.json",
+      "model": "assets/minecraft/bedrock/alien/alien8.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7407.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7407.png"
+    },
+    {
+      "id": 7408,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7408.json",
+      "model": "assets/minecraft/bedrock/alien/alien9.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7408.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7408.png"
+    },
+    {
+      "id": 7409,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7409.json",
+      "model": "assets/minecraft/bedrock/alien/alien10.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7409.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7409.png"
+    },
+    {
+      "id": 7410,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7410.json",
+      "model": "assets/minecraft/bedrock/alien/alien11.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7410.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7410.png"
+    },
+    {
+      "id": 7411,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7411.json",
+      "model": "assets/minecraft/bedrock/alien/alien12.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7411.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7411.png"
+    },
+    {
+      "id": 7412,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7412.json",
+      "model": "assets/minecraft/bedrock/alien/alien13.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7412.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7412.png"
+    },
+    {
+      "id": 7413,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7413.json",
+      "model": "assets/minecraft/bedrock/alien/alien14.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7413.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7413.png"
+    },
+    {
+      "id": 7414,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7414.json",
+      "model": "assets/minecraft/bedrock/alien/alien15.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7414.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7414.png"
+    },
+    {
+      "id": 7415,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7415.json",
+      "model": "assets/minecraft/bedrock/alien/alien16.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7415.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7415.png"
+    },
+    {
+      "id": 7416,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7416.json",
+      "model": "assets/minecraft/bedrock/alien/alien17.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7416.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7416.png"
+    },
+    {
+      "id": 7417,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7417.json",
+      "model": "assets/minecraft/bedrock/alien/alien18.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7417.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7417.png"
+    },
+    {
+      "id": 7418,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7418.json",
+      "model": "assets/minecraft/bedrock/alien/alien19.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7418.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7418.png"
+    },
+    {
+      "id": 7419,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7419.json",
+      "model": "assets/minecraft/bedrock/alien/alien20.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7419.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7419.png"
+    },
+    {
+      "id": 7420,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7420.json",
+      "model": "assets/minecraft/bedrock/alien/alien21.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7420.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7420.png"
+    },
+    {
+      "id": 7421,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7421.json",
+      "model": "assets/minecraft/bedrock/alien/alien22.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7421.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7421.png"
+    },
+    {
+      "id": 7422,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7422.json",
+      "model": "assets/minecraft/bedrock/alien/alien23.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7422.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7422.png"
+    },
+    {
+      "id": 7423,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7423.json",
+      "model": "assets/minecraft/bedrock/alien/alien24.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7423.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7423.png"
+    },
+    {
+      "id": 7424,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7424.json",
+      "model": "assets/minecraft/bedrock/alien/alien25.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7424.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7424.png"
+    },
+    {
+      "id": 7425,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7425.json",
+      "model": "assets/minecraft/bedrock/alien/alien26.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7425.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7425.png"
+    },
+    {
+      "id": 7426,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7426.json",
+      "model": "assets/minecraft/bedrock/alien/alien27.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7426.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7426.png"
+    },
+    {
+      "id": 7427,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7427.json",
+      "model": "assets/minecraft/bedrock/alien/alien28.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7427.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7427.png"
+    },
+    {
+      "id": 7428,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7428.json",
+      "model": "assets/minecraft/bedrock/alien/alien29.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7428.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7428.png"
+    },
+    {
+      "id": 7429,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7429.json",
+      "model": "assets/minecraft/bedrock/alien/alien30.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7429.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7429.png"
+    },
+    {
+      "id": 7430,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7430.json",
+      "model": "assets/minecraft/bedrock/alien/alien31.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7430.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7430.png"
+    },
+    {
+      "id": 7431,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7431.json",
+      "model": "assets/minecraft/bedrock/alien/alien32.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7431.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7431.png"
+    },
+    {
+      "id": 7432,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7432.json",
+      "model": "assets/minecraft/bedrock/alien/alien33.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7432.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7432.png"
+    },
+    {
+      "id": 7433,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7433.json",
+      "model": "assets/minecraft/bedrock/alien/alien34.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7433.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7433.png"
+    },
+    {
+      "id": 7434,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7434.json",
+      "model": "assets/minecraft/bedrock/alien/alien35.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7434.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7434.png"
+    },
+    {
+      "id": 7435,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7435.json",
+      "model": "assets/minecraft/bedrock/alien/alien36.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7435.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7435.png"
+    },
+    {
+      "id": 7436,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7436.json",
+      "model": "assets/minecraft/bedrock/alien/alien37.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7436.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7436.png"
+    },
+    {
+      "id": 7437,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7437.json",
+      "model": "assets/minecraft/bedrock/alien/alien38.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7437.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7437.png"
+    },
+    {
+      "id": 7438,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7438.json",
+      "model": "assets/minecraft/bedrock/alien/alien39.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7438.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7438.png"
+    },
+    {
+      "id": 7439,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7439.json",
+      "model": "assets/minecraft/bedrock/alien/alien40.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7439.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7439.png"
+    },
+    {
+      "id": 7440,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7440.json",
+      "model": "assets/minecraft/bedrock/alien/alien41.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7440.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7440.png"
+    },
+    {
+      "id": 7441,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7441.json",
+      "model": "assets/minecraft/bedrock/alien/alien42.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7441.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7441.png"
+    },
+    {
+      "id": 7442,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7442.json",
+      "model": "assets/minecraft/bedrock/alien/alien43.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7442.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7442.png"
+    },
+    {
+      "id": 7443,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7443.json",
+      "model": "assets/minecraft/bedrock/alien/alien44.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7443.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7443.png"
+    },
+    {
+      "id": 7444,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7444.json",
+      "model": "assets/minecraft/bedrock/alien/alien45.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7444.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7444.png"
+    },
+    {
+      "id": 7445,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7445.json",
+      "model": "assets/minecraft/bedrock/alien/alien46.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7445.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7445.png"
+    },
+    {
+      "id": 7446,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7446.json",
+      "model": "assets/minecraft/bedrock/alien/alien47.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7446.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7446.png"
+    },
+    {
+      "id": 7447,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7447.json",
+      "model": "assets/minecraft/bedrock/alien/alien48.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7447.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7447.png"
+    },
+    {
+      "id": 7448,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7448.json",
+      "model": "assets/minecraft/bedrock/alien/alien49.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7448.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7448.png"
+    },
+    {
+      "id": 7449,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7449.json",
+      "model": "assets/minecraft/bedrock/alien/alien50.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7449.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7449.png"
+    },
+    {
+      "id": 7450,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7450.json",
+      "model": "assets/minecraft/bedrock/alien/alien51.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7450.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7450.png"
+    },
+    {
+      "id": 7451,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7451.json",
+      "model": "assets/minecraft/bedrock/alien/alien52.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7451.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7451.png"
+    },
+    {
+      "id": 7452,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7452.json",
+      "model": "assets/minecraft/bedrock/crystals/green_crystal.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7452.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7452.png"
+    },
+    {
+      "id": 7453,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7453.json",
+      "model": "assets/minecraft/bedrock/crystals/purple_crystal.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7453.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7453.png"
+    },
+    {
+      "id": 7454,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7454.json",
+      "model": "assets/minecraft/bedrock/crystals/red_crystal.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7454.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7454.png"
+    },
+    {
+      "id": 7455,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7455.json",
+      "model": "assets/minecraft/bedrock/crystals/white_crystal.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7455.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7455.png"
+    },
+    {
+      "id": 7456,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7456.json",
+      "model": "assets/minecraft/bedrock/crystals/yellow_crystal.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7456.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7456.png"
+    },
+    {
+      "id": 7457,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7457.json",
+      "model": "assets/minecraft/bedrock/egg/egg_common.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7457.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7457.png"
+    },
+    {
+      "id": 7458,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7458.json",
+      "model": "assets/minecraft/bedrock/egg/egg_epic.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7458.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7458.png"
+    },
+    {
+      "id": 7459,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7459.json",
+      "model": "assets/minecraft/bedrock/egg/egg_legendary.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7459.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7459.png"
+    },
+    {
+      "id": 7460,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7460.json",
+      "model": "assets/minecraft/bedrock/egg/egg_mythic.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7460.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7460.png"
+    },
+    {
+      "id": 7461,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7461.json",
+      "model": "assets/minecraft/bedrock/egg/egg_rare.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7461.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7461.png"
+    },
+    {
+      "id": 7462,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7462.json",
+      "model": "assets/minecraft/bedrock/incubator/incubator.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7462.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7462.png"
+    },
+    {
+      "id": 7463,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7463.json",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7463.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7463.png"
+    },
+    {
+      "id": 7464,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7464.json",
+      "model": "assets/minecraft/bedrock/portal/portal2.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7464.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7464.png"
+    },
+    {
+      "id": 7465,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7465.json",
+      "model": "assets/minecraft/bedrock/portal/portal3.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7465.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7465.png"
+    },
+    {
+      "id": 7466,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7466.json",
+      "model": "assets/minecraft/bedrock/portal/portal4.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7466.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7466.png"
+    },
+    {
+      "id": 7467,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7467.json",
+      "model": "assets/minecraft/bedrock/portal/portal5.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7467.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7467.png"
+    },
+    {
+      "id": 7468,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7468.json",
+      "model": "assets/minecraft/bedrock/portal/portal6.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7468.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7468.png"
+    },
+    {
+      "id": 7469,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7469.json",
+      "model": "assets/minecraft/bedrock/portal/portal7.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7469.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7469.png"
+    },
+    {
+      "id": 7470,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7470.json",
+      "model": "assets/minecraft/bedrock/portal/portal8.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7470.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7470.png"
+    },
+    {
+      "id": 7471,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7471.json",
+      "model": "assets/minecraft/bedrock/portal/portal9.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7471.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7471.png"
+    },
+    {
+      "id": 7472,
+      "blockstate": "assets/minecraft/blockstates/simple_block_7472.json",
+      "model": "assets/minecraft/bedrock/portal/portal10.model",
+      "java_model": "assets/minecraft/models/block/simple_block_7472.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_7472.png"
+    },
+    {
+      "id": 6741,
+      "blockstate": "assets/minecraft/blockstates/simple_block_6741.json",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "java_model": "assets/minecraft/models/block/simple_block_6741.json",
+      "texture": "assets/minecraft/textures/blocks/simple_block_6741.png",
+      "override": true
+    }
+  ]
+}
