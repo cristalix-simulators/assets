@@ -41,8 +41,6 @@ deploy_resourcepack:
       sftp -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" <<EOF
       put "$PACK_SOURCE" "$DEPLOY_PATH/$PACK_NAME"
       EOF
-  rules:
-    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
 
 deploy_storage:
   stage: deploy
@@ -53,5 +51,3 @@ deploy_storage:
     - REMOTE_STORAGE_PATH="${STORAGE_REMOTE_PATH%/}"
     - ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$REMOTE_STORAGE_PATH'"
     - rsync -az -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key" "$STORAGE_SOURCE_DIR/" "$DEPLOY_USER@$DEPLOY_HOST:$REMOTE_STORAGE_PATH/"
-  rules:
-    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
