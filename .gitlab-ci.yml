@@ -36,7 +36,7 @@ deploy_resourcepack:
     - PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' | head -n 1)"
     - test -n "$PACK_SOURCE"
     - PACK_NAME="$(basename "$PACK_SOURCE")"
-    - REMOTE_STORAGE_PATH="${$DEPLOY_PATH%/}/$CI_COMMIT_BRANCH/rp"
+    - REMOTE_STORAGE_PATH="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH/rp"
     - |
       sftp -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" <<EOF
       put "$PACK_SOURCE" "$REMOTE_STORAGE_PATH/$PACK_NAME"
@@ -48,6 +48,6 @@ deploy_storage:
   script:
     - test -d "$STORAGE_SOURCE_DIR"
     - test -n "$DEPLOY_PATH"
-    - REMOTE_STORAGE_PATH="${$DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+    - REMOTE_STORAGE_PATH="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
     - ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$REMOTE_STORAGE_PATH'"
     - rsync -az -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key" "$STORAGE_SOURCE_DIR/" "$DEPLOY_USER@$DEPLOY_HOST:$REMOTE_STORAGE_PATH/"
