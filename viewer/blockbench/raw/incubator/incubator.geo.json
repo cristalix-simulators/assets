@@ -1,0 +1,927 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.incubator",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "Base",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16,
+                0,
+                -8
+              ],
+              "size": [
+                32,
+                2,
+                16
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BackWall",
+          "parent": "Base",
+          "pivot": [
+            0,
+            16,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                2,
+                6
+              ],
+              "size": [
+                27,
+                14,
+                1
+              ],
+              "uv": [
+                60,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "InputTray2",
+          "parent": "BackWall",
+          "pivot": [
+            0,
+            13,
+            6
+          ],
+          "rotation": [
+            21.6,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                12,
+                1
+              ],
+              "size": [
+                27,
+                1,
+                5
+              ],
+              "uv": [
+                19,
+                40
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TopFrameBack",
+          "parent": "BackWall",
+          "pivot": [
+            0,
+            15.1,
+            6.93
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16,
+                14.1,
+                5.93
+              ],
+              "size": [
+                32,
+                2,
+                2
+              ],
+              "uv": [
+                19,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeftSideWall",
+          "parent": "Base",
+          "pivot": [
+            14.5,
+            2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13.5,
+                2,
+                -7.5
+              ],
+              "size": [
+                2,
+                14,
+                15
+              ],
+              "uv": [
+                0,
+                31
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GlassFrameLeft",
+          "parent": "LeftSideWall",
+          "pivot": [
+            14.51,
+            16,
+            -7.5
+          ],
+          "rotation": [
+            -1.8,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13.51,
+                2,
+                -7.5
+              ],
+              "size": [
+                1,
+                14,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrontGrindingWheel1",
+          "parent": "LeftSideWall",
+          "pivot": [
+            0,
+            7,
+            -2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                5.5,
+                -3.5
+              ],
+              "size": [
+                27,
+                3,
+                3
+              ],
+              "uv": [
+                34,
+                46
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrontGrindingWheel2",
+          "parent": "FrontGrindingWheel1",
+          "pivot": [
+            0,
+            7,
+            -2
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                5.5,
+                -3.5
+              ],
+              "size": [
+                27,
+                3,
+                3
+              ],
+              "uv": [
+                54,
+                83
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BackGrindingWheel1",
+          "parent": "LeftSideWall",
+          "pivot": [
+            0,
+            7,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                5.5,
+                1.5
+              ],
+              "size": [
+                27,
+                3,
+                3
+              ],
+              "uv": [
+                54,
+                77
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BackGrindingWheel2",
+          "parent": "BackGrindingWheel1",
+          "pivot": [
+            0,
+            7,
+            3
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                5.5,
+                1.5
+              ],
+              "size": [
+                27,
+                3,
+                3
+              ],
+              "uv": [
+                54,
+                71
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TopFrameLeft",
+          "parent": "LeftSideWall",
+          "pivot": [
+            14.5,
+            15.1,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13,
+                14.1,
+                -6
+              ],
+              "size": [
+                3,
+                2,
+                12
+              ],
+              "uv": [
+                91,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrameSupportLeft1",
+          "parent": "TopFrameLeft",
+          "pivot": [
+            15,
+            15.5,
+            -0.01
+          ],
+          "cubes": [
+            {
+              "origin": [
+                14.5,
+                15.5,
+                -8.01
+              ],
+              "size": [
+                1,
+                1,
+                16
+              ],
+              "uv": [
+                78,
+                47
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrameSupportLeft2",
+          "parent": "FrameSupportLeft1",
+          "pivot": [
+            14.86,
+            16.16,
+            7.49
+          ],
+          "rotation": [
+            -1,
+            0,
+            43.2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                14.36,
+                -3.84,
+                6.99
+              ],
+              "size": [
+                1,
+                20,
+                1
+              ],
+              "uv": [
+                116,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "RightSideWall",
+          "parent": "Base",
+          "pivot": [
+            -14.5,
+            2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -15.5,
+                2,
+                -7.5
+              ],
+              "size": [
+                2,
+                14,
+                15
+              ],
+              "uv": [
+                30,
+                81
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GlassFrameRight",
+          "parent": "RightSideWall",
+          "pivot": [
+            -14.51,
+            16,
+            -7.5
+          ],
+          "rotation": [
+            -1.8,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14.51,
+                2,
+                -7.5
+              ],
+              "size": [
+                1,
+                14,
+                1
+              ],
+              "uv": [
+                5,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HolographicScreen",
+          "parent": "GlassFrameRight",
+          "pivot": [
+            -12.5,
+            14.11036,
+            -7.14047
+          ],
+          "rotation": [
+            1.8,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16.5,
+                9.11036,
+                -8.14047
+              ],
+              "size": [
+                8,
+                5,
+                0
+              ],
+              "uv": [
+                0,
+                81
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ScreenFrame",
+          "parent": "RightSideWall",
+          "pivot": [
+            -12.5,
+            14.1,
+            -7.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16.5,
+                9.1,
+                -8.5
+              ],
+              "size": [
+                8,
+                5,
+                1
+              ],
+              "uv": [
+                97,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Guard",
+          "parent": "RightSideWall",
+          "pivot": [
+            0,
+            10.5,
+            -5.5
+          ],
+          "rotation": [
+            -45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                9,
+                -5.5
+              ],
+              "size": [
+                27,
+                3,
+                1
+              ],
+              "uv": [
+                34,
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TopFrameRight",
+          "parent": "RightSideWall",
+          "pivot": [
+            -14.5,
+            15.1,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16,
+                14.1,
+                -6
+              ],
+              "size": [
+                3,
+                2,
+                12
+              ],
+              "uv": [
+                97,
+                47
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrameSupportRight1",
+          "parent": "TopFrameRight",
+          "pivot": [
+            -15,
+            15.5,
+            -0.01
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -15.5,
+                15.5,
+                -8.01
+              ],
+              "size": [
+                1,
+                1,
+                16
+              ],
+              "uv": [
+                0,
+                103
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FrameSupportRight2",
+          "parent": "FrameSupportRight1",
+          "pivot": [
+            -14.86,
+            16.16,
+            7.49
+          ],
+          "rotation": [
+            -1,
+            0,
+            -43.2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -15.36,
+                -3.84,
+                6.99
+              ],
+              "size": [
+                1,
+                20,
+                1
+              ],
+              "uv": [
+                121,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TopFrameFront",
+          "parent": "Base",
+          "pivot": [
+            0,
+            15.1,
+            -7
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16,
+                14.1,
+                -8
+              ],
+              "size": [
+                32,
+                2,
+                2
+              ],
+              "uv": [
+                19,
+                111
+              ]
+            }
+          ]
+        },
+        {
+          "name": "InputTray1",
+          "parent": "TopFrameFront",
+          "pivot": [
+            0,
+            15.8,
+            -7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                14.8,
+                -7
+              ],
+              "size": [
+                27,
+                1,
+                10
+              ],
+              "uv": [
+                0,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OutputTrayBase",
+          "parent": "Base",
+          "pivot": [
+            0,
+            4.5,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                1.5,
+                3
+              ],
+              "size": [
+                27,
+                3,
+                3
+              ],
+              "uv": [
+                36,
+                116
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OutputTrayLeft1",
+          "parent": "OutputTrayBase",
+          "pivot": [
+            0,
+            4,
+            6.5
+          ],
+          "rotation": [
+            10.8,
+            7.2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.5,
+                3,
+                -6.5
+              ],
+              "size": [
+                18,
+                1,
+                12
+              ],
+              "uv": [
+                65,
+                90
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OutputTrayLeft2",
+          "parent": "OutputTrayLeft1",
+          "pivot": [
+            13,
+            4,
+            6.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13,
+                2.5,
+                -6
+              ],
+              "size": [
+                2,
+                2,
+                11
+              ],
+              "uv": [
+                0,
+                87
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OutputTrayRight1",
+          "parent": "OutputTrayBase",
+          "pivot": [
+            0,
+            4,
+            6.5
+          ],
+          "rotation": [
+            10.8,
+            -7.2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                3,
+                -6.5
+              ],
+              "size": [
+                18,
+                1,
+                12
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OutputTrayRight2",
+          "parent": "OutputTrayRight1",
+          "pivot": [
+            -13,
+            4,
+            6.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -15,
+                2.5,
+                -6
+              ],
+              "size": [
+                2,
+                2,
+                11
+              ],
+              "uv": [
+                80,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LidFrame",
+          "parent": "Base",
+          "pivot": [
+            0,
+            6,
+            -7.76
+          ],
+          "rotation": [
+            -1.8,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                5,
+                -7.76
+              ],
+              "size": [
+                28,
+                1,
+                2
+              ],
+              "uv": [
+                19,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lid",
+          "parent": "LidFrame",
+          "pivot": [
+            0,
+            5.01,
+            -7.67
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                2.01,
+                -7.67
+              ],
+              "size": [
+                27,
+                3,
+                1
+              ],
+              "uv": [
+                34,
+                56
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Glass",
+          "parent": "LidFrame",
+          "pivot": [
+            0,
+            14.01,
+            -7.65
+          ],
+          "rotation": [
+            1.8,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.5,
+                6.01,
+                -7.65
+              ],
+              "size": [
+                27,
+                8,
+                0
+              ],
+              "uv": [
+                0,
+                72
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

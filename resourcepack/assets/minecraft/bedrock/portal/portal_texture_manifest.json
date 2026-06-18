@@ -1,0 +1,54 @@
+{
+  "portals": [
+    {
+      "portal": "portal1.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture"
+    },
+    {
+      "portal": "portal2.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_2"
+    },
+    {
+      "portal": "portal3.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_3"
+    },
+    {
+      "portal": "portal4.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_4"
+    },
+    {
+      "portal": "portal5.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_5"
+    },
+    {
+      "portal": "portal6.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_6"
+    },
+    {
+      "portal": "portal7.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_7"
+    },
+    {
+      "portal": "portal8.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_8"
+    },
+    {
+      "portal": "portal9.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_9"
+    },
+    {
+      "portal": "portal10.model",
+      "model": "assets/minecraft/bedrock/portal/portal1.model",
+      "bedrock_texture": "texture_10"
+    }
+  ]
+}
