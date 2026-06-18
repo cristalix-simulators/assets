@@ -508,37 +508,47 @@
     {
       "id": 7457,
       "blockstate": "assets/minecraft/blockstates/simple_block_7457.json",
-      "model": "assets/minecraft/bedrock/egg/egg_common.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
       "java_model": "assets/minecraft/models/block/simple_block_7457.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7457.png"
+      "texture": "assets/minecraft/textures/blocks/simple_block_7457.png",
+      "bedrock_texture": "texture",
+      "egg_rarity": "common"
     },
     {
       "id": 7458,
       "blockstate": "assets/minecraft/blockstates/simple_block_7458.json",
-      "model": "assets/minecraft/bedrock/egg/egg_epic.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
       "java_model": "assets/minecraft/models/block/simple_block_7458.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7458.png"
+      "texture": "assets/minecraft/textures/blocks/simple_block_7458.png",
+      "bedrock_texture": "texture_epic",
+      "egg_rarity": "epic"
     },
     {
       "id": 7459,
       "blockstate": "assets/minecraft/blockstates/simple_block_7459.json",
-      "model": "assets/minecraft/bedrock/egg/egg_legendary.model",
+      "model": "assets/minecraft/bedrock/egg/egg2.model",
       "java_model": "assets/minecraft/models/block/simple_block_7459.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7459.png"
+      "texture": "assets/minecraft/textures/blocks/simple_block_7459.png",
+      "bedrock_texture": "texture",
+      "egg_rarity": "legendary"
     },
     {
       "id": 7460,
       "blockstate": "assets/minecraft/blockstates/simple_block_7460.json",
-      "model": "assets/minecraft/bedrock/egg/egg_mythic.model",
+      "model": "assets/minecraft/bedrock/egg/egg2.model",
       "java_model": "assets/minecraft/models/block/simple_block_7460.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7460.png"
+      "texture": "assets/minecraft/textures/blocks/simple_block_7460.png",
+      "bedrock_texture": "texture_mythic",
+      "egg_rarity": "mythic"
     },
     {
       "id": 7461,
       "blockstate": "assets/minecraft/blockstates/simple_block_7461.json",
-      "model": "assets/minecraft/bedrock/egg/egg_rare.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
       "java_model": "assets/minecraft/models/block/simple_block_7461.json",
-      "texture": "assets/minecraft/textures/blocks/simple_block_7461.png"
+      "texture": "assets/minecraft/textures/blocks/simple_block_7461.png",
+      "bedrock_texture": "texture_rare",
+      "egg_rarity": "rare"
     },
     {
       "id": 7462,
