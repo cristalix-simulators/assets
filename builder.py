@@ -162,6 +162,7 @@ class PackBuilder:
             self._process_cit(in_minecraft_dir, out_minecraft_dir)
             self._copy_model_files(in_minecraft_dir, out_minecraft_dir)
             self._copy_standard_minecraft_assets(in_minecraft_dir, out_minecraft_dir)
+            self._copy_extra_asset_namespaces(temp_dir)
             self._copy_root_pack_files(temp_dir)
             self._write_zip(temp_dir)
 
@@ -335,6 +336,23 @@ class PackBuilder:
             if src.is_dir() and src.name in excluded_dirs:
                 continue
 
+            if src.is_dir():
+                shutil.copytree(src, dst, dirs_exist_ok=True)
+            elif src.is_file():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst)
+
+    def _copy_extra_asset_namespaces(self, temp_dir: Path) -> None:
+        assets_dir = self.config.input_dir / "assets"
+        if not assets_dir.exists():
+            return
+
+        out_assets_dir = temp_dir / "assets"
+        for src in assets_dir.iterdir():
+            if src.name == "minecraft":
+                continue
+
+            dst = out_assets_dir / src.name
             if src.is_dir():
                 shutil.copytree(src, dst, dirs_exist_ok=True)
             elif src.is_file():
