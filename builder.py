@@ -207,6 +207,7 @@ class PackBuilder:
         entry = self.config.cit_entries.get(texture_name.lower(), {})
         raw_match_names = entry.get("match_names", [texture_name])
         raw_items = entry.get("items")
+        raw_nbt_key = entry.get("nbt_key")
 
         match_names = [
             str(match_name).strip()
@@ -230,6 +231,9 @@ class PackBuilder:
         variants = []
         for match_name in match_names:
             props = self.make_cit_base(match_name)
+            if raw_nbt_key:
+                nbt_value = props.pop(f"nbt.{self.config.nbt_key}")
+                props[f"nbt.{str(raw_nbt_key).strip()}"] = nbt_value
             if items_value:
                 props["matchItems"] = items_value
                 props["_textureItem"] = (

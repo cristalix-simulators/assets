@@ -84,6 +84,30 @@
     "corn_seeds": {
       "match_names": ["corn_seeds"],
       "items": "SEEDS"
+    },
+    "donate_pickaxe": {
+      "match_names": ["donate_pickaxe"],
+      "items": [
+        "IRON_PICKAXE",
+        "WOODEN_PICKAXE",
+        "STONE_PICKAXE",
+        "DIAMOND_PICKAXE",
+        "GOLDEN_PICKAXE",
+        "CLAY_BALL"
+      ],
+      "nbt_key": "sim_pickaxe"
+    },
+    "pickaxe": {
+      "match_names": ["pickaxe"],
+      "items": [
+        "IRON_PICKAXE",
+        "WOODEN_PICKAXE",
+        "STONE_PICKAXE",
+        "DIAMOND_PICKAXE",
+        "GOLDEN_PICKAXE",
+        "CLAY_BALL"
+      ],
+      "nbt_key": "sim_pickaxe"
     }
   }
 }
