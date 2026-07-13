@@ -4,565 +4,659 @@
     "blocks": [
         {
             "id": 6000,
-            "model": "assets/minecraft/bedrock/decorations/blue_chest.model",
+            "category": "decorations",
+            "name": "blue_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6000.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6000_1.png"
         },
         {
             "id": 6001,
-            "model": "assets/minecraft/bedrock/decorations/blue_open.model",
+            "category": "decorations",
+            "name": "blue_open",
             "java_model": "assets/minecraft/models/block/simple_block_6001.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6001_2.png"
         },
         {
             "id": 6002,
-            "model": "assets/minecraft/bedrock/decorations/green_chest.model",
+            "category": "decorations",
+            "name": "green_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6002.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6002_1.png"
         },
         {
             "id": 6003,
-            "model": "assets/minecraft/bedrock/decorations/green_open.model",
+            "category": "decorations",
+            "name": "green_open",
             "java_model": "assets/minecraft/models/block/simple_block_6003.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6003_2.png"
         },
         {
             "id": 6004,
-            "model": "assets/minecraft/bedrock/decorations/orange_chest.model",
+            "category": "decorations",
+            "name": "orange_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6004.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6004_1.png"
         },
         {
             "id": 6005,
-            "model": "assets/minecraft/bedrock/decorations/orange_open.model",
+            "category": "decorations",
+            "name": "orange_open",
             "java_model": "assets/minecraft/models/block/simple_block_6005.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6005_2.png"
         },
         {
             "id": 6006,
-            "model": "assets/minecraft/bedrock/decorations/original_chest.model",
+            "category": "decorations",
+            "name": "original_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6006.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6006_1.png"
         },
         {
             "id": 6007,
-            "model": "assets/minecraft/bedrock/decorations/original_open.model",
+            "category": "decorations",
+            "name": "original_open",
             "java_model": "assets/minecraft/models/block/simple_block_6007.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6007_2.png"
         },
         {
             "id": 6008,
-            "model": "assets/minecraft/bedrock/decorations/pink_chest.model",
+            "category": "decorations",
+            "name": "pink_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6008.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6008_1.png"
         },
         {
             "id": 6009,
-            "model": "assets/minecraft/bedrock/decorations/pink_open.model",
+            "category": "decorations",
+            "name": "pink_open",
             "java_model": "assets/minecraft/models/block/simple_block_6009.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6009_2.png"
         },
         {
             "id": 6010,
-            "model": "assets/minecraft/bedrock/decorations/purple_chest.model",
+            "category": "decorations",
+            "name": "purple_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6010.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6010_1.png"
         },
         {
             "id": 6011,
-            "model": "assets/minecraft/bedrock/decorations/purple_open.model",
+            "category": "decorations",
+            "name": "purple_open",
             "java_model": "assets/minecraft/models/block/simple_block_6011.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6011_2.png"
         },
         {
             "id": 6012,
-            "model": "assets/minecraft/bedrock/decorations/red_chest.model",
+            "category": "decorations",
+            "name": "red_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6012.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6012_1.png"
         },
         {
             "id": 6013,
-            "model": "assets/minecraft/bedrock/decorations/red_open.model",
+            "category": "decorations",
+            "name": "red_open",
             "java_model": "assets/minecraft/models/block/simple_block_6013.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6013_2.png"
         },
         {
             "id": 6014,
-            "model": "assets/minecraft/bedrock/decorations/enforcer_chest.model",
+            "category": "decorations",
+            "name": "enforcer_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6014.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6014_0.png"
         },
         {
             "id": 6015,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_bed.model",
+            "category": "decorations",
+            "name": "bedroom_bed",
             "java_model": "assets/minecraft/models/block/simple_block_6015.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6015_0.png"
         },
         {
             "id": 6016,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_bookshelf.model",
+            "category": "decorations",
+            "name": "bedroom_bookshelf",
             "java_model": "assets/minecraft/models/block/simple_block_6016.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6016_0.png"
         },
         {
             "id": 6017,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_bot.model",
+            "category": "decorations",
+            "name": "bedroom_bot",
             "java_model": "assets/minecraft/models/block/simple_block_6017.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6017_0.png"
         },
         {
             "id": 6018,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_carpet.model",
+            "category": "decorations",
+            "name": "bedroom_carpet",
             "java_model": "assets/minecraft/models/block/simple_block_6018.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6018_0.png"
         },
         {
             "id": 6019,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_chair.model",
+            "category": "decorations",
+            "name": "bedroom_chair",
             "java_model": "assets/minecraft/models/block/simple_block_6019.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6019_0.png"
         },
         {
             "id": 6020,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_chest.model",
+            "category": "decorations",
+            "name": "bedroom_chest",
             "java_model": "assets/minecraft/models/block/simple_block_6020.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6020_0.png"
         },
         {
             "id": 6021,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_closet.model",
+            "category": "decorations",
+            "name": "bedroom_closet",
             "java_model": "assets/minecraft/models/block/simple_block_6021.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6021_0.png"
         },
         {
             "id": 6022,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_decor1.model",
+            "category": "decorations",
+            "name": "bedroom_decor1",
             "java_model": "assets/minecraft/models/block/simple_block_6022.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6022_0.png"
         },
         {
             "id": 6023,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_decor2.model",
+            "category": "decorations",
+            "name": "bedroom_decor2",
             "java_model": "assets/minecraft/models/block/simple_block_6023.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6023_0.png"
         },
         {
             "id": 6024,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_desk.model",
+            "category": "decorations",
+            "name": "bedroom_desk",
             "java_model": "assets/minecraft/models/block/simple_block_6024.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6024_0.png"
         },
         {
             "id": 6025,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_lamp.model",
+            "category": "decorations",
+            "name": "bedroom_lamp",
             "java_model": "assets/minecraft/models/block/simple_block_6025.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6025_0.png"
         },
         {
             "id": 6026,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_picture1.model",
+            "category": "decorations",
+            "name": "bedroom_picture1",
             "java_model": "assets/minecraft/models/block/simple_block_6026.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6026_0.png"
         },
         {
             "id": 6027,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_picture2.model",
+            "category": "decorations",
+            "name": "bedroom_picture2",
             "java_model": "assets/minecraft/models/block/simple_block_6027.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6027_0.png"
         },
         {
             "id": 6028,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_plant.model",
+            "category": "decorations",
+            "name": "bedroom_plant",
             "java_model": "assets/minecraft/models/block/simple_block_6028.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6028_0.png"
         },
         {
             "id": 6029,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_scan.model",
+            "category": "decorations",
+            "name": "bedroom_scan",
             "java_model": "assets/minecraft/models/block/simple_block_6029.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6029_0.png"
         },
         {
             "id": 6030,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_shorttable.model",
+            "category": "decorations",
+            "name": "bedroom_shorttable",
             "java_model": "assets/minecraft/models/block/simple_block_6030.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6030_0.png"
         },
         {
             "id": 6031,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_smallbot.model",
+            "category": "decorations",
+            "name": "bedroom_smallbot",
             "java_model": "assets/minecraft/models/block/simple_block_6031.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6031_0.png"
         },
         {
             "id": 6032,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_sofa.model",
+            "category": "decorations",
+            "name": "bedroom_sofa",
             "java_model": "assets/minecraft/models/block/simple_block_6032.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6032_0.png"
         },
         {
             "id": 6033,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_table.model",
+            "category": "decorations",
+            "name": "bedroom_table",
             "java_model": "assets/minecraft/models/block/simple_block_6033.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6033_0.png"
         },
         {
             "id": 6034,
-            "model": "assets/minecraft/bedrock/decorations/bedroom_trashcan.model",
+            "category": "decorations",
+            "name": "bedroom_trashcan",
             "java_model": "assets/minecraft/models/block/simple_block_6034.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6034_0.png"
         },
         {
             "id": 6035,
-            "model": "assets/minecraft/bedrock/decorations/city_atm.model",
+            "category": "decorations",
+            "name": "city_atm",
             "java_model": "assets/minecraft/models/block/simple_block_6035.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6035_0.png"
         },
         {
             "id": 6036,
-            "model": "assets/minecraft/bedrock/decorations/city_battery.model",
+            "category": "decorations",
+            "name": "city_battery",
             "java_model": "assets/minecraft/models/block/simple_block_6036.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6036_0.png"
         },
         {
             "id": 6037,
-            "model": "assets/minecraft/bedrock/decorations/city_caution.model",
+            "category": "decorations",
+            "name": "city_caution",
             "java_model": "assets/minecraft/models/block/simple_block_6037.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6037_0.png"
         },
         {
             "id": 6038,
-            "model": "assets/minecraft/bedrock/decorations/city_decor1.model",
+            "category": "decorations",
+            "name": "city_decor1",
             "java_model": "assets/minecraft/models/block/simple_block_6038.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6038_0.png"
         },
         {
             "id": 6039,
-            "model": "assets/minecraft/bedrock/decorations/city_decor2.model",
+            "category": "decorations",
+            "name": "city_decor2",
             "java_model": "assets/minecraft/models/block/simple_block_6039.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6039_0.png"
         },
         {
             "id": 6040,
-            "model": "assets/minecraft/bedrock/decorations/city_decor3.model",
+            "category": "decorations",
+            "name": "city_decor3",
             "java_model": "assets/minecraft/models/block/simple_block_6040.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6040_0.png"
         },
         {
             "id": 6041,
-            "model": "assets/minecraft/bedrock/decorations/city_fan.model",
+            "category": "decorations",
+            "name": "city_fan",
             "java_model": "assets/minecraft/models/block/simple_block_6041.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6041_0.png"
         },
         {
             "id": 6042,
-            "model": "assets/minecraft/bedrock/decorations/city_hologram.model",
+            "category": "decorations",
+            "name": "city_hologram",
             "java_model": "assets/minecraft/models/block/simple_block_6042.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6042_0.png"
         },
         {
             "id": 6043,
-            "model": "assets/minecraft/bedrock/decorations/city_lamp.model",
+            "category": "decorations",
+            "name": "city_lamp",
             "java_model": "assets/minecraft/models/block/simple_block_6043.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6043_0.png"
         },
         {
             "id": 6044,
-            "model": "assets/minecraft/bedrock/decorations/city_mailbox.model",
+            "category": "decorations",
+            "name": "city_mailbox",
             "java_model": "assets/minecraft/models/block/simple_block_6044.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6044_0.png"
         },
         {
             "id": 6045,
-            "model": "assets/minecraft/bedrock/decorations/city_robot.model",
+            "category": "decorations",
+            "name": "city_robot",
             "java_model": "assets/minecraft/models/block/simple_block_6045.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6045_0.png"
         },
         {
             "id": 6046,
-            "model": "assets/minecraft/bedrock/decorations/city_robot2.model",
+            "category": "decorations",
+            "name": "city_robot2",
             "java_model": "assets/minecraft/models/block/simple_block_6046.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6046_0.png"
         },
         {
             "id": 6047,
-            "model": "assets/minecraft/bedrock/decorations/city_robotbox.model",
+            "category": "decorations",
+            "name": "city_robotbox",
             "java_model": "assets/minecraft/models/block/simple_block_6047.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6047_0.png"
         },
         {
             "id": 6048,
-            "model": "assets/minecraft/bedrock/decorations/city_sign.model",
+            "category": "decorations",
+            "name": "city_sign",
             "java_model": "assets/minecraft/models/block/simple_block_6048.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6048_0.png"
         },
         {
             "id": 6049,
-            "model": "assets/minecraft/bedrock/decorations/city_sign2.model",
+            "category": "decorations",
+            "name": "city_sign2",
             "java_model": "assets/minecraft/models/block/simple_block_6049.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6049_0.png"
         },
         {
             "id": 6050,
-            "model": "assets/minecraft/bedrock/decorations/city_sign3.model",
+            "category": "decorations",
+            "name": "city_sign3",
             "java_model": "assets/minecraft/models/block/simple_block_6050.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6050_0.png"
         },
         {
             "id": 6051,
-            "model": "assets/minecraft/bedrock/decorations/city_sign4.model",
+            "category": "decorations",
+            "name": "city_sign4",
             "java_model": "assets/minecraft/models/block/simple_block_6051.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6051_0.png"
         },
         {
             "id": 6052,
-            "model": "assets/minecraft/bedrock/decorations/city_trafficlight.model",
+            "category": "decorations",
+            "name": "city_trafficlight",
             "java_model": "assets/minecraft/models/block/simple_block_6052.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6052_0.png"
         },
         {
             "id": 6053,
-            "model": "assets/minecraft/bedrock/decorations/city_trashcan.model",
+            "category": "decorations",
+            "name": "city_trashcan",
             "java_model": "assets/minecraft/models/block/simple_block_6053.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6053_0.png"
         },
         {
             "id": 6054,
-            "model": "assets/minecraft/bedrock/decorations/city_vending.model",
+            "category": "decorations",
+            "name": "city_vending",
             "java_model": "assets/minecraft/models/block/simple_block_6054.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6054_0.png"
         },
         {
             "id": 6055,
-            "model": "assets/minecraft/bedrock/decorations/furniture_bed.model",
+            "category": "decorations",
+            "name": "furniture_bed",
             "java_model": "assets/minecraft/models/block/simple_block_6055.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6055_0.png"
         },
         {
             "id": 6056,
-            "model": "assets/minecraft/bedrock/decorations/furniture_bench.model",
+            "category": "decorations",
+            "name": "furniture_bench",
             "java_model": "assets/minecraft/models/block/simple_block_6056.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6056_0.png"
         },
         {
             "id": 6057,
-            "model": "assets/minecraft/bedrock/decorations/furniture_bin.model",
+            "category": "decorations",
+            "name": "furniture_bin",
             "java_model": "assets/minecraft/models/block/simple_block_6057.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6057_0.png"
         },
         {
             "id": 6058,
-            "model": "assets/minecraft/bedrock/decorations/furniture_cctv.model",
+            "category": "decorations",
+            "name": "furniture_cctv",
             "java_model": "assets/minecraft/models/block/simple_block_6058.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6058_0.png"
         },
         {
             "id": 6059,
-            "model": "assets/minecraft/bedrock/decorations/furniture_chair1.model",
+            "category": "decorations",
+            "name": "furniture_chair1",
             "java_model": "assets/minecraft/models/block/simple_block_6059.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6059_0.png"
         },
         {
             "id": 6060,
-            "model": "assets/minecraft/bedrock/decorations/furniture_chair2.model",
+            "category": "decorations",
+            "name": "furniture_chair2",
             "java_model": "assets/minecraft/models/block/simple_block_6060.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6060_0.png"
         },
         {
             "id": 6061,
-            "model": "assets/minecraft/bedrock/decorations/furniture_fence.model",
+            "category": "decorations",
+            "name": "furniture_fence",
             "java_model": "assets/minecraft/models/block/simple_block_6061.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6061_0.png"
         },
         {
             "id": 6062,
-            "model": "assets/minecraft/bedrock/decorations/furniture_fencecorner.model",
+            "category": "decorations",
+            "name": "furniture_fencecorner",
             "java_model": "assets/minecraft/models/block/simple_block_6062.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6062_0.png"
         },
         {
             "id": 6063,
-            "model": "assets/minecraft/bedrock/decorations/furniture_graffiti.model",
+            "category": "decorations",
+            "name": "furniture_graffiti",
             "java_model": "assets/minecraft/models/block/simple_block_6063.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6063_0.png"
         },
         {
             "id": 6064,
-            "model": "assets/minecraft/bedrock/decorations/furniture_hologram.model",
+            "category": "decorations",
+            "name": "furniture_hologram",
             "java_model": "assets/minecraft/models/block/simple_block_6064.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6064_0.png"
         },
         {
             "id": 6065,
-            "model": "assets/minecraft/bedrock/decorations/furniture_monitor.model",
+            "category": "decorations",
+            "name": "furniture_monitor",
             "java_model": "assets/minecraft/models/block/simple_block_6065.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6065_0.png"
         },
         {
             "id": 6066,
-            "model": "assets/minecraft/bedrock/decorations/furniture_plant.model",
+            "category": "decorations",
+            "name": "furniture_plant",
             "java_model": "assets/minecraft/models/block/simple_block_6066.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6066_0.png"
         },
         {
             "id": 6067,
-            "model": "assets/minecraft/bedrock/decorations/furniture_radio.model",
+            "category": "decorations",
+            "name": "furniture_radio",
             "java_model": "assets/minecraft/models/block/simple_block_6067.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6067_0.png"
         },
         {
             "id": 6068,
-            "model": "assets/minecraft/bedrock/decorations/furniture_soda.model",
+            "category": "decorations",
+            "name": "furniture_soda",
             "java_model": "assets/minecraft/models/block/simple_block_6068.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6068_0.png"
         },
         {
             "id": 6069,
-            "model": "assets/minecraft/bedrock/decorations/furniture_table.model",
+            "category": "decorations",
+            "name": "furniture_table",
             "java_model": "assets/minecraft/models/block/simple_block_6069.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6069_0.png"
         },
         {
             "id": 6070,
-            "model": "assets/minecraft/bedrock/decorations/furniture_tablet.model",
+            "category": "decorations",
+            "name": "furniture_tablet",
             "java_model": "assets/minecraft/models/block/simple_block_6070.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6070_1.png"
         },
         {
             "id": 6071,
-            "model": "assets/minecraft/bedrock/decorations/furniture_tv.model",
+            "category": "decorations",
+            "name": "furniture_tv",
             "java_model": "assets/minecraft/models/block/simple_block_6071.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6071_0.png"
         },
         {
             "id": 6072,
-            "model": "assets/minecraft/bedrock/decorations/furniture_lamp1.model",
+            "category": "decorations",
+            "name": "furniture_lamp1",
             "java_model": "assets/minecraft/models/block/simple_block_6072.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6072_0.png"
         },
         {
             "id": 6073,
-            "model": "assets/minecraft/bedrock/decorations/furniture_lamp2.model",
+            "category": "decorations",
+            "name": "furniture_lamp2",
             "java_model": "assets/minecraft/models/block/simple_block_6073.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6073_0.png"
         },
         {
             "id": 6074,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_blender.model",
+            "category": "decorations",
+            "name": "kitchen_blender",
             "java_model": "assets/minecraft/models/block/simple_block_6074.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6074_0.png"
         },
         {
             "id": 6075,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_cabinet.model",
+            "category": "decorations",
+            "name": "kitchen_cabinet",
             "java_model": "assets/minecraft/models/block/simple_block_6075.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6075_0.png"
         },
         {
             "id": 6076,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_chair.model",
+            "category": "decorations",
+            "name": "kitchen_chair",
             "java_model": "assets/minecraft/models/block/simple_block_6076.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6076_0.png"
         },
         {
             "id": 6077,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_coffee.model",
+            "category": "decorations",
+            "name": "kitchen_coffee",
             "java_model": "assets/minecraft/models/block/simple_block_6077.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6077_0.png"
         },
         {
             "id": 6078,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_decor1.model",
+            "category": "decorations",
+            "name": "kitchen_decor1",
             "java_model": "assets/minecraft/models/block/simple_block_6078.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6078_0.png"
         },
         {
             "id": 6079,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_decor2.model",
+            "category": "decorations",
+            "name": "kitchen_decor2",
             "java_model": "assets/minecraft/models/block/simple_block_6079.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6079_0.png"
         },
         {
             "id": 6080,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_decor3.model",
+            "category": "decorations",
+            "name": "kitchen_decor3",
             "java_model": "assets/minecraft/models/block/simple_block_6080.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6080_0.png"
         },
         {
             "id": 6081,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_dishwasher.model",
+            "category": "decorations",
+            "name": "kitchen_dishwasher",
             "java_model": "assets/minecraft/models/block/simple_block_6081.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6081_0.png"
         },
         {
             "id": 6082,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_foodmonitor.model",
+            "category": "decorations",
+            "name": "kitchen_foodmonitor",
             "java_model": "assets/minecraft/models/block/simple_block_6082.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6082_0.png"
         },
         {
             "id": 6083,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_foodtable.model",
+            "category": "decorations",
+            "name": "kitchen_foodtable",
             "java_model": "assets/minecraft/models/block/simple_block_6083.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6083_0.png"
         },
         {
             "id": 6084,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_fridge.model",
+            "category": "decorations",
+            "name": "kitchen_fridge",
             "java_model": "assets/minecraft/models/block/simple_block_6084.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6084_0.png"
         },
         {
             "id": 6085,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_bot.model",
+            "category": "decorations",
+            "name": "kitchen_bot",
             "java_model": "assets/minecraft/models/block/simple_block_6085.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6085_0.png"
         },
         {
             "id": 6086,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_knifeholder.model",
+            "category": "decorations",
+            "name": "kitchen_knifeholder",
             "java_model": "assets/minecraft/models/block/simple_block_6086.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6086_0.png"
         },
         {
             "id": 6087,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_microwave.model",
+            "category": "decorations",
+            "name": "kitchen_microwave",
             "java_model": "assets/minecraft/models/block/simple_block_6087.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6087_0.png"
         },
         {
             "id": 6088,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_stove.model",
+            "category": "decorations",
+            "name": "kitchen_stove",
             "java_model": "assets/minecraft/models/block/simple_block_6088.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6088_0.png"
         },
         {
             "id": 6089,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_table1.model",
+            "category": "decorations",
+            "name": "kitchen_table1",
             "java_model": "assets/minecraft/models/block/simple_block_6089.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6089_0.png"
         },
         {
             "id": 6090,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_table2.model",
+            "category": "decorations",
+            "name": "kitchen_table2",
             "java_model": "assets/minecraft/models/block/simple_block_6090.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6090_0.png"
         },
         {
             "id": 6091,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_table3.model",
+            "category": "decorations",
+            "name": "kitchen_table3",
             "java_model": "assets/minecraft/models/block/simple_block_6091.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6091_0.png"
         },
         {
             "id": 6092,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_table4.model",
+            "category": "decorations",
+            "name": "kitchen_table4",
             "java_model": "assets/minecraft/models/block/simple_block_6092.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6092_0.png"
         },
         {
             "id": 6093,
-            "model": "assets/minecraft/bedrock/decorations/kitchen_water.model",
+            "category": "decorations",
+            "name": "kitchen_water",
             "java_model": "assets/minecraft/models/block/simple_block_6093.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_6093_0.png"
         },
