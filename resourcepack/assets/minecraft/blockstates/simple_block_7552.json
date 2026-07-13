@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "y": 90,
+      "model": "simple_block_7552"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "simple_block_7552"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "simple_block_7552"
+    },
+    "facing=north": {
+      "y": 0,
+      "model": "simple_block_7552"
+    }
+  }
+}
