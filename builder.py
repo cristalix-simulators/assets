@@ -308,14 +308,117 @@ class PackBuilder:
             return
 
         dst_bedrock_root = out_minecraft_dir / "bedrock"
+        sounds_root = in_minecraft_dir / "sounds"
 
         for model_file in self.find_files(src_models_root, ".model"):
             rel_path = model_file.relative_to(src_models_root)
             out_model = dst_bedrock_root / rel_path
             out_model.parent.mkdir(parents=True, exist_ok=True)
 
-            shutil.copy2(model_file, out_model)
-            print(f'Copying model "{rel_path.as_posix()}"')
+            sound_names = self.find_model_sound_names(model_file)
+            if sound_names:
+                self.write_model_with_sounds(
+                    model_file,
+                    out_model,
+                    sounds_root,
+                    sound_names,
+                )
+                print(
+                    f'Packing model "{rel_path.as_posix()}" with sounds: '
+                    f'{", ".join(sound_names)}'
+                )
+            else:
+                shutil.copy2(model_file, out_model)
+                print(f'Copying model "{rel_path.as_posix()}"')
+
+    @classmethod
+    def find_model_sound_names(cls, model_file: Path) -> List[str]:
+        try:
+            with zipfile.ZipFile(model_file, "r") as archive:
+                try:
+                    animation = json.loads(archive.read("model.animation"))
+                except KeyError:
+                    return []
+        except (json.JSONDecodeError, zipfile.BadZipFile) as error:
+            raise ValueError(f"Invalid model archive: {model_file}") from error
+
+        sound_names: List[str] = []
+        animations = animation.get("animations", {})
+        if not isinstance(animations, dict):
+            return sound_names
+
+        for animation_value in animations.values():
+            if not isinstance(animation_value, dict):
+                continue
+            cls.collect_sound_effect_names(
+                animation_value.get("sound_effects"),
+                sound_names,
+            )
+        return sound_names
+
+    @classmethod
+    def collect_sound_effect_names(cls, value: Any, sound_names: List[str]) -> None:
+        if isinstance(value, list):
+            for item in value:
+                cls.collect_sound_effect_names(item, sound_names)
+            return
+        if not isinstance(value, dict):
+            return
+
+        effect = value.get("effect")
+        if isinstance(effect, str) and effect.strip():
+            sound_name = effect.strip()
+            if not sound_name.lower().endswith(".ogg"):
+                sound_name = f"{sound_name}.ogg"
+            if Path(sound_name).name != sound_name:
+                raise ValueError(f"Model sound must be a filename: {sound_name}")
+            if sound_name not in sound_names:
+                sound_names.append(sound_name)
+
+        for child in value.values():
+            cls.collect_sound_effect_names(child, sound_names)
+
+    @staticmethod
+    def write_model_with_sounds(
+        model_file: Path,
+        out_model: Path,
+        sounds_root: Path,
+        sound_names: List[str],
+    ) -> None:
+        with zipfile.ZipFile(model_file, "r") as source_archive:
+            source_entries = {
+                entry.filename: entry
+                for entry in source_archive.infolist()
+                if not entry.is_dir()
+            }
+            sound_data: Dict[str, bytes] = {}
+            for sound_name in sound_names:
+                embedded_entry = source_entries.get(sound_name)
+                if embedded_entry is not None:
+                    sound_data[sound_name] = source_archive.read(embedded_entry)
+                    continue
+
+                sound_file = sounds_root / sound_name
+                if not sound_file.is_file():
+                    raise FileNotFoundError(
+                        f'Model "{model_file}" references missing sound "{sound_name}"'
+                    )
+                sound_data[sound_name] = sound_file.read_bytes()
+
+            with zipfile.ZipFile(
+                out_model,
+                "w",
+                zipfile.ZIP_DEFLATED,
+            ) as output_archive:
+                # The client finishes scanning auxiliary files at model.png, so all
+                # referenced sounds must be written before the primary texture.
+                for sound_name in sound_names:
+                    output_archive.writestr(sound_name, sound_data[sound_name])
+
+                for entry in source_archive.infolist():
+                    if entry.is_dir() or entry.filename in sound_data:
+                        continue
+                    output_archive.writestr(entry.filename, source_archive.read(entry))
 
     def _copy_cit_non_png_files(self, src_cit_root: Path, dst_cit_root: Path) -> None:
         for src in sorted(src_cit_root.rglob("*")):
