@@ -29,3 +29,18 @@ To rebuild the 108 pet models from their 64x64 skins:
 ```bash
 python tools/build_pet_models.py
 ```
+
+To rebuild all four MCPatcher event skyboxes from their equirectangular sources:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/build_event_skybox.ps1
+```
+
+The server selects an event sky by freezing the map time:
+
+- Meteor Shower: `/time set 18000`
+- Galactic Boss: `/time set 0`
+- Egg Rescue: `/time set 6000`
+- Star Expedition: `/time set 12000`
+
+Keep `doDaylightCycle` disabled on event maps so the selected sky does not change.

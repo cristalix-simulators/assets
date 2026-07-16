@@ -160,6 +160,7 @@ class PackBuilder:
             out_minecraft_dir = temp_dir / "assets" / "minecraft"
 
             self._process_cit(in_minecraft_dir, out_minecraft_dir)
+            self._copy_mcpatcher_non_cit_assets(in_minecraft_dir, out_minecraft_dir)
             self._copy_model_files(in_minecraft_dir, out_minecraft_dir)
             self._copy_standard_minecraft_assets(in_minecraft_dir, out_minecraft_dir)
             self._copy_extra_asset_namespaces(temp_dir)
@@ -429,6 +430,27 @@ class PackBuilder:
             dst = dst_cit_root / rel_path
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
+
+    def _copy_mcpatcher_non_cit_assets(
+        self,
+        in_minecraft_dir: Path,
+        out_minecraft_dir: Path,
+    ) -> None:
+        src_root = in_minecraft_dir / "mcpatcher"
+        if not src_root.exists():
+            return
+
+        dst_root = out_minecraft_dir / "mcpatcher"
+        for src in src_root.iterdir():
+            if src.name == "cit":
+                continue
+
+            dst = dst_root / src.name
+            if src.is_dir():
+                shutil.copytree(src, dst, dirs_exist_ok=True)
+            elif src.is_file():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst)
 
     def _copy_standard_minecraft_assets(
         self,
