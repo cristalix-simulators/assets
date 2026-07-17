@@ -1,6 +1,6 @@
 {
     "start_id": 6000,
-    "count": 158,
+    "count": 162,
     "blocks": [
         {
             "id": 6000,
@@ -1157,6 +1157,34 @@
             "model": "assets/minecraft/bedrock/incubator/incubator_platform.model",
             "java_model": "assets/minecraft/models/block/simple_block_7463.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7463.png"
+        },
+        {
+            "id": 7464,
+            "name": "sign_incubator",
+            "model": "assets/minecraft/bedrock/signs/sign_incubator.model",
+            "java_model": "assets/minecraft/models/block/simple_block_7464.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7464.png"
+        },
+        {
+            "id": 7465,
+            "name": "sign_events",
+            "model": "assets/minecraft/bedrock/signs/sign_events.model",
+            "java_model": "assets/minecraft/models/block/simple_block_7465.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7465.png"
+        },
+        {
+            "id": 7466,
+            "name": "sign_mine",
+            "model": "assets/minecraft/bedrock/signs/sign_mine.model",
+            "java_model": "assets/minecraft/models/block/simple_block_7466.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7466.png"
+        },
+        {
+            "id": 7467,
+            "name": "sign_future",
+            "model": "assets/minecraft/bedrock/signs/sign_future.model",
+            "java_model": "assets/minecraft/models/block/simple_block_7467.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7467.png"
         }
     ]
 }

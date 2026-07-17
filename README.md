@@ -30,11 +30,20 @@ To rebuild the 108 pet models from their 64x64 skins:
 python tools/build_pet_models.py
 ```
 
-To rebuild all four MCPatcher event skyboxes from their equirectangular sources:
+To rebuild all four MCPatcher event skyboxes as 1536x1536 faces
+(4608x3072 RGB atlas):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools/build_event_skybox.ps1
+py -3 tools/build_direct_event_skyboxes.py
 ```
+
+Each event uses its own original remotely painted 2:1 spherical panorama from
+`storage/sky/original_event_sources/`. The converter builds a vanilla-like
+zenith, horizon, and dark lower hemisphere from normalized world directions,
+then projects the event painting onto that same continuous sphere. No source
+cubemap pixels are reused. The build conditions the longitude seam and poles,
+adds native-resolution direction-space detail, makes all 12 MCPatcher edges and
+eight corners bit-identical, and checks edge derivatives and texture coverage.
 
 The server selects an event sky by freezing the map time:
 
@@ -44,3 +53,10 @@ The server selects an event sky by freezing the map time:
 - Star Expedition: `/time set 12000`
 
 Keep `doDaylightCycle` disabled on event maps so the selected sky does not change.
+
+To rebuild the black Overworld sky and fog colormaps used by the vanilla lower
+sky plane and below-horizon fog:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/build_event_void_colormaps.ps1
+```
