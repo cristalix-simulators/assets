@@ -24,23 +24,25 @@ For CI/cache-friendly output names:
 python builder.py --output-dir build/resourcepack --output-name sha1hex
 ```
 
-To rebuild the 108 pet models from their 64x64 skins:
+To rebuild the shared pet model with 108 dynamic 64x64 skin variants:
 
 ```bash
 python tools/build_pet_models.py
 ```
 
-To rebuild all four MCPatcher event skyboxes as 1536x1536 faces
-(4608x3072 RGB atlas):
+The generated `bedrock/pets/pet.model` stores the common geometry once and
+exposes pet skins as `texture`, `texture_2`, ..., `texture_108`.
+
+To rebuild all four MCPatcher event skyboxes as 512x512 faces
+(1536x1024 RGB atlas, within Cristalix's custom-sky texture limit):
 
 ```powershell
 py -3 tools/build_direct_event_skyboxes.py
 ```
 
 Each event uses its own original remotely painted 2:1 spherical panorama from
-`storage/sky/original_event_sources/`. The converter builds a vanilla-like
-zenith, horizon, and dark lower hemisphere from normalized world directions,
-then projects the event painting onto that same continuous sphere. No source
+`storage/sky/original_event_sources/`. The converter projects the complete
+painting, including its lower hemisphere, onto one continuous sphere. No source
 cubemap pixels are reused. The build conditions the longitude seam and poles,
 adds native-resolution direction-space detail, makes all 12 MCPatcher edges and
 eight corners bit-identical, and checks edge derivatives and texture coverage.

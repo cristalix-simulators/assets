@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "model_pattern": "assets/minecraft/bedrock/pets/pet-{id}.model",
+  "model": "assets/minecraft/bedrock/pets/pet.model",
   "rarities": [
     {
       "id": "common",
@@ -94,7 +94,8 @@
       "name_ru": "Лунный фенек",
       "planet": "lunar_outpost",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-1.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture"
     },
     {
       "id": 2,
@@ -103,7 +104,8 @@
       "name_ru": "Лунный дух",
       "planet": "lunar_outpost",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-2.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_2"
     },
     {
       "id": 3,
@@ -112,7 +114,8 @@
       "name_ru": "Орбитальный бес",
       "planet": "lunar_outpost",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-3.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_3"
     },
     {
       "id": 4,
@@ -121,7 +124,8 @@
       "name_ru": "Беззвёздный дух",
       "planet": "lunar_outpost",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-4.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_4"
     },
     {
       "id": 5,
@@ -130,7 +134,8 @@
       "name_ru": "Детеныш затмения",
       "planet": "lunar_outpost",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-5.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_5"
     },
     {
       "id": 6,
@@ -139,7 +144,8 @@
       "name_ru": "Тёмная комета",
       "planet": "lunar_outpost",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-6.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_6"
     },
     {
       "id": 7,
@@ -148,7 +154,8 @@
       "name_ru": "Лунная тень",
       "planet": "lunar_outpost",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-7.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_7"
     },
     {
       "id": 8,
@@ -157,7 +164,8 @@
       "name_ru": "Туманная слизь",
       "planet": "lunar_outpost",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-8.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_8"
     },
     {
       "id": 9,
@@ -166,7 +174,8 @@
       "name_ru": "Призрак авроры",
       "planet": "lunar_outpost",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-9.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_9"
     },
     {
       "id": 10,
@@ -175,7 +184,8 @@
       "name_ru": "Пустотный разведчик",
       "planet": "lunar_outpost",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-10.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_10"
     },
     {
       "id": 11,
@@ -184,7 +194,8 @@
       "name_ru": "Лунный захватчик",
       "planet": "lunar_outpost",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-11.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_11"
     },
     {
       "id": 12,
@@ -193,7 +204,8 @@
       "name_ru": "Красноглазая сингулярность",
       "planet": "lunar_outpost",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-12.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_12"
     },
     {
       "id": 13,
@@ -202,7 +214,8 @@
       "name_ru": "Пылевик",
       "planet": "martian_ruins",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-13.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_13"
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       "name_ru": "Личинка руин",
       "planet": "martian_ruins",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-14.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_14"
     },
     {
       "id": 15,
@@ -220,7 +234,8 @@
       "name_ru": "Пылевой клещ",
       "planet": "martian_ruins",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-15.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_15"
     },
     {
       "id": 16,
@@ -229,7 +244,8 @@
       "name_ru": "Ржавый осколок",
       "planet": "martian_ruins",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-16.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_16"
     },
     {
       "id": 17,
@@ -238,7 +254,8 @@
       "name_ru": "Дрон-разведчик",
       "planet": "martian_ruins",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-17.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_17"
     },
     {
       "id": 18,
@@ -247,7 +264,8 @@
       "name_ru": "Розовый марсианин",
       "planet": "martian_ruins",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-18.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_18"
     },
     {
       "id": 19,
@@ -256,7 +274,8 @@
       "name_ru": "Перевёртыш руин",
       "planet": "martian_ruins",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-19.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_19"
     },
     {
       "id": 20,
@@ -265,7 +284,8 @@
       "name_ru": "Споровик",
       "planet": "martian_ruins",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-20.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_20"
     },
     {
       "id": 21,
@@ -274,7 +294,8 @@
       "name_ru": "Багровый провидец",
       "planet": "martian_ruins",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-21.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_21"
     },
     {
       "id": 22,
@@ -283,7 +304,8 @@
       "name_ru": "Разломный марсианин",
       "planet": "martian_ruins",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-22.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_22"
     },
     {
       "id": 23,
@@ -292,7 +314,8 @@
       "name_ru": "Древний страж",
       "planet": "martian_ruins",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-23.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_23"
     },
     {
       "id": 24,
@@ -301,7 +324,8 @@
       "name_ru": "Псионическая личинка",
       "planet": "martian_ruins",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-24.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_24"
     },
     {
       "id": 25,
@@ -310,7 +334,8 @@
       "name_ru": "Кислотный слизень",
       "planet": "acid_swamps",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-25.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_25"
     },
     {
       "id": 26,
@@ -319,7 +344,8 @@
       "name_ru": "Болотная жижа",
       "planet": "acid_swamps",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-26.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_26"
     },
     {
       "id": 27,
@@ -328,7 +354,8 @@
       "name_ru": "Ржавая жижа",
       "planet": "acid_swamps",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-27.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_27"
     },
     {
       "id": 28,
@@ -337,7 +364,8 @@
       "name_ru": "Болотная пасть",
       "planet": "acid_swamps",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-28.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_28"
     },
     {
       "id": 29,
@@ -346,7 +374,8 @@
       "name_ru": "Слизень-химик",
       "planet": "acid_swamps",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-29.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_29"
     },
     {
       "id": 30,
@@ -355,7 +384,8 @@
       "name_ru": "Ягодный мутант",
       "planet": "acid_swamps",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-30.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_30"
     },
     {
       "id": 31,
@@ -364,7 +394,8 @@
       "name_ru": "Болотный прыгун",
       "planet": "acid_swamps",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-31.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_31"
     },
     {
       "id": 32,
@@ -373,7 +404,8 @@
       "name_ru": "Серный куб",
       "planet": "acid_swamps",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-32.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_32"
     },
     {
       "id": 33,
@@ -382,7 +414,8 @@
       "name_ru": "Лягушка-алхимик",
       "planet": "acid_swamps",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-33.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_33"
     },
     {
       "id": 34,
@@ -391,7 +424,8 @@
       "name_ru": "Мутант-гель",
       "planet": "acid_swamps",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-34.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_34"
     },
     {
       "id": 35,
@@ -400,7 +434,8 @@
       "name_ru": "Токсичная аномалия",
       "planet": "acid_swamps",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-35.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_35"
     },
     {
       "id": 36,
@@ -409,7 +444,8 @@
       "name_ru": "Квакающий король",
       "planet": "acid_swamps",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-36.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_36"
     },
     {
       "id": 37,
@@ -418,7 +454,8 @@
       "name_ru": "Морозный пингвин",
       "planet": "ice_station",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-37.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_37"
     },
     {
       "id": 38,
@@ -427,7 +464,8 @@
       "name_ru": "Ледяной дух",
       "planet": "ice_station",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-38.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_38"
     },
     {
       "id": 39,
@@ -436,7 +474,8 @@
       "name_ru": "Заснеженный осколок",
       "planet": "ice_station",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-39.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_39"
     },
     {
       "id": 40,
@@ -445,7 +484,8 @@
       "name_ru": "Полярная сова",
       "planet": "ice_station",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-40.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_40"
     },
     {
       "id": 41,
@@ -454,7 +494,8 @@
       "name_ru": "Снежный призрак",
       "planet": "ice_station",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-41.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_41"
     },
     {
       "id": 42,
@@ -463,7 +504,8 @@
       "name_ru": "Морозная панда",
       "planet": "ice_station",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-42.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_42"
     },
     {
       "id": 43,
@@ -472,7 +514,8 @@
       "name_ru": "Тень чёрного льда",
       "planet": "ice_station",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-43.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_43"
     },
     {
       "id": 44,
@@ -481,7 +524,8 @@
       "name_ru": "Ледяной огр",
       "planet": "ice_station",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-44.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_44"
     },
     {
       "id": 45,
@@ -490,7 +534,8 @@
       "name_ru": "Ледорог",
       "planet": "ice_station",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-45.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_45"
     },
     {
       "id": 46,
@@ -499,7 +544,8 @@
       "name_ru": "Ледниковый элементаль",
       "planet": "ice_station",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-46.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_46"
     },
     {
       "id": 47,
@@ -508,7 +554,8 @@
       "name_ru": "Криоядро",
       "planet": "ice_station",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-47.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_47"
     },
     {
       "id": 48,
@@ -517,7 +564,8 @@
       "name_ru": "Звезда авроры",
       "planet": "ice_station",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-48.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_48"
     },
     {
       "id": 49,
@@ -526,7 +574,8 @@
       "name_ru": "Призмариновый слизень",
       "planet": "crystal_caves",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-49.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_49"
     },
     {
       "id": 50,
@@ -535,7 +584,8 @@
       "name_ru": "Двойной осколок",
       "planet": "crystal_caves",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-50.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_50"
     },
     {
       "id": 51,
@@ -544,7 +594,8 @@
       "name_ru": "Цитриновый птенец",
       "planet": "crystal_caves",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-51.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_51"
     },
     {
       "id": 52,
@@ -553,7 +604,8 @@
       "name_ru": "Аквамариновый дух",
       "planet": "crystal_caves",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-52.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_52"
     },
     {
       "id": 53,
@@ -562,7 +614,8 @@
       "name_ru": "Аметистовый призрак",
       "planet": "crystal_caves",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-53.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_53"
     },
     {
       "id": 54,
@@ -571,7 +624,8 @@
       "name_ru": "Кварцевая гончая",
       "planet": "crystal_caves",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-54.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_54"
     },
     {
       "id": 55,
@@ -580,7 +634,8 @@
       "name_ru": "Спектральный осколок",
       "planet": "crystal_caves",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-55.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_55"
     },
     {
       "id": 56,
@@ -589,7 +644,8 @@
       "name_ru": "Алмазный страж",
       "planet": "crystal_caves",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-56.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_56"
     },
     {
       "id": 57,
@@ -598,7 +654,8 @@
       "name_ru": "Призматическая корона",
       "planet": "crystal_caves",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-57.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_57"
     },
     {
       "id": 58,
@@ -607,7 +664,8 @@
       "name_ru": "Космический кварц",
       "planet": "crystal_caves",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-58.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_58"
     },
     {
       "id": 59,
@@ -616,7 +674,8 @@
       "name_ru": "Сердце жеоды",
       "planet": "crystal_caves",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-59.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_59"
     },
     {
       "id": 60,
@@ -625,7 +684,8 @@
       "name_ru": "Золотая жеода",
       "planet": "crystal_caves",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-60.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_60"
     },
     {
       "id": 61,
@@ -634,7 +694,8 @@
       "name_ru": "Ремонтный сгусток",
       "planet": "derelict_ship",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-61.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_61"
     },
     {
       "id": 62,
@@ -643,7 +704,8 @@
       "name_ru": "Бронзовый бот",
       "planet": "derelict_ship",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-62.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_62"
     },
     {
       "id": 63,
@@ -652,7 +714,8 @@
       "name_ru": "Сервисный терминал",
       "planet": "derelict_ship",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-63.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_63"
     },
     {
       "id": 64,
@@ -661,7 +724,8 @@
       "name_ru": "Грузовой дрон",
       "planet": "derelict_ship",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-64.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_64"
     },
     {
       "id": 65,
@@ -670,7 +734,8 @@
       "name_ru": "Дрон-монитор",
       "planet": "derelict_ship",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-65.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_65"
     },
     {
       "id": 66,
@@ -679,7 +744,8 @@
       "name_ru": "Телеблок",
       "planet": "derelict_ship",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-66.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_66"
     },
     {
       "id": 67,
@@ -688,7 +754,8 @@
       "name_ru": "Реакторный монитор",
       "planet": "derelict_ship",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-67.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_67"
     },
     {
       "id": 68,
@@ -697,7 +764,8 @@
       "name_ru": "Пурпурный дрон",
       "planet": "derelict_ship",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-68.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_68"
     },
     {
       "id": 69,
@@ -706,7 +774,8 @@
       "name_ru": "Охранный автоматон",
       "planet": "derelict_ship",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-69.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_69"
     },
     {
       "id": 70,
@@ -715,7 +784,8 @@
       "name_ru": "Бронированный автоматон",
       "planet": "derelict_ship",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-70.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_70"
     },
     {
       "id": 71,
@@ -724,7 +794,8 @@
       "name_ru": "Золотой циклоп",
       "planet": "derelict_ship",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-71.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_71"
     },
     {
       "id": 72,
@@ -733,7 +804,8 @@
       "name_ru": "Шасси берсерка",
       "planet": "derelict_ship",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-72.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_72"
     },
     {
       "id": 73,
@@ -742,7 +814,8 @@
       "name_ru": "Споровая личинка",
       "planet": "hive_planet",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-73.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_73"
     },
     {
       "id": 74,
@@ -751,7 +824,8 @@
       "name_ru": "Рабочий улья",
       "planet": "hive_planet",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-74.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_74"
     },
     {
       "id": 75,
@@ -760,7 +834,8 @@
       "name_ru": "Роющая личинка",
       "planet": "hive_planet",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-75.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_75"
     },
     {
       "id": 76,
@@ -769,7 +844,8 @@
       "name_ru": "Кокон дрона",
       "planet": "hive_planet",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-76.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_76"
     },
     {
       "id": 77,
@@ -778,7 +854,8 @@
       "name_ru": "Огненный богомол",
       "planet": "hive_planet",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-77.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_77"
     },
     {
       "id": 78,
@@ -787,7 +864,8 @@
       "name_ru": "Нектарный мимик",
       "planet": "hive_planet",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-78.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_78"
     },
     {
       "id": 79,
@@ -796,7 +874,8 @@
       "name_ru": "Хищник улья",
       "planet": "hive_planet",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-79.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_79"
     },
     {
       "id": 80,
@@ -805,7 +884,8 @@
       "name_ru": "Лазурный жук",
       "planet": "hive_planet",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-80.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_80"
     },
     {
       "id": 81,
@@ -814,7 +894,8 @@
       "name_ru": "Королевская ячейка",
       "planet": "hive_planet",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-81.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_81"
     },
     {
       "id": 82,
@@ -823,7 +904,8 @@
       "name_ru": "Хитиновый оракул",
       "planet": "hive_planet",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-82.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_82"
     },
     {
       "id": 83,
@@ -832,7 +914,8 @@
       "name_ru": "Владыка выводка",
       "planet": "hive_planet",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-83.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_83"
     },
     {
       "id": 84,
@@ -841,7 +924,8 @@
       "name_ru": "Янтарная праматерь",
       "planet": "hive_planet",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-84.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_84"
     },
     {
       "id": 85,
@@ -850,7 +934,8 @@
       "name_ru": "Уличный бот",
       "planet": "neon_megacity",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-85.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_85"
     },
     {
       "id": 86,
@@ -859,7 +944,8 @@
       "name_ru": "Циановый дрон",
       "planet": "neon_megacity",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-86.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_86"
     },
     {
       "id": 87,
@@ -868,7 +954,8 @@
       "name_ru": "Пиксельная утка",
       "planet": "neon_megacity",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-87.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_87"
     },
     {
       "id": 88,
@@ -877,7 +964,8 @@
       "name_ru": "Оранжевый байт",
       "planet": "neon_megacity",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-88.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_88"
     },
     {
       "id": 89,
@@ -886,7 +974,8 @@
       "name_ru": "Неоновый визор",
       "planet": "neon_megacity",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-89.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_89"
     },
     {
       "id": 90,
@@ -895,7 +984,8 @@
       "name_ru": "Раздвоенная схема",
       "planet": "neon_megacity",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-90.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_90"
     },
     {
       "id": 91,
@@ -904,7 +994,8 @@
       "name_ru": "Красный глитч",
       "planet": "neon_megacity",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-91.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_91"
     },
     {
       "id": 92,
@@ -913,7 +1004,8 @@
       "name_ru": "Теневой пиксель",
       "planet": "neon_megacity",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-92.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_92"
     },
     {
       "id": 93,
@@ -922,7 +1014,8 @@
       "name_ru": "Неоновый тотем",
       "planet": "neon_megacity",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-93.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_93"
     },
     {
       "id": 94,
@@ -931,7 +1024,8 @@
       "name_ru": "Алая маска",
       "planet": "neon_megacity",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-94.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_94"
     },
     {
       "id": 95,
@@ -940,7 +1034,8 @@
       "name_ru": "Синт-череп",
       "planet": "neon_megacity",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-95.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_95"
     },
     {
       "id": 96,
@@ -949,7 +1044,8 @@
       "name_ru": "Пустая маска",
       "planet": "neon_megacity",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-96.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_96"
     },
     {
       "id": 97,
@@ -958,7 +1054,8 @@
       "name_ru": "Древний осколок",
       "planet": "ancient_core",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-97.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_97"
     },
     {
       "id": 98,
@@ -967,7 +1064,8 @@
       "name_ru": "Рунический череп",
       "planet": "ancient_core",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-98.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_98"
     },
     {
       "id": 99,
@@ -976,7 +1074,8 @@
       "name_ru": "Каменный идол",
       "planet": "ancient_core",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-99.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_99"
     },
     {
       "id": 100,
@@ -985,7 +1084,8 @@
       "name_ru": "Пепельный наблюдатель",
       "planet": "ancient_core",
       "rarity": "common",
-      "model": "assets/minecraft/bedrock/pets/pet-100.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_100"
     },
     {
       "id": 101,
@@ -994,7 +1094,8 @@
       "name_ru": "Обсидиановый провидец",
       "planet": "ancient_core",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-101.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_101"
     },
     {
       "id": 102,
@@ -1003,7 +1104,8 @@
       "name_ru": "Послушник руин",
       "planet": "ancient_core",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-102.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_102"
     },
     {
       "id": 103,
@@ -1012,7 +1114,8 @@
       "name_ru": "Обсидиановая маска",
       "planet": "ancient_core",
       "rarity": "rare",
-      "model": "assets/minecraft/bedrock/pets/pet-103.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_103"
     },
     {
       "id": 104,
@@ -1021,7 +1124,8 @@
       "name_ru": "Пустотная рысь",
       "planet": "ancient_core",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-104.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_104"
     },
     {
       "id": 105,
@@ -1030,7 +1134,8 @@
       "name_ru": "Бледный оракул",
       "planet": "ancient_core",
       "rarity": "epic",
-      "model": "assets/minecraft/bedrock/pets/pet-105.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_105"
     },
     {
       "id": 106,
@@ -1039,7 +1144,8 @@
       "name_ru": "Разломная летучая мышь",
       "planet": "ancient_core",
       "rarity": "legendary",
-      "model": "assets/minecraft/bedrock/pets/pet-106.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_106"
     },
     {
       "id": 107,
@@ -1048,7 +1154,8 @@
       "name_ru": "Пожиратель ядра",
       "planet": "ancient_core",
       "rarity": "mythic",
-      "model": "assets/minecraft/bedrock/pets/pet-107.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_107"
     },
     {
       "id": 108,
@@ -1057,7 +1164,8 @@
       "name_ru": "Хранитель ядра",
       "planet": "ancient_core",
       "rarity": "secret",
-      "model": "assets/minecraft/bedrock/pets/pet-108.model"
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_108"
     }
   ]
 }
