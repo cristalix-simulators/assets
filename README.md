@@ -56,8 +56,8 @@ The server selects an event sky by freezing the map time:
 
 Keep `doDaylightCycle` disabled on event maps so the selected sky does not change.
 
-To rebuild the black Overworld sky and fog colormaps used by the vanilla lower
-sky plane and below-horizon fog:
+To rebuild the black sky and fog colormaps for dimensions 0 and 1, used by the
+vanilla lower sky plane and below-horizon fog:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/build_event_void_colormaps.ps1
