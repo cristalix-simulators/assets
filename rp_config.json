@@ -1,7 +1,7 @@
 {
   "general": {
     "project_name": "AlienSimulator",
-    "project_version": "1.0.0",
+    "project_version": "1.0.1",
     "nbt_key": "aliensimulator",
     "default_type": "CLAY_BALL"
   },

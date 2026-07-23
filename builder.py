@@ -499,8 +499,33 @@ class PackBuilder:
                 shutil.copy2(src, temp_dir / extra)
 
     def _write_zip(self, temp_dir: Path) -> None:
-        with zipfile.ZipFile(self.config.output_zip, "w", zipfile.ZIP_DEFLATED) as zf:
-            self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
+        output_zip = self.config.output_zip
+        fd, temporary_name = tempfile.mkstemp(
+            prefix=f".{output_zip.name}.",
+            suffix=".tmp",
+            dir=output_zip.parent,
+        )
+        os.close(fd)
+        temporary_zip = Path(temporary_name)
+
+        try:
+            with zipfile.ZipFile(temporary_zip, "w", zipfile.ZIP_DEFLATED) as zf:
+                self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
+
+            with zipfile.ZipFile(temporary_zip, "r") as zf:
+                broken_entry = zf.testzip()
+                if broken_entry is not None:
+                    raise RuntimeError(
+                        f"Generated resource pack contains a broken ZIP entry: {broken_entry}"
+                    )
+                if "pack.mcmeta" not in zf.namelist():
+                    raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
+
+            # Never truncate a pack that Minecraft may still have open. A complete,
+            # validated archive replaces the previous file in one operation.
+            os.replace(temporary_zip, output_zip)
+        finally:
+            temporary_zip.unlink(missing_ok=True)
 
     def _rename_output_to_sha1(self) -> None:
         current_zip = self.config.output_zip
