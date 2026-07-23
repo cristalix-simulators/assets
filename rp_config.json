@@ -108,6 +108,18 @@
         "CLAY_BALL"
       ],
       "nbt_key": "sim_pickaxe"
+    },
+    "chest_aura": {
+      "match_names": ["chest_aura"],
+      "items": "CLAY_BALL"
+    },
+    "chest_dpet": {
+      "match_names": ["chest_dpet"],
+      "items": "CLAY_BALL"
+    },
+    "chest_pet": {
+      "match_names": ["chest_pet"],
+      "items": "CLAY_BALL"
     }
   }
 }
