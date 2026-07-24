@@ -1,6 +1,6 @@
 {
     "start_id": 6000,
-    "count": 162,
+    "count": 163,
     "blocks": [
         {
             "id": 6000,
@@ -1185,6 +1185,13 @@
             "model": "assets/minecraft/bedrock/signs/sign_future.model",
             "java_model": "assets/minecraft/models/block/simple_block_7467.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7467.png"
+        },
+        {
+            "id": 7468,
+            "name": "starwars_sabers_fight_nevergodz_matswuuu",
+            "model": "assets/minecraft/bedrock/scenes/starwars_sabers_fight_nevergodz_matswuuu.model",
+            "java_model": "assets/minecraft/models/block/simple_block_7468.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7468.png"
         }
     ]
 }
