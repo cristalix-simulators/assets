@@ -40,12 +40,20 @@ py -3 tools/bake_chest_cit_walk_animation.py
 ```
 
 The baker keeps the eight-frame glow sheets in `mcpatcher/cit/chest/` as its
-source and writes synchronized visibility textures to
+source and writes eight synchronized visibility textures to
 `textures/cit_chest_animation/`. This is the Java item-model workaround for
-CIT's lack of animated element transforms. The movement is expanded to 16
-poses at Minecraft's 20-tick-per-second texture update rate. Each phase texture
-uses two physical 256x256 frames (hidden/visible), avoiding 4096px-tall atlases
-that older clients handle inconsistently.
+CIT's lack of animated element transforms. Each phase texture uses two physical
+256x256 frames (hidden/visible); frame interpolation keeps the 0.8-second loop
+smooth without creating additional texture files.
+
+To put the same eight-pose `walk` animation into the original Bedrock archives:
+
+```powershell
+py -3 tools/add_chest_bedrock_animations.py
+```
+
+This updates `chest_aura.model`, `chest_dpet.model`, and `chest_pet.model` in
+place. Their filenames, textures, and other archive payloads are preserved.
 
 To rebuild all four MCPatcher event skyboxes as 512x512 faces
 (1536x1024 RGB atlas, within Cristalix's custom-sky texture limit):
