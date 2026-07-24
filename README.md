@@ -43,7 +43,9 @@ The baker keeps the eight-frame glow sheets in `mcpatcher/cit/chest/` as its
 source and writes synchronized visibility textures to
 `textures/cit_chest_animation/`. This is the Java item-model workaround for
 CIT's lack of animated element transforms. The movement is expanded to 16
-poses at Minecraft's 20-tick-per-second texture update rate.
+poses at Minecraft's 20-tick-per-second texture update rate. Each phase texture
+uses two physical 256x256 frames (hidden/visible), avoiding 4096px-tall atlases
+that older clients handle inconsistently.
 
 To rebuild all four MCPatcher event skyboxes as 512x512 faces
 (1536x1024 RGB atlas, within Cristalix's custom-sky texture limit):
