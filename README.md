@@ -33,6 +33,17 @@ python tools/build_pet_models.py
 The generated `bedrock/pets/pet.model` stores the common geometry once and
 exposes pet skins as `texture`, `texture_2`, ..., `texture_108`.
 
+To bake the chest hop-and-lean animation into OptiFine CIT models:
+
+```powershell
+py -3 tools/bake_chest_cit_walk_animation.py
+```
+
+The baker keeps the eight-frame glow sheets in `mcpatcher/cit/chest/` as its
+source and writes synchronized visibility textures to
+`textures/cit_chest_animation/`. This is the Java item-model workaround for
+CIT's lack of animated element transforms.
+
 To rebuild all four MCPatcher event skyboxes as 512x512 faces
 (1536x1024 RGB atlas, within Cristalix's custom-sky texture limit):
 
