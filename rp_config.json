@@ -120,6 +120,18 @@
     "chest_pet": {
       "match_names": ["chest_pet"],
       "items": "CLAY_BALL"
+    },
+    "icechest": {
+      "match_names": ["icechest"],
+      "items": "CLAY_BALL"
+    },
+    "lavachest": {
+      "match_names": ["lavachest"],
+      "items": "CLAY_BALL"
+    },
+    "lovechest": {
+      "match_names": ["lovechest"],
+      "items": "CLAY_BALL"
     }
   }
 }
