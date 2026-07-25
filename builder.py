@@ -512,20 +512,64 @@ class PackBuilder:
             with zipfile.ZipFile(temporary_zip, "w", zipfile.ZIP_DEFLATED) as zf:
                 self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
 
-            with zipfile.ZipFile(temporary_zip, "r") as zf:
-                broken_entry = zf.testzip()
-                if broken_entry is not None:
-                    raise RuntimeError(
-                        f"Generated resource pack contains a broken ZIP entry: {broken_entry}"
-                    )
-                if "pack.mcmeta" not in zf.namelist():
-                    raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
+            self._validate_zip(temporary_zip)
 
-            # Never truncate a pack that Minecraft may still have open. A complete,
-            # validated archive replaces the previous file in one operation.
-            os.replace(temporary_zip, output_zip)
+            try:
+                os.replace(temporary_zip, output_zip)
+            except PermissionError:
+                if not output_zip.is_file():
+                    raise
+
+                # Minecraft keeps selected resource packs open on Windows. Renaming
+                # over that file fails with WinError 5, while writing to the same
+                # file object is allowed and preserves the client's open handle.
+                self._overwrite_zip_in_place(temporary_zip, output_zip)
+                print(f'Updated open resource pack in place: "{output_zip}"')
         finally:
             temporary_zip.unlink(missing_ok=True)
+
+    @staticmethod
+    def _validate_zip(path: Path) -> None:
+        with zipfile.ZipFile(path, "r") as zf:
+            broken_entry = zf.testzip()
+            if broken_entry is not None:
+                raise RuntimeError(
+                    f"Generated resource pack contains a broken ZIP entry: {broken_entry}"
+                )
+            if "pack.mcmeta" not in zf.namelist():
+                raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
+
+    @classmethod
+    def _overwrite_zip_in_place(cls, replacement_zip: Path, output_zip: Path) -> None:
+        replacement_data = replacement_zip.read_bytes()
+        previous_data = output_zip.read_bytes()
+
+        try:
+            cls._write_bytes_in_place(output_zip, replacement_data)
+            cls._validate_zip(output_zip)
+        except Exception:
+            try:
+                cls._write_bytes_in_place(output_zip, previous_data)
+                cls._validate_zip(output_zip)
+            except Exception as rollback_error:
+                raise RuntimeError(
+                    f"Failed to update and restore open resource pack: {output_zip}"
+                ) from rollback_error
+            raise
+
+    @staticmethod
+    def _write_bytes_in_place(path: Path, data: bytes) -> None:
+        with path.open("r+b", buffering=0) as output:
+            output.seek(0)
+            remaining = memoryview(data)
+            while remaining:
+                written = output.write(remaining)
+                if not written:
+                    raise OSError(f"Unable to write resource pack: {path}")
+                remaining = remaining[written:]
+            output.truncate(len(data))
+            output.flush()
+            os.fsync(output.fileno())
 
     def _rename_output_to_sha1(self) -> None:
         current_zip = self.config.output_zip
