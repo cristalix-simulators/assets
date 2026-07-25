@@ -13,6 +13,19 @@ from typing import Any, Dict, List, Optional, Tuple
 ROOT_DIR = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT_DIR / "rp_config.json"
 SHA1_OUTPUT_NAMES = {"sha1", "sha1hex"}
+IMAGE_FILE_EXTENSIONS = {
+    ".bmp",
+    ".gif",
+    ".jpeg",
+    ".jpg",
+    ".png",
+    ".tga",
+    ".webp",
+}
+IMAGE_FILE_WARNING_KB = 100
+IMAGE_FILE_WARNING_BYTES = IMAGE_FILE_WARNING_KB * 1024
+OTHER_FILE_WARNING_MB = 1
+OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
 CIT_ITEM_ALIASES = {
     # Legacy Bukkit Material.SEEDS / id 295 is wheat_seeds in the client item registry.
     "SEEDS": "wheat_seeds",
@@ -607,8 +620,10 @@ class PackBuilder:
         if not directory.exists():
             return []
         return sorted(f for f in directory.rglob(f"*{extension}") if f.is_file())
-    @staticmethod
+
+    @classmethod
     def add_folder_to_zip(
+        cls,
         zf: zipfile.ZipFile,
         folder: Path,
         arcname_base: Optional[Path] = None,
@@ -616,7 +631,50 @@ class PackBuilder:
         base = arcname_base or folder.parent
         for file in sorted(folder.rglob("*")):
             if file.is_file():
-                zf.write(file, file.relative_to(base).as_posix())
+                archive_path = file.relative_to(base).as_posix()
+                file_size = file.stat().st_size
+                cls._warn_if_oversized(archive_path, file_size)
+                if file.suffix.lower() == ".model":
+                    cls._warn_about_model_contents(file, archive_path)
+                zf.write(file, archive_path)
+
+    @classmethod
+    def _warn_about_model_contents(
+        cls,
+        model_path: Path,
+        archive_path: str,
+    ) -> None:
+        with zipfile.ZipFile(model_path, "r") as model:
+            for entry in sorted(model.infolist(), key=lambda item: item.filename):
+                if entry.is_dir():
+                    continue
+                nested_path = f"{archive_path}!/{entry.filename}"
+                cls._warn_if_oversized(nested_path, entry.file_size)
+
+    @staticmethod
+    def _warn_if_oversized(display_path: str, file_size: int) -> None:
+        extension = Path(display_path).suffix.lower()
+        if extension in IMAGE_FILE_EXTENSIONS:
+            limit = IMAGE_FILE_WARNING_BYTES
+            limit_text = f"{IMAGE_FILE_WARNING_KB} KB"
+            kind = "image"
+        else:
+            limit = OTHER_FILE_WARNING_BYTES
+            limit_text = f"{OTHER_FILE_WARNING_MB} MB"
+            kind = "file"
+
+        if file_size <= limit:
+            return
+
+        if file_size >= 1024 * 1024:
+            size_text = f"{file_size / (1024 * 1024):.2f} MB"
+        else:
+            size_text = f"{file_size / 1024:.1f} KB"
+
+        print(
+            f'WARNING: {kind} "{display_path}" is {size_text} '
+            f"(larger than {limit_text})"
+        )
 
     @staticmethod
     def sha1_file(path: Path) -> str:
