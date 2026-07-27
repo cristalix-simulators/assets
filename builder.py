@@ -2,6 +2,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import tempfile
 import zipfile
@@ -350,11 +351,24 @@ class PackBuilder:
         try:
             with zipfile.ZipFile(model_file, "r") as archive:
                 try:
-                    animation = json.loads(archive.read("model.animation"))
+                    animation_data = archive.read("model.animation")
                 except KeyError:
                     return []
+                animation = json.loads(animation_data)
         except (json.JSONDecodeError, zipfile.BadZipFile) as error:
             raise ValueError(f"Invalid model archive: {model_file}") from error
+
+        unsupported_molang = re.search(
+            rb"\b(?:ysm|eyelib)\.[A-Za-z0-9_]+|\bv\.[A-Za-z0-9_]+",
+            animation_data,
+        )
+        if unsupported_molang:
+            token = unsupported_molang.group(0).decode("ascii", errors="replace")
+            raise ValueError(
+                f'Model "{model_file}" contains unsupported Cristalix Molang '
+                f'token "{token}". Run tools/fix_cristalix_model_molang.py '
+                "for this model before building."
+            )
 
         sound_names: List[str] = []
         animations = animation.get("animations", {})
@@ -529,15 +543,12 @@ class PackBuilder:
 
             try:
                 os.replace(temporary_zip, output_zip)
-            except PermissionError:
-                if not output_zip.is_file():
-                    raise
-
-                # Minecraft keeps selected resource packs open on Windows. Renaming
-                # over that file fails with WinError 5, while writing to the same
-                # file object is allowed and preserves the client's open handle.
-                self._overwrite_zip_in_place(temporary_zip, output_zip)
-                print(f'Updated open resource pack in place: "{output_zip}"')
+            except PermissionError as error:
+                raise RuntimeError(
+                    f'Cannot replace resource pack while Minecraft has it open: '
+                    f'"{output_zip}". Close the game (or deselect the pack) and '
+                    "run the builder again. The existing pack was left untouched."
+                ) from error
         finally:
             temporary_zip.unlink(missing_ok=True)
 
@@ -551,38 +562,6 @@ class PackBuilder:
                 )
             if "pack.mcmeta" not in zf.namelist():
                 raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
-
-    @classmethod
-    def _overwrite_zip_in_place(cls, replacement_zip: Path, output_zip: Path) -> None:
-        replacement_data = replacement_zip.read_bytes()
-        previous_data = output_zip.read_bytes()
-
-        try:
-            cls._write_bytes_in_place(output_zip, replacement_data)
-            cls._validate_zip(output_zip)
-        except Exception:
-            try:
-                cls._write_bytes_in_place(output_zip, previous_data)
-                cls._validate_zip(output_zip)
-            except Exception as rollback_error:
-                raise RuntimeError(
-                    f"Failed to update and restore open resource pack: {output_zip}"
-                ) from rollback_error
-            raise
-
-    @staticmethod
-    def _write_bytes_in_place(path: Path, data: bytes) -> None:
-        with path.open("r+b", buffering=0) as output:
-            output.seek(0)
-            remaining = memoryview(data)
-            while remaining:
-                written = output.write(remaining)
-                if not written:
-                    raise OSError(f"Unable to write resource pack: {path}")
-                remaining = remaining[written:]
-            output.truncate(len(data))
-            output.flush()
-            os.fsync(output.fileno())
 
     def _rename_output_to_sha1(self) -> None:
         current_zip = self.config.output_zip
