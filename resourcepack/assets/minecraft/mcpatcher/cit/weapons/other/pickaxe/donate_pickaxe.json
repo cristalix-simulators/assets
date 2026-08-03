@@ -2,8 +2,8 @@
 	"format_version": "1.9.0",
 	"credit": "Pologony Creation Co.,Ltd.",
 	"textures": {
-		"0": "donate_pickaxe",
-		"particle": "donate_pickaxe"
+		"0": "./donate_pickaxe",
+		"particle": "./donate_pickaxe"
 	},
 	"elements": [
 		{
