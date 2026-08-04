@@ -18,6 +18,10 @@ python builder.py
 
 The default output is written to `build/resourcepack/AlienSimulator-rp-1.0.0.zip`.
 
+If Minecraft has the configured output ZIP open, the builder keeps a verified
+backup, updates the existing file in place, and validates the finished archive.
+Reload the resource pack in Minecraft after such a build.
+
 For CI/cache-friendly output names:
 
 ```bash

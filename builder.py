@@ -544,13 +544,98 @@ class PackBuilder:
             try:
                 os.replace(temporary_zip, output_zip)
             except PermissionError as error:
-                raise RuntimeError(
-                    f'Cannot replace resource pack while Minecraft has it open: '
-                    f'"{output_zip}". Close the game (or deselect the pack) and '
-                    "run the builder again. The existing pack was left untouched."
-                ) from error
+                self._overwrite_locked_zip(
+                    temporary_zip,
+                    output_zip,
+                    replace_error=error,
+                )
         finally:
             temporary_zip.unlink(missing_ok=True)
+
+    @classmethod
+    def _overwrite_locked_zip(
+        cls,
+        source_zip: Path,
+        output_zip: Path,
+        *,
+        replace_error: PermissionError,
+    ) -> None:
+        """Update a locked Windows ZIP without replacing its directory entry.
+
+        Minecraft may keep the pack open without FILE_SHARE_DELETE, which blocks
+        ``os.replace`` while still allowing writes to the existing file.  The
+        fallback keeps a byte-for-byte backup and restores it if copying or ZIP
+        validation fails.
+        """
+        if not output_zip.is_file():
+            raise RuntimeError(
+                f'Cannot replace resource pack: "{output_zip}". Verify that the '
+                "output path is writable and run the builder again."
+            ) from replace_error
+
+        fd, backup_name = tempfile.mkstemp(
+            prefix=f".{output_zip.name}.",
+            suffix=".backup",
+            dir=output_zip.parent,
+        )
+        os.close(fd)
+        backup_zip = Path(backup_name)
+        keep_backup = False
+
+        try:
+            original_sha1 = cls.sha1_file(output_zip)
+            shutil.copyfile(output_zip, backup_zip)
+            if cls.sha1_file(backup_zip) != original_sha1:
+                raise RuntimeError(
+                    f'Could not create a verified backup of "{output_zip}".'
+                )
+
+            try:
+                cls._copy_file_contents(source_zip, output_zip)
+                if cls.sha1_file(output_zip) != cls.sha1_file(source_zip):
+                    raise RuntimeError("The in-place resource pack copy is incomplete")
+                cls._validate_zip(output_zip)
+            except Exception as update_error:
+                try:
+                    cls._copy_file_contents(backup_zip, output_zip)
+                    if cls.sha1_file(output_zip) != original_sha1:
+                        raise RuntimeError("The restored resource pack does not match")
+                except Exception as restore_error:
+                    keep_backup = True
+                    raise RuntimeError(
+                        f'Updating the open resource pack failed and automatic rollback '
+                        f'also failed. The original backup is preserved at "{backup_zip}".'
+                    ) from restore_error
+
+                raise RuntimeError(
+                    f'Could not update the open resource pack "{output_zip}". '
+                    "The existing pack was restored."
+                ) from update_error
+        except RuntimeError:
+            raise
+        except OSError as fallback_error:
+            raise RuntimeError(
+                f'Cannot replace or update the open resource pack "{output_zip}". '
+                "Close Minecraft (or deselect the pack) and run the builder again."
+            ) from fallback_error
+        finally:
+            if not keep_backup:
+                backup_zip.unlink(missing_ok=True)
+
+        print(
+            f'WARNING: Resource pack is open by another process and was updated '
+            f'in place: "{output_zip}". Reload the pack in Minecraft to use the '
+            "new contents."
+        )
+
+    @staticmethod
+    def _copy_file_contents(source: Path, destination: Path) -> None:
+        with source.open("rb") as source_file, destination.open("r+b") as output_file:
+            output_file.seek(0)
+            shutil.copyfileobj(source_file, output_file, length=1024 * 1024)
+            output_file.truncate()
+            output_file.flush()
+            os.fsync(output_file.fileno())
 
     @staticmethod
     def _validate_zip(path: Path) -> None:
