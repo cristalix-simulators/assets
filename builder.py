@@ -27,6 +27,8 @@ IMAGE_FILE_WARNING_KB = 100
 IMAGE_FILE_WARNING_BYTES = IMAGE_FILE_WARNING_KB * 1024
 OTHER_FILE_WARNING_MB = 1
 OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
+DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
+DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
 CIT_ITEM_ALIASES = {
     # Legacy Bukkit Material.SEEDS / id 295 is wheat_seeds in the client item registry.
     "SEEDS": "wheat_seeds",
@@ -150,6 +152,65 @@ def resolve_path(value: Any, base_dir: Path) -> Path:
     if path.is_absolute():
         return path
     return (base_dir / path).resolve()
+
+
+def bundle_donate_icons(
+    directory: Path = DONATE_ICONS_DIR,
+    size: int = 32,
+    alpha_threshold: int = 128,
+) -> List[Path]:
+    """Resize donation icons and remove semi-transparent resize fringes.
+
+    Banners are intentionally excluded. Each icon keeps its aspect ratio, is
+    centered on a transparent square canvas, and receives binary alpha so the
+    game client cannot blur partially transparent edge pixels.
+    """
+    if size <= 0:
+        raise ValueError("Icon size must be greater than zero")
+    if not 0 <= alpha_threshold <= 255:
+        raise ValueError("Alpha threshold must be between 0 and 255")
+    if not directory.is_dir():
+        raise FileNotFoundError(f"Donation icon directory was not found: {directory}")
+
+    try:
+        from PIL import Image
+    except ImportError as error:
+        raise RuntimeError(
+            "Pillow is required to bundle donation icons. Install it with "
+            '"py -m pip install Pillow".'
+        ) from error
+
+    processed: List[Path] = []
+    for path in sorted(directory.glob("*.png")):
+        if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES):
+            continue
+
+        with Image.open(path) as source:
+            icon = source.convert("RGBA")
+
+        icon.thumbnail((size, size), Image.Resampling.LANCZOS)
+        canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        offset = ((size - icon.width) // 2, (size - icon.height) // 2)
+        canvas.alpha_composite(icon, offset)
+
+        red, green, blue, alpha = canvas.split()
+        alpha = alpha.point(lambda value: 255 if value >= alpha_threshold else 0)
+        canvas = Image.merge("RGBA", (red, green, blue, alpha))
+
+        temporary_path = path.with_name(f".{path.name}.tmp")
+        try:
+            canvas.save(temporary_path, format="PNG", optimize=True)
+            temporary_path.replace(path)
+        finally:
+            temporary_path.unlink(missing_ok=True)
+
+        processed.append(path)
+        print(
+            f'Bundled donation icon "{path.name}" as {size}x{size} '
+            f"with alpha threshold {alpha_threshold}"
+        )
+
+    return processed
 
 
 class PackBuilder:
@@ -760,12 +821,45 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--name", help="Override project name.")
     parser.add_argument("--version", help="Override project version.")
+    parser.add_argument(
+        "--bundle-donate-icons",
+        action="store_true",
+        help="Resize storage/alien/donate icons and remove partial edge alpha.",
+    )
+    parser.add_argument(
+        "--donate-icon-size",
+        type=int,
+        default=32,
+        help="Square size for bundled donation icons (default: 32).",
+    )
+    parser.add_argument(
+        "--donate-alpha-threshold",
+        type=int,
+        default=128,
+        help="Alpha values below this become transparent; others become opaque.",
+    )
+    parser.add_argument(
+        "--icons-only",
+        action="store_true",
+        help="Process donation icons without building the resource-pack zip.",
+    )
     return parser.parse_args()
 
 
 
 def main() -> None:
     args = parse_args()
+    if args.icons_only and not args.bundle_donate_icons:
+        raise ValueError("--icons-only requires --bundle-donate-icons")
+
+    if args.bundle_donate_icons:
+        bundle_donate_icons(
+            size=args.donate_icon_size,
+            alpha_threshold=args.donate_alpha_threshold,
+        )
+        if args.icons_only:
+            return
+
     config_path = Path(args.config)
     config = Config.load(config_path)
     config_dir = config_path.resolve().parent
