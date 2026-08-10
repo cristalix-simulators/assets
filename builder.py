@@ -27,6 +27,8 @@ IMAGE_FILE_WARNING_KB = 100
 IMAGE_FILE_WARNING_BYTES = IMAGE_FILE_WARNING_KB * 1024
 OTHER_FILE_WARNING_MB = 1
 OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
+DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
+DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
 CIT_ITEM_ALIASES = {
     # Legacy Bukkit Material.SEEDS / id 295 is wheat_seeds in the client item registry.
     "SEEDS": "wheat_seeds",
@@ -150,6 +152,65 @@ def resolve_path(value: Any, base_dir: Path) -> Path:
     if path.is_absolute():
         return path
     return (base_dir / path).resolve()
+
+
+def bundle_donate_icons(
+    directory: Path = DONATE_ICONS_DIR,
+    size: int = 32,
+    alpha_threshold: int = 128,
+) -> List[Path]:
+    """Resize donation icons and remove semi-transparent resize fringes.
+
+    Banners are intentionally excluded. Each icon keeps its aspect ratio, is
+    centered on a transparent square canvas, and receives binary alpha so the
+    game client cannot blur partially transparent edge pixels.
+    """
+    if size <= 0:
+        raise ValueError("Icon size must be greater than zero")
+    if not 0 <= alpha_threshold <= 255:
+        raise ValueError("Alpha threshold must be between 0 and 255")
+    if not directory.is_dir():
+        raise FileNotFoundError(f"Donation icon directory was not found: {directory}")
+
+    try:
+        from PIL import Image
+    except ImportError as error:
+        raise RuntimeError(
+            "Pillow is required to bundle donation icons. Install it with "
+            '"py -m pip install Pillow".'
+        ) from error
+
+    processed: List[Path] = []
+    for path in sorted(directory.glob("*.png")):
+        if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES):
+            continue
+
+        with Image.open(path) as source:
+            icon = source.convert("RGBA")
+
+        icon.thumbnail((size, size), Image.Resampling.LANCZOS)
+        canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        offset = ((size - icon.width) // 2, (size - icon.height) // 2)
+        canvas.alpha_composite(icon, offset)
+
+        red, green, blue, alpha = canvas.split()
+        alpha = alpha.point(lambda value: 255 if value >= alpha_threshold else 0)
+        canvas = Image.merge("RGBA", (red, green, blue, alpha))
+
+        temporary_path = path.with_name(f".{path.name}.tmp")
+        try:
+            canvas.save(temporary_path, format="PNG", optimize=True)
+            temporary_path.replace(path)
+        finally:
+            temporary_path.unlink(missing_ok=True)
+
+        processed.append(path)
+        print(
+            f'Bundled donation icon "{path.name}" as {size}x{size} '
+            f"with alpha threshold {alpha_threshold}"
+        )
+
+    return processed
 
 
 class PackBuilder:
@@ -544,13 +605,98 @@ class PackBuilder:
             try:
                 os.replace(temporary_zip, output_zip)
             except PermissionError as error:
-                raise RuntimeError(
-                    f'Cannot replace resource pack while Minecraft has it open: '
-                    f'"{output_zip}". Close the game (or deselect the pack) and '
-                    "run the builder again. The existing pack was left untouched."
-                ) from error
+                self._overwrite_locked_zip(
+                    temporary_zip,
+                    output_zip,
+                    replace_error=error,
+                )
         finally:
             temporary_zip.unlink(missing_ok=True)
+
+    @classmethod
+    def _overwrite_locked_zip(
+        cls,
+        source_zip: Path,
+        output_zip: Path,
+        *,
+        replace_error: PermissionError,
+    ) -> None:
+        """Update a locked Windows ZIP without replacing its directory entry.
+
+        Minecraft may keep the pack open without FILE_SHARE_DELETE, which blocks
+        ``os.replace`` while still allowing writes to the existing file.  The
+        fallback keeps a byte-for-byte backup and restores it if copying or ZIP
+        validation fails.
+        """
+        if not output_zip.is_file():
+            raise RuntimeError(
+                f'Cannot replace resource pack: "{output_zip}". Verify that the '
+                "output path is writable and run the builder again."
+            ) from replace_error
+
+        fd, backup_name = tempfile.mkstemp(
+            prefix=f".{output_zip.name}.",
+            suffix=".backup",
+            dir=output_zip.parent,
+        )
+        os.close(fd)
+        backup_zip = Path(backup_name)
+        keep_backup = False
+
+        try:
+            original_sha1 = cls.sha1_file(output_zip)
+            shutil.copyfile(output_zip, backup_zip)
+            if cls.sha1_file(backup_zip) != original_sha1:
+                raise RuntimeError(
+                    f'Could not create a verified backup of "{output_zip}".'
+                )
+
+            try:
+                cls._copy_file_contents(source_zip, output_zip)
+                if cls.sha1_file(output_zip) != cls.sha1_file(source_zip):
+                    raise RuntimeError("The in-place resource pack copy is incomplete")
+                cls._validate_zip(output_zip)
+            except Exception as update_error:
+                try:
+                    cls._copy_file_contents(backup_zip, output_zip)
+                    if cls.sha1_file(output_zip) != original_sha1:
+                        raise RuntimeError("The restored resource pack does not match")
+                except Exception as restore_error:
+                    keep_backup = True
+                    raise RuntimeError(
+                        f'Updating the open resource pack failed and automatic rollback '
+                        f'also failed. The original backup is preserved at "{backup_zip}".'
+                    ) from restore_error
+
+                raise RuntimeError(
+                    f'Could not update the open resource pack "{output_zip}". '
+                    "The existing pack was restored."
+                ) from update_error
+        except RuntimeError:
+            raise
+        except OSError as fallback_error:
+            raise RuntimeError(
+                f'Cannot replace or update the open resource pack "{output_zip}". '
+                "Close Minecraft (or deselect the pack) and run the builder again."
+            ) from fallback_error
+        finally:
+            if not keep_backup:
+                backup_zip.unlink(missing_ok=True)
+
+        print(
+            f'WARNING: Resource pack is open by another process and was updated '
+            f'in place: "{output_zip}". Reload the pack in Minecraft to use the '
+            "new contents."
+        )
+
+    @staticmethod
+    def _copy_file_contents(source: Path, destination: Path) -> None:
+        with source.open("rb") as source_file, destination.open("r+b") as output_file:
+            output_file.seek(0)
+            shutil.copyfileobj(source_file, output_file, length=1024 * 1024)
+            output_file.truncate()
+            output_file.flush()
+            os.fsync(output_file.fileno())
 
     @staticmethod
     def _validate_zip(path: Path) -> None:
@@ -675,12 +821,45 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--name", help="Override project name.")
     parser.add_argument("--version", help="Override project version.")
+    parser.add_argument(
+        "--bundle-donate-icons",
+        action="store_true",
+        help="Resize storage/alien/donate icons and remove partial edge alpha.",
+    )
+    parser.add_argument(
+        "--donate-icon-size",
+        type=int,
+        default=32,
+        help="Square size for bundled donation icons (default: 32).",
+    )
+    parser.add_argument(
+        "--donate-alpha-threshold",
+        type=int,
+        default=128,
+        help="Alpha values below this become transparent; others become opaque.",
+    )
+    parser.add_argument(
+        "--icons-only",
+        action="store_true",
+        help="Process donation icons without building the resource-pack zip.",
+    )
     return parser.parse_args()
 
 
 
 def main() -> None:
     args = parse_args()
+    if args.icons_only and not args.bundle_donate_icons:
+        raise ValueError("--icons-only requires --bundle-donate-icons")
+
+    if args.bundle_donate_icons:
+        bundle_donate_icons(
+            size=args.donate_icon_size,
+            alpha_threshold=args.donate_alpha_threshold,
+        )
+        if args.icons_only:
+            return
+
     config_path = Path(args.config)
     config = Config.load(config_path)
     config_dir = config_path.resolve().parent

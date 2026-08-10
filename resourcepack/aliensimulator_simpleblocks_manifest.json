@@ -1,6 +1,6 @@
 {
     "start_id": 6000,
-    "count": 163,
+    "count": 168,
     "blocks": [
         {
             "id": 6000,
@@ -1192,6 +1192,41 @@
             "model": "assets/minecraft/bedrock/scenes/starwars_sabers_fight_nevergodz_matswuuu.model",
             "java_model": "assets/minecraft/models/block/simple_block_7468.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7468.png"
+        },
+        {
+            "id": 7469,
+            "category": "decorations",
+            "name": "furniture_graffiti_1",
+            "java_model": "assets/minecraft/models/block/simple_block_7469.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7469.png"
+        },
+        {
+            "id": 7470,
+            "category": "decorations",
+            "name": "furniture_graffiti_2",
+            "java_model": "assets/minecraft/models/block/simple_block_7470.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7470.png"
+        },
+        {
+            "id": 7471,
+            "category": "decorations",
+            "name": "furniture_graffiti_3",
+            "java_model": "assets/minecraft/models/block/simple_block_7471.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7471.png"
+        },
+        {
+            "id": 7472,
+            "category": "decorations",
+            "name": "furniture_graffiti_4",
+            "java_model": "assets/minecraft/models/block/simple_block_7472.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7472.png"
+        },
+        {
+            "id": 7473,
+            "category": "decorations",
+            "name": "furniture_graffiti_5",
+            "java_model": "assets/minecraft/models/block/simple_block_7473.json",
+            "texture": "assets/minecraft/textures/blocks/simple_block_7473.png"
         }
     ]
 }
