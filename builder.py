@@ -197,6 +197,7 @@ def bundle_donate_icons(
         if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES):
             continue
 
+        # Event launch artwork is shown larger than ordinary donation items.
         target_size = 128 if path.name.startswith(EVENT_ICON_PREFIX) else size
 
         with Image.open(path) as source:
