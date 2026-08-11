@@ -1,5 +1,6 @@
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
@@ -29,6 +30,18 @@ OTHER_FILE_WARNING_MB = 1
 OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
 DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
 DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
+EVENT_ICON_PREFIX = "event-"
+EVENT_CIT_DIR = (
+    ROOT_DIR
+    / "resourcepack"
+    / "assets"
+    / "minecraft"
+    / "mcpatcher"
+    / "cit"
+    / "donate"
+    / "events"
+)
+DONATE_UI_DIR = ROOT_DIR / "resourcepack" / "assets" / "simulator" / "textures" / "donate"
 CIT_ITEM_ALIASES = {
     # Legacy Bukkit Material.SEEDS / id 295 is wheat_seeds in the client item registry.
     "SEEDS": "wheat_seeds",
@@ -156,7 +169,7 @@ def resolve_path(value: Any, base_dir: Path) -> Path:
 
 def bundle_donate_icons(
     directory: Path = DONATE_ICONS_DIR,
-    size: int = 32,
+    size: int = 64,
     alpha_threshold: int = 128,
 ) -> List[Path]:
     """Resize donation icons and remove semi-transparent resize fringes.
@@ -205,6 +218,15 @@ def bundle_donate_icons(
             temporary_path.unlink(missing_ok=True)
 
         processed.append(path)
+        if path.name.startswith(EVENT_ICON_PREFIX):
+            EVENT_CIT_DIR.mkdir(parents=True, exist_ok=True)
+            cit_path = EVENT_CIT_DIR / path.name
+            shutil.copy2(path, cit_path)
+            print(f'Added event icon "{path.name}" to CIT item textures')
+        if path.name == "event-start.png":
+            DONATE_UI_DIR.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, DONATE_UI_DIR / path.name)
+            print(f'Updated donation UI icon "{path.name}"')
         print(
             f'Bundled donation icon "{path.name}" as {size}x{size} '
             f"with alpha threshold {alpha_threshold}"
@@ -698,8 +720,8 @@ class PackBuilder:
             output_file.flush()
             os.fsync(output_file.fileno())
 
-    @staticmethod
-    def _validate_zip(path: Path) -> None:
+    @classmethod
+    def _validate_zip(cls, path: Path) -> None:
         with zipfile.ZipFile(path, "r") as zf:
             broken_entry = zf.testzip()
             if broken_entry is not None:
@@ -708,6 +730,17 @@ class PackBuilder:
                 )
             if "pack.mcmeta" not in zf.namelist():
                 raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
+            for name in zf.namelist():
+                if cls._is_pet_model_path(name):
+                    _, fixed_pixels = cls._normalize_pet_model_alpha(
+                        zf.read(name),
+                        name,
+                    )
+                    if fixed_pixels:
+                        raise RuntimeError(
+                            f"Generated resource pack still contains {fixed_pixels} "
+                            f"partial-alpha pet skin pixels in {name}"
+                        )
 
     def _rename_output_to_sha1(self) -> None:
         current_zip = self.config.output_zip
@@ -761,7 +794,98 @@ class PackBuilder:
                 cls._warn_if_oversized(archive_path, file_size)
                 if file.suffix.lower() == ".model":
                     cls._warn_about_model_contents(file, archive_path)
-                zf.write(file, archive_path)
+                if cls._is_pet_model_path(archive_path):
+                    payload, fixed_pixels = cls._normalize_pet_model_alpha(
+                        file.read_bytes(),
+                        archive_path,
+                    )
+                    zf.writestr(archive_path, payload)
+                    if fixed_pixels:
+                        print(
+                            f'Bundled pet model "{archive_path}" and normalized '
+                            f"{fixed_pixels} partial-alpha skin pixels"
+                        )
+                else:
+                    zf.write(file, archive_path)
+
+    @staticmethod
+    def _is_pet_model_path(archive_path: str) -> bool:
+        normalized = archive_path.replace("\\", "/").lower()
+        return (
+            normalized.startswith("assets/minecraft/bedrock/pets/")
+            and normalized.endswith(".model")
+        )
+
+    @staticmethod
+    def _normalize_pet_model_alpha(
+        model_payload: bytes,
+        display_path: str,
+    ) -> Tuple[bytes, int]:
+        """Make visible pet-skin texels opaque while preserving transparent backgrounds."""
+        try:
+            from PIL import Image
+        except ImportError as error:
+            raise RuntimeError(
+                "Pillow is required to validate alpha in pet model skins. Install it "
+                'with "py -m pip install Pillow".'
+            ) from error
+
+        source_buffer = io.BytesIO(model_payload)
+        output_buffer = io.BytesIO()
+        fixed_pixels = 0
+        png_count = 0
+
+        try:
+            source_archive = zipfile.ZipFile(source_buffer, "r")
+        except zipfile.BadZipFile as error:
+            raise RuntimeError(f"Invalid pet model archive: {display_path}") from error
+
+        with source_archive:
+            broken_entry = source_archive.testzip()
+            if broken_entry is not None:
+                raise RuntimeError(
+                    f"Broken pet model entry: {display_path}!/{broken_entry}"
+                )
+            with zipfile.ZipFile(
+                output_buffer,
+                "w",
+                compression=zipfile.ZIP_DEFLATED,
+                compresslevel=9,
+            ) as output_archive:
+                output_archive.comment = source_archive.comment
+                for entry in source_archive.infolist():
+                    payload = source_archive.read(entry)
+                    if entry.filename.lower().endswith(".png"):
+                        png_count += 1
+                        nested_path = f"{display_path}!/{entry.filename}"
+                        try:
+                            with Image.open(io.BytesIO(payload)) as source_image:
+                                source_image.load()
+                                image = source_image.convert("RGBA")
+                        except Exception as error:
+                            raise RuntimeError(
+                                f"Cannot decode pet skin PNG: {nested_path}"
+                            ) from error
+
+                        alpha = image.getchannel("A")
+                        histogram = alpha.histogram()
+                        if sum(histogram[1:]) == 0:
+                            raise RuntimeError(
+                                f"Pet skin is fully transparent: {nested_path}"
+                            )
+                        partial_pixels = sum(histogram[1:255])
+                        if partial_pixels:
+                            alpha = alpha.point(lambda value: 255 if value > 0 else 0)
+                            image.putalpha(alpha)
+                            normalized_png = io.BytesIO()
+                            image.save(normalized_png, format="PNG", optimize=True)
+                            payload = normalized_png.getvalue()
+                            fixed_pixels += partial_pixels
+                    output_archive.writestr(entry, payload)
+
+        if png_count == 0:
+            raise RuntimeError(f"Pet model contains no PNG skins: {display_path}")
+        return output_buffer.getvalue(), fixed_pixels
 
     @classmethod
     def _warn_about_model_contents(
@@ -829,8 +953,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--donate-icon-size",
         type=int,
-        default=32,
-        help="Square size for bundled donation icons (default: 32).",
+        default=64,
+        help="Square size for bundled donation icons (default: 64).",
     )
     parser.add_argument(
         "--donate-alpha-threshold",

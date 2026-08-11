@@ -120,6 +120,26 @@
     "chest_pet": {
       "match_names": ["chest_pet"],
       "items": "CLAY_BALL"
+    },
+    "event-egg-rescue": {
+      "match_names": ["event-egg-rescue"],
+      "items": "CLAY_BALL"
+    },
+    "event-galactic-boss": {
+      "match_names": ["event-galactic-boss"],
+      "items": "CLAY_BALL"
+    },
+    "event-meteor-shower": {
+      "match_names": ["event-meteor-shower"],
+      "items": "CLAY_BALL"
+    },
+    "event-star-expedition": {
+      "match_names": ["event-star-expedition"],
+      "items": "CLAY_BALL"
+    },
+    "event-start": {
+      "match_names": ["event-start"],
+      "items": "CLAY_BALL"
     }
   }
 }
