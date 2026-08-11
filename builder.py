@@ -197,6 +197,8 @@ def bundle_donate_icons(
         if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES):
             continue
 
+        target_size = 128 if path.name.startswith(EVENT_ICON_PREFIX) else size
+
         with Image.open(path) as source:
             icon = source.convert("RGBA")
 
@@ -205,7 +207,7 @@ def bundle_donate_icons(
             raise ValueError(f'Donation icon is fully transparent: "{path}"')
         icon = icon.crop(visible_bounds)
 
-        content_size = max(1, size - max(4, round(size * 0.06)))
+        content_size = max(1, target_size - max(4, round(target_size * 0.06)))
         scale = min(content_size / icon.width, content_size / icon.height)
         resized_size = (
             max(1, round(icon.width * scale)),
@@ -221,8 +223,11 @@ def bundle_donate_icons(
                 else Image.Resampling.NEAREST
             )
             icon = icon.resize(resized_size, resampling)
-        canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-        offset = ((size - icon.width) // 2, (size - icon.height) // 2)
+        canvas = Image.new("RGBA", (target_size, target_size), (0, 0, 0, 0))
+        offset = (
+            (target_size - icon.width) // 2,
+            (target_size - icon.height) // 2,
+        )
         canvas.alpha_composite(icon, offset)
 
         if alpha_threshold is not None:
@@ -244,7 +249,7 @@ def bundle_donate_icons(
             shutil.copy2(path, cit_path)
             print(f'Added event icon "{path.name}" to CIT item textures')
         print(
-            f'Bundled donation icon "{path.name}" as {size}x{size} '
+            f'Bundled donation icon "{path.name}" as {target_size}x{target_size} '
             f"with {icon.width}x{icon.height} visible content"
         )
 
