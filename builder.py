@@ -170,17 +170,17 @@ def resolve_path(value: Any, base_dir: Path) -> Path:
 def bundle_donate_icons(
     directory: Path = DONATE_ICONS_DIR,
     size: int = 64,
-    alpha_threshold: int = 128,
+    alpha_threshold: Optional[int] = None,
 ) -> List[Path]:
-    """Resize donation icons and remove semi-transparent resize fringes.
+    """Crop, scale, and center donation icons on a consistent square canvas.
 
     Banners are intentionally excluded. Each icon keeps its aspect ratio, is
-    centered on a transparent square canvas, and receives binary alpha so the
-    game client cannot blur partially transparent edge pixels.
+    fitted by its visible alpha bounds, and is centered with a small margin.
+    Soft alpha is preserved by default so diagonal edges remain antialiased.
     """
     if size <= 0:
         raise ValueError("Icon size must be greater than zero")
-    if not 0 <= alpha_threshold <= 255:
+    if alpha_threshold is not None and not 0 <= alpha_threshold <= 255:
         raise ValueError("Alpha threshold must be between 0 and 255")
     if not directory.is_dir():
         raise FileNotFoundError(f"Donation icon directory was not found: {directory}")
@@ -201,14 +201,26 @@ def bundle_donate_icons(
         with Image.open(path) as source:
             icon = source.convert("RGBA")
 
-        icon.thumbnail((size, size), Image.Resampling.LANCZOS)
+        visible_bounds = icon.getchannel("A").getbbox()
+        if visible_bounds is None:
+            raise ValueError(f'Donation icon is fully transparent: "{path}"')
+        icon = icon.crop(visible_bounds)
+
+        content_size = max(1, size - max(4, round(size * 0.06)))
+        scale = min(content_size / icon.width, content_size / icon.height)
+        resized_size = (
+            max(1, round(icon.width * scale)),
+            max(1, round(icon.height * scale)),
+        )
+        icon = icon.resize(resized_size, Image.Resampling.LANCZOS)
         canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
         offset = ((size - icon.width) // 2, (size - icon.height) // 2)
         canvas.alpha_composite(icon, offset)
 
-        red, green, blue, alpha = canvas.split()
-        alpha = alpha.point(lambda value: 255 if value >= alpha_threshold else 0)
-        canvas = Image.merge("RGBA", (red, green, blue, alpha))
+        if alpha_threshold is not None:
+            red, green, blue, alpha = canvas.split()
+            alpha = alpha.point(lambda value: 255 if value >= alpha_threshold else 0)
+            canvas = Image.merge("RGBA", (red, green, blue, alpha))
 
         temporary_path = path.with_name(f".{path.name}.tmp")
         try:
@@ -229,7 +241,7 @@ def bundle_donate_icons(
             print(f'Updated donation UI icon "{path.name}"')
         print(
             f'Bundled donation icon "{path.name}" as {size}x{size} '
-            f"with alpha threshold {alpha_threshold}"
+            f"with {icon.width}x{icon.height} visible content"
         )
 
     return processed
@@ -959,8 +971,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--donate-alpha-threshold",
         type=int,
-        default=128,
-        help="Alpha values below this become transparent; others become opaque.",
+        help="Optional binary alpha threshold; omitted to preserve smooth edges.",
     )
     parser.add_argument(
         "--icons-only",
