@@ -397,10 +397,9 @@ class PackBuilder:
                         f' with match "{match_name}"'
                     )
                 else:
-                    texture_item = base_props["_textureItem"]
                     props = self.make_output_props(
                         base_props,
-                        {f"texture.{texture_item}": name},
+                        {"texture": name},
                     )
                     print(
                         f'Writing texture properties for "{rel_path.as_posix()}"'
