@@ -41,7 +41,6 @@ EVENT_CIT_DIR = (
     / "donate"
     / "events"
 )
-DONATE_UI_DIR = ROOT_DIR / "resourcepack" / "assets" / "simulator" / "textures" / "donate"
 CIT_ITEM_ALIASES = {
     # Legacy Bukkit Material.SEEDS / id 295 is wheat_seeds in the client item registry.
     "SEEDS": "wheat_seeds",
@@ -212,7 +211,16 @@ def bundle_donate_icons(
             max(1, round(icon.width * scale)),
             max(1, round(icon.height * scale)),
         )
-        icon = icon.resize(resized_size, Image.Resampling.LANCZOS)
+        if resized_size != icon.size:
+            # Preserve authored pixel edges when a small icon needs enlarging.
+            # Lanczos is only useful while reducing a genuinely larger source;
+            # using it for 32/64 px upscales is what caused blurry donation art.
+            resampling = (
+                Image.Resampling.LANCZOS
+                if scale < 1
+                else Image.Resampling.NEAREST
+            )
+            icon = icon.resize(resized_size, resampling)
         canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
         offset = ((size - icon.width) // 2, (size - icon.height) // 2)
         canvas.alpha_composite(icon, offset)
@@ -235,10 +243,6 @@ def bundle_donate_icons(
             cit_path = EVENT_CIT_DIR / path.name
             shutil.copy2(path, cit_path)
             print(f'Added event icon "{path.name}" to CIT item textures')
-        if path.name == "event-start.png":
-            DONATE_UI_DIR.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(path, DONATE_UI_DIR / path.name)
-            print(f'Updated donation UI icon "{path.name}"')
         print(
             f'Bundled donation icon "{path.name}" as {size}x{size} '
             f"with {icon.width}x{icon.height} visible content"
