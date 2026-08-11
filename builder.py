@@ -30,6 +30,7 @@ OTHER_FILE_WARNING_MB = 1
 OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
 DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
 DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
+DONATE_ICON_EXCLUDED_KEYWORDS = ("booster",)
 EVENT_ICON_PREFIX = "event-"
 EVENT_CIT_DIR = (
     ROOT_DIR
@@ -173,9 +174,10 @@ def bundle_donate_icons(
 ) -> List[Path]:
     """Crop, scale, and center donation icons on a consistent square canvas.
 
-    Banners are intentionally excluded. Each icon keeps its aspect ratio, is
-    fitted by its visible alpha bounds, and is centered with a small margin.
-    Soft alpha is preserved by default so diagonal edges remain antialiased.
+    Banners and authored pixel-art boosters are intentionally excluded. Each
+    processed icon keeps its aspect ratio, is fitted by its visible alpha
+    bounds, and is centered with a small margin. Soft alpha is preserved by
+    default so diagonal edges remain antialiased.
     """
     if size <= 0:
         raise ValueError("Icon size must be greater than zero")
@@ -194,7 +196,10 @@ def bundle_donate_icons(
 
     processed: List[Path] = []
     for path in sorted(directory.glob("*.png")):
-        if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES):
+        if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES) or any(
+            keyword in path.stem.lower()
+            for keyword in DONATE_ICON_EXCLUDED_KEYWORDS
+        ):
             continue
 
         # Event launch artwork is shown larger than ordinary donation items.
