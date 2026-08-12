@@ -31,7 +31,6 @@ OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
 DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
 DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
 DONATE_ICON_EXCLUDED_KEYWORDS = ("booster",)
-EVENT_ICON_PREFIX = "event-"
 EVENT_CIT_DIR = (
     ROOT_DIR
     / "resourcepack"
@@ -195,15 +194,14 @@ def bundle_donate_icons(
         ) from error
 
     processed: List[Path] = []
-    for path in sorted(directory.glob("*.png")):
+    for path in sorted(directory.rglob("*.png")):
         if path.name.startswith(DONATE_ICON_EXCLUDED_PREFIXES) or any(
             keyword in path.stem.lower()
             for keyword in DONATE_ICON_EXCLUDED_KEYWORDS
         ):
             continue
 
-        # Event launch artwork is shown larger than ordinary donation items.
-        target_size = 128 if path.name.startswith(EVENT_ICON_PREFIX) else size
+        target_size = size
 
         with Image.open(path) as source:
             icon = source.convert("RGBA")
