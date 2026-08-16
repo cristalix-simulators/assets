@@ -109,6 +109,41 @@
       ],
       "nbt_key": "sim_pickaxe"
     },
+    "laser_pistol": {
+      "match_names": ["laser_pistol"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_pistol": {
+      "match_names": ["ntk_laser_pistol"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_rifle": {
+      "match_names": ["ntk_laser_rifle"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_blinker_gun": {
+      "match_names": ["ntk_blinker_gun"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_anti_gravity_gun": {
+      "match_names": ["ntk_anti_gravity_gun"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_block_identifier": {
+      "match_names": ["ntk_block_identifier"],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_blade": {
+      "match_names": ["ntk_laser_blade"],
+      "items": "DIAMOND_SWORD",
+      "nbt_key": "sim_weapon"
+    },
     "chest_aura": {
       "match_names": ["chest_aura"],
       "items": "CLAY_BALL"

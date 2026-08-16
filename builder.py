@@ -285,6 +285,7 @@ class PackBuilder:
             self._copy_mcpatcher_non_cit_assets(in_minecraft_dir, out_minecraft_dir)
             self._copy_model_files(in_minecraft_dir, out_minecraft_dir)
             self._copy_standard_minecraft_assets(in_minecraft_dir, out_minecraft_dir)
+            self._write_cit_properties_index(out_minecraft_dir)
             self._copy_extra_asset_namespaces(temp_dir)
             self._copy_root_pack_files(temp_dir)
             self._write_zip(temp_dir)
@@ -586,6 +587,26 @@ class PackBuilder:
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(src, dst)
 
+    @staticmethod
+    def _write_cit_properties_index(out_minecraft_dir: Path) -> None:
+        """Generate Cristalix's mandatory index for every packed CIT rule."""
+        mcpatcher_root = out_minecraft_dir / "mcpatcher"
+        cit_root = mcpatcher_root / "cit"
+        properties = sorted(
+            path.relative_to(out_minecraft_dir).as_posix()
+            for path in cit_root.rglob("*.properties")
+            if path.is_file()
+        ) if cit_root.exists() else []
+
+        index_path = mcpatcher_root / "cit_properties"
+        if not properties:
+            index_path.unlink(missing_ok=True)
+            return
+
+        index_path.parent.mkdir(parents=True, exist_ok=True)
+        index_path.write_text("\n".join(properties) + "\n", encoding="utf-8")
+        print(f"Indexed {len(properties)} CIT properties")
+
     def _copy_standard_minecraft_assets(
         self,
         in_minecraft_dir: Path,
@@ -754,6 +775,27 @@ class PackBuilder:
                 )
             if "pack.mcmeta" not in zf.namelist():
                 raise RuntimeError("Generated resource pack does not contain pack.mcmeta")
+            cit_properties = sorted(
+                name.removeprefix("assets/minecraft/")
+                for name in zf.namelist()
+                if name.startswith("assets/minecraft/mcpatcher/cit/")
+                and name.endswith(".properties")
+            )
+            if cit_properties:
+                index_name = "assets/minecraft/mcpatcher/cit_properties"
+                if index_name not in zf.namelist():
+                    raise RuntimeError(
+                        "Generated resource pack contains CIT rules but no cit_properties index"
+                    )
+                indexed = sorted(
+                    line.strip()
+                    for line in zf.read(index_name).decode("utf-8").splitlines()
+                    if line.strip()
+                )
+                if indexed != cit_properties:
+                    raise RuntimeError(
+                        "Generated cit_properties index does not exactly match packed CIT rules"
+                    )
             for name in zf.namelist():
                 if cls._is_pet_model_path(name):
                     _, fixed_pixels = cls._normalize_pet_model_alpha(
