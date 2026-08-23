@@ -27,7 +27,6 @@
     "hatchet": "STONE_AXE",
     "cleaver": "STONE_AXE",
     "chopper": "STONE_AXE",
-
     "sword": "DIAMOND_SWORD",
     "trident": "DIAMOND_SWORD",
     "spear": "DIAMOND_SWORD",
@@ -47,9 +46,7 @@
     "revolver": "DIAMOND_SWORD",
     "rifle": "DIAMOND_SWORD",
     "musket": "DIAMOND_SWORD",
-
     "seeds": "SEEDS",
-
     "bread": "COOKIE",
     "meat": "COOKIE",
     "fish": "COOKIE",
@@ -61,32 +58,37 @@
     "pie": "COOKIE",
     "fruit": "COOKIE",
     "pepper": "COOKIE",
-
     "food": "COOKIE",
     "meal": "COOKIE",
     "snack": "COOKIE",
     "ration": "COOKIE",
     "flower": "RED_ROSE",
-
     "potion": "POTION",
-
     "pruner": "shears"
   },
   "cit_entries": {
     "blackberry_seeds": {
-      "match_names": ["blackberry_seeds"],
+      "match_names": [
+        "blackberry_seeds"
+      ],
       "items": "SEEDS"
     },
     "carrot_seeds": {
-      "match_names": ["carrot_seeds"],
+      "match_names": [
+        "carrot_seeds"
+      ],
       "items": "SEEDS"
     },
     "corn_seeds": {
-      "match_names": ["corn_seeds"],
+      "match_names": [
+        "corn_seeds"
+      ],
       "items": "SEEDS"
     },
     "donate_pickaxe": {
-      "match_names": ["donate_pickaxe"],
+      "match_names": [
+        "donate_pickaxe"
+      ],
       "items": [
         "IRON_PICKAXE",
         "WOODEN_PICKAXE",
@@ -98,7 +100,9 @@
       "nbt_key": "sim_pickaxe"
     },
     "pickaxe": {
-      "match_names": ["pickaxe"],
+      "match_names": [
+        "pickaxe"
+      ],
       "items": [
         "IRON_PICKAXE",
         "WOODEN_PICKAXE",
@@ -110,70 +114,130 @@
       "nbt_key": "sim_pickaxe"
     },
     "laser_pistol": {
-      "match_names": ["laser_pistol"],
+      "match_names": [
+        "laser_pistol"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_laser_pistol": {
-      "match_names": ["ntk_laser_pistol"],
+      "match_names": [
+        "ntk_laser_pistol"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_laser_rifle": {
-      "match_names": ["ntk_laser_rifle"],
+      "match_names": [
+        "ntk_laser_rifle"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_blinker_gun": {
-      "match_names": ["ntk_blinker_gun"],
+      "match_names": [
+        "ntk_blinker_gun"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_anti_gravity_gun": {
-      "match_names": ["ntk_anti_gravity_gun"],
+      "match_names": [
+        "ntk_anti_gravity_gun"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_block_identifier": {
-      "match_names": ["ntk_block_identifier"],
+      "match_names": [
+        "ntk_block_identifier"
+      ],
       "items": "CLAY_BALL",
       "nbt_key": "sim_weapon"
     },
     "ntk_laser_blade": {
-      "match_names": ["ntk_laser_blade"],
+      "match_names": [
+        "ntk_laser_blade"
+      ],
       "items": "DIAMOND_SWORD",
       "nbt_key": "sim_weapon"
     },
     "chest_aura": {
-      "match_names": ["chest_aura"],
+      "match_names": [
+        "chest_aura"
+      ],
       "items": "CLAY_BALL"
     },
     "chest_dpet": {
-      "match_names": ["chest_dpet"],
+      "match_names": [
+        "chest_dpet"
+      ],
       "items": "CLAY_BALL"
     },
     "chest_pet": {
-      "match_names": ["chest_pet"],
+      "match_names": [
+        "chest_pet"
+      ],
       "items": "CLAY_BALL"
     },
     "event-egg-rescue": {
-      "match_names": ["event-egg-rescue"],
+      "match_names": [
+        "event-egg-rescue"
+      ],
       "items": "CLAY_BALL"
     },
     "event-galactic-boss": {
-      "match_names": ["event-galactic-boss"],
+      "match_names": [
+        "event-galactic-boss"
+      ],
       "items": "CLAY_BALL"
     },
     "event-meteor-shower": {
-      "match_names": ["event-meteor-shower"],
+      "match_names": [
+        "event-meteor-shower"
+      ],
       "items": "CLAY_BALL"
     },
     "event-star-expedition": {
-      "match_names": ["event-star-expedition"],
+      "match_names": [
+        "event-star-expedition"
+      ],
       "items": "CLAY_BALL"
     },
     "event-start": {
-      "match_names": ["event-start"],
+      "match_names": [
+        "event-start"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_common": {
+      "match_names": [
+        "egg_common"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_rare": {
+      "match_names": [
+        "egg_rare"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_epic": {
+      "match_names": [
+        "egg_epic"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_legendary": {
+      "match_names": [
+        "egg_legendary"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_mythic": {
+      "match_names": [
+        "egg_mythic"
+      ],
       "items": "CLAY_BALL"
     }
   }
