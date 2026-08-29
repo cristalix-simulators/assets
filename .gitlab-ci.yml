@@ -95,7 +95,7 @@ deploy_resourcepack:
       printf 'cd "%s"\n' "$SFTP_ROOT" >> "$SFTP_COMMANDS"
       
       # Create the resource-pack directory.
-      printf -- '-mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
+      printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
       
       # Upload the resource pack.
       printf 'put "%s" "%s/%s"\n' \
