@@ -2,19 +2,31 @@ image: python:3.11-slim
 
 stages:
   - build
+  - deploy_dirs
   - deploy
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
+  SFTP_ROOT: "/home/$DEPLOY_USER/storage"
 
 .ssh_setup:
   before_script:
     - apt-get update
-    - apt-get install -y --no-install-recommends openssh-client rsync
+    - apt-get install -y --no-install-recommends openssh-client
     - mkdir -p ~/.ssh
     - chmod 700 ~/.ssh
+
+    - test -n "$SSH_PRIVATE_KEY"
     - printf '%s' "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/deploy_key
     - chmod 600 ~/.ssh/deploy_key
+
+    - test -n "$SSH_KNOWN_HOSTS"
+    - printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+
+    - test -n "$DEPLOY_USER"
+    - test -n "$DEPLOY_HOST"
+    - test -n "$DEPLOY_PATH"
 
 build_resourcepack:
   stage: build
@@ -28,28 +40,114 @@ build_resourcepack:
       - build/resourcepack/*.zip
     expire_in: 7 days
 
+deploy_directories:
+  stage: deploy_dirs
+  extends: .ssh_setup
+  script:
+    - |
+      set -eu
+      
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      
+            SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      ACCUM=""
+      IFS='/' read -ra PARTS <<< "$REMOTE_BASE"
+      for PART in "${PARTS[@]}"; do
+        [ -z "$PART" ] && continue
+        ACCUM="${ACCUM:+$ACCUM/}$PART"
+        printf -- '-mkdir "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
+      done
+
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
+
 deploy_resourcepack:
   stage: deploy
   extends: .ssh_setup
   needs:
     - job: build_resourcepack
       artifacts: true
+    - job: deploy_directories
   script:
-    - PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' | head -n 1)"
-    - test -n "$PACK_SOURCE"
-    - PACK_NAME="$(basename "$PACK_SOURCE")"
-    - REMOTE_STORAGE_PATH="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH/rp"
     - |
-      sftp -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" <<EOF
-      put "$PACK_SOURCE" "$REMOTE_STORAGE_PATH/$PACK_NAME"
-      EOF
+      set -eu
+      
+      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
+      test -n "$PACK_SOURCE"
+      
+      PACK_NAME="$(basename "$PACK_SOURCE")"
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      REMOTE_PATH="$REMOTE_BASE/rp"
+      
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+      
+      # Create the resource-pack directory.
+      printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      
+      # Upload the resource pack.
+      printf 'put "%s" "%s/%s"\n' \
+        "$PACK_SOURCE" \
+        "$REMOTE_PATH" \
+        "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
 
 deploy_storage:
   stage: deploy
   extends: .ssh_setup
+  needs:
+    - job: deploy_directories
   script:
-    - test -d "$STORAGE_SOURCE_DIR"
-    - test -n "$DEPLOY_PATH"
-    - REMOTE_STORAGE_PATH="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
-    - ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$REMOTE_STORAGE_PATH'"
-    - rsync -az -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key" "$STORAGE_SOURCE_DIR/" "$DEPLOY_USER@$DEPLOY_HOST:$REMOTE_STORAGE_PATH/"
+    - |
+      set -eu
+      
+      test -d "$STORAGE_SOURCE_DIR"
+      
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+      
+      # Create directories inside storage/, but not storage/ itself.
+      # DEPLOY_PATH already exists.
+      find "$STORAGE_SOURCE_DIR" -mindepth 1 -type d -print0 |
+      while IFS= read -r -d '' LOCAL_DIR; do
+        RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_DIR="$REMOTE_BASE/$RELATIVE_DIR"
+      
+        printf -- '-mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
+      done
+      
+      # Upload storage contents.
+      find "$STORAGE_SOURCE_DIR" -type f -print0 |
+      while IFS= read -r -d '' LOCAL_FILE; do
+        RELATIVE_FILE="${LOCAL_FILE#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_FILE="$REMOTE_BASE/$RELATIVE_FILE"
+      
+        printf 'put "%s" "%s"\n' \
+          "$LOCAL_FILE" \
+          "$REMOTE_FILE" >> "$SFTP_COMMANDS"
+      done
+      
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
