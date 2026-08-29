@@ -49,20 +49,20 @@ deploy_directories:
       
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       
-      SFTP_COMMANDS="$(mktemp)"
+            SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
-      
-      # The SFTP login starts in /home/$DEPLOY_USER.
-      # Move to the actual web root first.
+
       printf 'cd "%s"\n' "$SFTP_ROOT" >> "$SFTP_COMMANDS"
-      
-      # DEPLOY_PATH already exists.
-      # Example:
-      #   storage/simulators
-      #
-      # Only create the branch directory.
-      printf 'mkdir "%s"\n' "$REMOTE_BASE" >> "$SFTP_COMMANDS"
-      
+
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      ACCUM=""
+      IFS='/' read -ra PARTS <<< "$REMOTE_BASE"
+      for PART in "${PARTS[@]}"; do
+        [ -z "$PART" ] && continue
+        ACCUM="${ACCUM:+$ACCUM/}$PART"
+        printf -- '-mkdir "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
+      done
+
       sftp \
         -o BatchMode=yes \
         -o StrictHostKeyChecking=yes \
