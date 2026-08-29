@@ -71,7 +71,7 @@ deploy_resourcepack:
         [ -z "$part" ] && continue
     
         if [ -z "$current" ]; then
-          current="/$part"
+          current="$part"
         else
           current="$current/$part"
         fi
