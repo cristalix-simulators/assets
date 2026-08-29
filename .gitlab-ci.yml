@@ -7,7 +7,7 @@ stages:
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
-  SFTP_ROOT: "/usr/share/nginx/html/${$DEPLOY_USER}"
+  SFTP_ROOT: "/home/${$DEPLOY_USER}/storage"
 
 .ssh_setup:
   before_script:
