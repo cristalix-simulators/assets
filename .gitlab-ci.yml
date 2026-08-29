@@ -136,7 +136,7 @@ deploy_storage:
         RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
         REMOTE_DIR="$REMOTE_BASE/$RELATIVE_DIR"
       
-        printf 'mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
+        printf -- '-mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
       done
       
       # Upload storage contents.
