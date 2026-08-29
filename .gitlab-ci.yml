@@ -7,6 +7,7 @@ stages:
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
+  SFTP_ROOT: "/home/$$DEPLOY_USER/storage"
 
 .ssh_setup:
   before_script:
@@ -46,7 +47,6 @@ deploy_directories:
     - |
       set -eu
       
-      SFTP_ROOT="/home/${$DEPLOY_USER}/storage"
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       
       SFTP_COMMANDS="$(mktemp)"
@@ -86,7 +86,6 @@ deploy_resourcepack:
       test -n "$PACK_SOURCE"
       
       PACK_NAME="$(basename "$PACK_SOURCE")"
-      SFTP_ROOT="/home/${$DEPLOY_USER}/storage"
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       REMOTE_PATH="$REMOTE_BASE/rp"
       
@@ -123,7 +122,6 @@ deploy_storage:
       
       test -d "$STORAGE_SOURCE_DIR"
       
-      SFTP_ROOT="/home/${$DEPLOY_USER}/storage"
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       
       SFTP_COMMANDS="$(mktemp)"
