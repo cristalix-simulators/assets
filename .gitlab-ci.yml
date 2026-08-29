@@ -69,6 +69,7 @@ deploy_resourcepack:
       
       for part in $REMOTE_PATH; do
         [ -z "$part" ] && continue
+        [ "$part" = "storage" ] && continue
       
         if [ -z "$current" ]; then
           current="/$part"
