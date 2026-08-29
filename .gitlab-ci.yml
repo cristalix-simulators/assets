@@ -70,18 +70,15 @@ deploy_resourcepack:
       for part in $REMOTE_PATH; do
         [ -z "$part" ] && continue
     
-        if [ "$part" = "storage" ]; then
-          current="/$part"
-          continue
-        fi
-      
         if [ -z "$current" ]; then
           current="/$part"
         else
           current="$current/$part"
         fi
-      
-        printf 'mkdir "%s"\n' "$current" >> "$SFTP_COMMANDS"
+    
+        if [ "$part" != "storage" ]; then
+          printf 'mkdir "%s"\n' "$current" >> "$SFTP_COMMANDS"
+        fi
       done
       
       IFS="$oldIFS"
