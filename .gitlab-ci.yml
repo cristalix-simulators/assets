@@ -52,8 +52,6 @@ deploy_directories:
             SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
 
-      printf 'cd "%s"\n' "$SFTP_ROOT" >> "$SFTP_COMMANDS"
-
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       ACCUM=""
       IFS='/' read -ra PARTS <<< "$REMOTE_BASE"
@@ -91,8 +89,6 @@ deploy_resourcepack:
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
-      
-      printf 'cd "%s"\n' "$SFTP_ROOT" >> "$SFTP_COMMANDS"
       
       # Create the resource-pack directory.
       printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
