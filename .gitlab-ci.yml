@@ -49,26 +49,14 @@ deploy_directories:
       
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       
-      SFTP_COMMANDS="$(mktemp)"
-      trap 'rm -f "$SFTP_COMMANDS"' EXIT
-
-      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
-      ACCUM=""
-      IFS='/' read -ra PARTS <<< "$REMOTE_BASE"
-      for PART in "${PARTS[@]}"; do
-        [ -z "$PART" ] && continue
-        ACCUM="${ACCUM:+$ACCUM/}$PART"
-        printf -- '-mkdir "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
-        printf -- 'chmod -R 755 "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
-      done
-
-      sftp \
+      # Create the deployment directory and apply permissions.
+      ssh \
         -o BatchMode=yes \
         -o StrictHostKeyChecking=yes \
         -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
         -i "$HOME/.ssh/deploy_key" \
-        -b "$SFTP_COMMANDS" \
-        "$DEPLOY_USER@$DEPLOY_HOST"
+        "$DEPLOY_USER@$DEPLOY_HOST" \
+        "mkdir -p -- '$REMOTE_BASE' && chmod 755 -- '$REMOTE_BASE'"
 
 deploy_resourcepack:
   stage: deploy
@@ -88,14 +76,19 @@ deploy_resourcepack:
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       REMOTE_PATH="$REMOTE_BASE/rp"
       
+      # Create the resource-pack directory using normal remote shell chmod.
+      ssh \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        "$DEPLOY_USER@$DEPLOY_HOST" \
+        "mkdir -p -- '$REMOTE_PATH' && chmod 755 -- '$REMOTE_PATH'"
+      
+      # Upload the resource pack.
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
       
-      # Create the resource-pack directory.
-      printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
-      printf -- 'chmod -R 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
-      
-      # Upload the resource pack.
       printf 'put "%s" "%s/%s"\n' \
         "$PACK_SOURCE" \
         "$REMOTE_PATH" \
@@ -108,6 +101,15 @@ deploy_resourcepack:
         -i "$HOME/.ssh/deploy_key" \
         -b "$SFTP_COMMANDS" \
         "$DEPLOY_USER@$DEPLOY_HOST"
+      
+      # Set permissions on the uploaded file.
+      ssh \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        "$DEPLOY_USER@$DEPLOY_HOST" \
+        "chmod 755 -- '$REMOTE_PATH/$PACK_NAME'"
 
 deploy_storage:
   stage: deploy
@@ -120,38 +122,68 @@ deploy_storage:
       
       test -d "$STORAGE_SOURCE_DIR"
       
-      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      # STORAGE_ROOT is independent of the branch deployment directory.
+      STORAGE_ROOT="$SFTP_ROOT"
       
-      SFTP_COMMANDS="$(mktemp)"
-      trap 'rm -f "$SFTP_COMMANDS"' EXIT
-      
-      # Create directories inside storage/, but not storage/ itself.
-      # DEPLOY_PATH already exists.
-      find "$STORAGE_SOURCE_DIR" -mindepth 1 -type d -print0 |
-      while IFS= read -r -d '' LOCAL_DIR; do
-        RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
-        REMOTE_DIR="$REMOTE_BASE/$RELATIVE_DIR"
-      
-        printf -- '-mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
-        printf -- 'chmod -R 755 "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
-      done
-      
-      # Upload storage contents.
-      find "$STORAGE_SOURCE_DIR" -type f -print0 |
-      while IFS= read -r -d '' LOCAL_FILE; do
-        RELATIVE_FILE="${LOCAL_FILE#"$STORAGE_SOURCE_DIR"/}"
-        REMOTE_FILE="$REMOTE_BASE/$RELATIVE_FILE"
-      
-        printf 'put "%s" "%s"\n' \
-          "$LOCAL_FILE" \
-          "$REMOTE_FILE" >> "$SFTP_COMMANDS"
-        printf 'chmod 755 "%s"\n' "$REMOTE_FILE" >> "$SFTP_COMMANDS"
-      done
-      
-      sftp \
+      # Create the storage root.
+      ssh \
         -o BatchMode=yes \
         -o StrictHostKeyChecking=yes \
         -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
         -i "$HOME/.ssh/deploy_key" \
-        -b "$SFTP_COMMANDS" \
-        "$DEPLOY_USER@$DEPLOY_HOST"
+        "$DEPLOY_USER@$DEPLOY_HOST" \
+        "mkdir -p -- '$STORAGE_ROOT' && chmod 755 -- '$STORAGE_ROOT'"
+      
+      # Create all directories below storage/.
+      find "$STORAGE_SOURCE_DIR" -mindepth 1 -type d -print0 |
+      while IFS= read -r -d '' LOCAL_DIR; do
+        RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_DIR="$STORAGE_ROOT/$RELATIVE_DIR"
+      
+        ssh \
+          -o BatchMode=yes \
+          -o StrictHostKeyChecking=yes \
+          -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+          -i "$HOME/.ssh/deploy_key" \
+          "$DEPLOY_USER@$DEPLOY_HOST" \
+          "mkdir -p -- '$REMOTE_DIR' && chmod 755 -- '$REMOTE_DIR'"
+      done
+      
+      # Upload files.
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+      
+      find "$STORAGE_SOURCE_DIR" -type f -print0 |
+      while IFS= read -r -d '' LOCAL_FILE; do
+        RELATIVE_FILE="${LOCAL_FILE#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_FILE="$STORAGE_ROOT/$RELATIVE_FILE"
+      
+        printf 'put "%s" "%s"\n' \
+          "$LOCAL_FILE" \
+          "$REMOTE_FILE" >> "$SFTP_COMMANDS"
+      done
+      
+      if [ -s "$SFTP_COMMANDS" ]; then
+        sftp \
+          -o BatchMode=yes \
+          -o StrictHostKeyChecking=yes \
+          -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+          -i "$HOME/.ssh/deploy_key" \
+          -b "$SFTP_COMMANDS" \
+          "$DEPLOY_USER@$DEPLOY_HOST"
+      fi
+      
+      # Apply permissions to uploaded files.
+      find "$STORAGE_SOURCE_DIR" -type f -print0 |
+      while IFS= read -r -d '' LOCAL_FILE; do
+        RELATIVE_FILE="${LOCAL_FILE#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_FILE="$STORAGE_ROOT/$RELATIVE_FILE"
+      
+        ssh \
+          -o BatchMode=yes \
+          -o StrictHostKeyChecking=yes \
+          -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+          -i "$HOME/.ssh/deploy_key" \
+          "$DEPLOY_USER@$DEPLOY_HOST" \
+          "chmod 755 -- '$REMOTE_FILE'"
+      done
