@@ -7,7 +7,6 @@ stages:
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
-  SFTP_ROOT: "/home/$DEPLOY_USER/storage"
 
 .ssh_setup:
   before_script:
@@ -136,7 +135,7 @@ deploy_storage:
       
       test -d "$STORAGE_SOURCE_DIR"
       
-      REMOTE_STORAGE="$SFTP_ROOT"
+      REMOTE_STORAGE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
@@ -152,7 +151,6 @@ deploy_storage:
       #
       find "$STORAGE_SOURCE_DIR" -mindepth 1 -type d -print0 |
       while IFS= read -r -d '' LOCAL_DIR; do
-      
         RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
         REMOTE_DIR="$REMOTE_STORAGE/$RELATIVE_DIR"
       
