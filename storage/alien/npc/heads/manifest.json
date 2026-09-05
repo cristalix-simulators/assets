@@ -1,0 +1,98 @@
+{
+  "size": [
+    128,
+    128
+  ],
+  "view": "front",
+  "npcs": [
+    {
+      "name": "Сэйран",
+      "npc_ids": [
+        "awakening-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_upgrade.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_upgrade.model"
+    },
+    {
+      "name": "C-3PO",
+      "npc_ids": [
+        "bestiary-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_bestiary.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_bestiary.model"
+    },
+    {
+      "name": "Фурина",
+      "npc_ids": [
+        "donate-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_donate.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_donate.model"
+    },
+    {
+      "name": "R2D2",
+      "npc_ids": [
+        "event-shop-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_event.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_event.model"
+    },
+    {
+      "name": "Гривус",
+      "npc_ids": [
+        "quest-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_quest.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_quest.model"
+    },
+    {
+      "name": "Никсос",
+      "npc_ids": [
+        "scanner1-npc<index>",
+        "scanner2-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_scanner.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_scanner.model"
+    },
+    {
+      "name": "Мияби",
+      "npc_ids": [
+        "tutorial-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_tutorial.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_tutorial.model"
+    },
+    {
+      "name": "Азума",
+      "npc_ids": [
+        "rebirth-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_rebirth.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_rebirth.model"
+    },
+    {
+      "name": "Ксено",
+      "npc_ids": [
+        "egg-seller-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_seller.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_seller.model"
+    },
+    {
+      "name": "Крэг",
+      "npc_ids": [
+        "pickaxe-shop<index>"
+      ],
+      "texture": "alien/npc/heads/npc_pickaxe.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_pickaxe.model"
+    },
+    {
+      "name": "Юмэко",
+      "npc_ids": [
+        "location-npc<index>"
+      ],
+      "texture": "alien/npc/heads/npc_location.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_location.model"
+    }
+  ]
+}
