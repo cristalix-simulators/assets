@@ -662,7 +662,7 @@
         },
         {
             "id": 7400,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7400.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7400.png",
             "bedrock_texture": "texture",
@@ -670,274 +670,274 @@
         },
         {
             "id": 7401,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7401.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7401.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_rare",
             "alien_location": 1
         },
         {
             "id": 7402,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7402.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7402.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_epic",
             "alien_location": 1
         },
         {
             "id": 7403,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7403.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7403.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 1
         },
         {
             "id": 7404,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7404.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7404.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 1
         },
         {
             "id": 7405,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7405.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7405.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture",
             "alien_location": 2
         },
         {
             "id": 7406,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7406.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7406.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture_rare",
             "alien_location": 2
         },
         {
             "id": 7407,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7407.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7407.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture_epic",
             "alien_location": 2
         },
         {
             "id": 7408,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7408.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7408.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 2
         },
         {
             "id": 7409,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7409.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7409.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 2
         },
         {
             "id": 7410,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_3.model",
             "java_model": "assets/minecraft/models/block/simple_block_7410.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7410.png",
-            "bedrock_texture": "texture_3",
+            "bedrock_texture": "texture",
             "alien_location": 3
         },
         {
             "id": 7411,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_3.model",
             "java_model": "assets/minecraft/models/block/simple_block_7411.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7411.png",
-            "bedrock_texture": "texture_3",
+            "bedrock_texture": "texture_rare",
             "alien_location": 3
         },
         {
             "id": 7412,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_3.model",
             "java_model": "assets/minecraft/models/block/simple_block_7412.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7412.png",
-            "bedrock_texture": "texture_3",
+            "bedrock_texture": "texture_epic",
             "alien_location": 3
         },
         {
             "id": 7413,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_3.model",
             "java_model": "assets/minecraft/models/block/simple_block_7413.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7413.png",
-            "bedrock_texture": "texture_3",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 3
         },
         {
             "id": 7414,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_3.model",
             "java_model": "assets/minecraft/models/block/simple_block_7414.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7414.png",
-            "bedrock_texture": "texture_3",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 3
         },
         {
             "id": 7415,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_4.model",
             "java_model": "assets/minecraft/models/block/simple_block_7415.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7415.png",
-            "bedrock_texture": "texture_4",
+            "bedrock_texture": "texture",
             "alien_location": 4
         },
         {
             "id": 7416,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_4.model",
             "java_model": "assets/minecraft/models/block/simple_block_7416.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7416.png",
-            "bedrock_texture": "texture_4",
+            "bedrock_texture": "texture_rare",
             "alien_location": 4
         },
         {
             "id": 7417,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_4.model",
             "java_model": "assets/minecraft/models/block/simple_block_7417.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7417.png",
-            "bedrock_texture": "texture_4",
+            "bedrock_texture": "texture_epic",
             "alien_location": 4
         },
         {
             "id": 7418,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_4.model",
             "java_model": "assets/minecraft/models/block/simple_block_7418.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7418.png",
-            "bedrock_texture": "texture_4",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 4
         },
         {
             "id": 7419,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_4.model",
             "java_model": "assets/minecraft/models/block/simple_block_7419.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7419.png",
-            "bedrock_texture": "texture_4",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 4
         },
         {
             "id": 7420,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_5.model",
             "java_model": "assets/minecraft/models/block/simple_block_7420.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7420.png",
-            "bedrock_texture": "texture_5",
+            "bedrock_texture": "texture",
             "alien_location": 5
         },
         {
             "id": 7421,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_5.model",
             "java_model": "assets/minecraft/models/block/simple_block_7421.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7421.png",
-            "bedrock_texture": "texture_5",
+            "bedrock_texture": "texture_rare",
             "alien_location": 5
         },
         {
             "id": 7422,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_5.model",
             "java_model": "assets/minecraft/models/block/simple_block_7422.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7422.png",
-            "bedrock_texture": "texture_5",
+            "bedrock_texture": "texture_epic",
             "alien_location": 5
         },
         {
             "id": 7423,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_5.model",
             "java_model": "assets/minecraft/models/block/simple_block_7423.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7423.png",
-            "bedrock_texture": "texture_5",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 5
         },
         {
             "id": 7424,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_5.model",
             "java_model": "assets/minecraft/models/block/simple_block_7424.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7424.png",
-            "bedrock_texture": "texture_5",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 5
         },
         {
             "id": 7425,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_6.model",
             "java_model": "assets/minecraft/models/block/simple_block_7425.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7425.png",
-            "bedrock_texture": "texture_6",
+            "bedrock_texture": "texture",
             "alien_location": 6
         },
         {
             "id": 7426,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_6.model",
             "java_model": "assets/minecraft/models/block/simple_block_7426.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7426.png",
-            "bedrock_texture": "texture_6",
+            "bedrock_texture": "texture_rare",
             "alien_location": 6
         },
         {
             "id": 7427,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_6.model",
             "java_model": "assets/minecraft/models/block/simple_block_7427.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7427.png",
-            "bedrock_texture": "texture_6",
+            "bedrock_texture": "texture_epic",
             "alien_location": 6
         },
         {
             "id": 7428,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_6.model",
             "java_model": "assets/minecraft/models/block/simple_block_7428.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7428.png",
-            "bedrock_texture": "texture_6",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 6
         },
         {
             "id": 7429,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_6.model",
             "java_model": "assets/minecraft/models/block/simple_block_7429.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7429.png",
-            "bedrock_texture": "texture_6",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 6
         },
         {
             "id": 7430,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_7.model",
             "java_model": "assets/minecraft/models/block/simple_block_7430.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7430.png",
-            "bedrock_texture": "texture_7",
+            "bedrock_texture": "texture",
             "alien_location": 7
         },
         {
             "id": 7431,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_7.model",
             "java_model": "assets/minecraft/models/block/simple_block_7431.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7431.png",
-            "bedrock_texture": "texture_7",
+            "bedrock_texture": "texture_rare",
             "alien_location": 7
         },
         {
             "id": 7432,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_7.model",
             "java_model": "assets/minecraft/models/block/simple_block_7432.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7432.png",
-            "bedrock_texture": "texture_7",
+            "bedrock_texture": "texture_epic",
             "alien_location": 7
         },
         {
             "id": 7433,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_7.model",
             "java_model": "assets/minecraft/models/block/simple_block_7433.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7433.png",
-            "bedrock_texture": "texture_7",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 7
         },
         {
             "id": 7434,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_7.model",
             "java_model": "assets/minecraft/models/block/simple_block_7434.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7434.png",
-            "bedrock_texture": "texture_7",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 7
         },
         {
@@ -1022,7 +1022,7 @@
         },
         {
             "id": 7445,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7445.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7445.png",
             "bedrock_texture": "texture",
@@ -1030,50 +1030,50 @@
         },
         {
             "id": 7446,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7446.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7446.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_rare",
             "alien_location": 1
         },
         {
             "id": 7447,
-            "model": "assets/minecraft/bedrock/alien/alien_epic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7447.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7447.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_epic",
             "alien_location": 1
         },
         {
             "id": 7448,
-            "model": "assets/minecraft/bedrock/alien/alien_legendary.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7448.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7448.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_legendary",
             "alien_location": 1
         },
         {
             "id": 7449,
-            "model": "assets/minecraft/bedrock/alien/alien_mythic.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_1.model",
             "java_model": "assets/minecraft/models/block/simple_block_7449.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7449.png",
-            "bedrock_texture": "texture",
+            "bedrock_texture": "texture_mythic",
             "alien_location": 1
         },
         {
             "id": 7450,
-            "model": "assets/minecraft/bedrock/alien/alien_common.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7450.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7450.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture",
             "alien_location": 2
         },
         {
             "id": 7451,
-            "model": "assets/minecraft/bedrock/alien/alien_rare.model",
+            "model": "assets/minecraft/bedrock/alien/alien_location_2.model",
             "java_model": "assets/minecraft/models/block/simple_block_7451.json",
             "texture": "assets/minecraft/textures/blocks/simple_block_7451.png",
-            "bedrock_texture": "texture_2",
+            "bedrock_texture": "texture_rare",
             "alien_location": 2
         },
         {
