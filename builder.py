@@ -15,6 +15,9 @@ from typing import Any, Dict, List, Optional, Tuple
 ROOT_DIR = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT_DIR / "rp_config.json"
 SHA1_OUTPUT_NAMES = {"sha1", "sha1hex"}
+REPRODUCIBLE_ZIP_TIMESTAMP = (1980, 1, 1, 0, 0, 0)
+REPRODUCIBLE_ZIP_FILE_MODE = 0o100644
+REPRODUCIBLE_ZIP_COMPRESSION_LEVEL = 9
 IMAGE_FILE_EXTENSIONS = {
     ".bmp",
     ".gif",
@@ -24,6 +27,28 @@ IMAGE_FILE_EXTENSIONS = {
     ".tga",
     ".webp",
 }
+
+
+def reproducible_zip_info(filename: str) -> zipfile.ZipInfo:
+    """Create platform-independent metadata for a regular ZIP file entry."""
+    info = zipfile.ZipInfo(filename, date_time=REPRODUCIBLE_ZIP_TIMESTAMP)
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.create_system = 3
+    info.external_attr = REPRODUCIBLE_ZIP_FILE_MODE << 16
+    return info
+
+
+def write_reproducible_zip_entry(
+    archive: zipfile.ZipFile,
+    filename: str,
+    payload: bytes,
+) -> None:
+    archive.writestr(
+        reproducible_zip_info(filename),
+        payload,
+        compress_type=zipfile.ZIP_DEFLATED,
+        compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
+    )
 
 IMAGE_FILE_WARNING_KB = 100
 IMAGE_FILE_WARNING_BYTES = IMAGE_FILE_WARNING_KB * 1024
@@ -294,6 +319,8 @@ class PackBuilder:
         if self.config.should_hash_output_name:
             self._rename_output_to_sha1()
 
+        resourcepack_sha1 = self.sha1_file(self.config.output_zip)
+        print(f"\nResource pack SHA-1: {resourcepack_sha1}")
         print(f"\nResource pack saved to: {self.config.output_zip}")
 
     def resolve_item_type(self, name: str) -> str:
@@ -545,17 +572,26 @@ class PackBuilder:
             with zipfile.ZipFile(
                 out_model,
                 "w",
-                zipfile.ZIP_DEFLATED,
+                compression=zipfile.ZIP_DEFLATED,
+                compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
             ) as output_archive:
                 # The client finishes scanning auxiliary files at model.png, so all
                 # referenced sounds must be written before the primary texture.
                 for sound_name in sound_names:
-                    output_archive.writestr(sound_name, sound_data[sound_name])
+                    write_reproducible_zip_entry(
+                        output_archive,
+                        sound_name,
+                        sound_data[sound_name],
+                    )
 
                 for entry in source_archive.infolist():
                     if entry.is_dir() or entry.filename in sound_data:
                         continue
-                    output_archive.writestr(entry.filename, source_archive.read(entry))
+                    write_reproducible_zip_entry(
+                        output_archive,
+                        entry.filename,
+                        source_archive.read(entry),
+                    )
 
     def _copy_cit_non_png_files(self, src_cit_root: Path, dst_cit_root: Path) -> None:
         for src in sorted(src_cit_root.rglob("*")):
@@ -665,7 +701,12 @@ class PackBuilder:
         temporary_zip = Path(temporary_name)
 
         try:
-            with zipfile.ZipFile(temporary_zip, "w", zipfile.ZIP_DEFLATED) as zf:
+            with zipfile.ZipFile(
+                temporary_zip,
+                "w",
+                compression=zipfile.ZIP_DEFLATED,
+                compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
+            ) as zf:
                 self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
 
             self._validate_zip(temporary_zip)
@@ -866,14 +907,18 @@ class PackBuilder:
                         file.read_bytes(),
                         archive_path,
                     )
-                    zf.writestr(archive_path, payload)
+                    write_reproducible_zip_entry(zf, archive_path, payload)
                     if fixed_pixels:
                         print(
                             f'Bundled pet model "{archive_path}" and normalized '
                             f"{fixed_pixels} partial-alpha skin pixels"
                         )
                 else:
-                    zf.write(file, archive_path)
+                    write_reproducible_zip_entry(
+                        zf,
+                        archive_path,
+                        file.read_bytes(),
+                    )
 
     @staticmethod
     def _is_pet_model_path(archive_path: str) -> bool:
@@ -917,7 +962,7 @@ class PackBuilder:
                 output_buffer,
                 "w",
                 compression=zipfile.ZIP_DEFLATED,
-                compresslevel=9,
+                compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
             ) as output_archive:
                 output_archive.comment = source_archive.comment
                 for entry in source_archive.infolist():
@@ -948,7 +993,11 @@ class PackBuilder:
                             image.save(normalized_png, format="PNG", optimize=True)
                             payload = normalized_png.getvalue()
                             fixed_pixels += partial_pixels
-                    output_archive.writestr(entry, payload)
+                    write_reproducible_zip_entry(
+                        output_archive,
+                        entry.filename,
+                        payload,
+                    )
 
         if png_count == 0:
             raise RuntimeError(f"Pet model contains no PNG skins: {display_path}")
@@ -1066,4 +1115,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

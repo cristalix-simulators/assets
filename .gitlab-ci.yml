@@ -4,6 +4,7 @@ stages:
   - build
   - deploy_dirs
   - deploy
+  - notify
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
@@ -183,3 +184,101 @@ deploy_storage:
         -i "$HOME/.ssh/deploy_key" \
         -b "$SFTP_COMMANDS" \
         "$DEPLOY_USER@$DEPLOY_HOST"
+
+notify_telegram:
+  stage: notify
+  needs:
+    - job: build_resourcepack
+      artifacts: true
+    - job: deploy_resourcepack
+    - job: deploy_storage
+  script:
+    - |
+      set -eu
+
+      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
+      test -n "$PACK_SOURCE"
+
+      export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
+
+      python - <<'PY'
+      import html
+      import json
+      import os
+      import urllib.request
+
+      required_variables = (
+          "BOT_TOKEN",
+          "GIT_DEPLOY_CHAT_ID",
+          "RESOURCEPACK_HASH",
+          "CI_PROJECT_URL",
+          "CI_PROJECT_PATH",
+          "CI_COMMIT_SHA",
+          "CI_COMMIT_SHORT_SHA",
+          "CI_COMMIT_REF_NAME",
+          "CI_PIPELINE_URL",
+      )
+      missing = [name for name in required_variables if not os.environ.get(name)]
+      if missing:
+          raise RuntimeError(f"Missing CI variables: {', '.join(missing)}")
+
+      env = os.environ
+      project_url = env["CI_PROJECT_URL"].rstrip("/")
+      commit_url = f"{project_url}/-/commit/{env['CI_COMMIT_SHA']}"
+      branch_url = f"{project_url}/-/commits/{env['CI_COMMIT_REF_NAME']}"
+      author = env.get("GITLAB_USER_NAME") or env.get("CI_COMMIT_AUTHOR", "Unknown author")
+      commit_title = env.get("CI_COMMIT_TITLE", "")
+      pipeline_label = (
+          f"Pipeline #{env['CI_PIPELINE_IID']}"
+          if env.get("CI_PIPELINE_IID")
+          else "Pipeline"
+      )
+      resourcepack_hash = env["RESOURCEPACK_HASH"]
+
+      message = "\n".join(
+          (
+              "✅ <b>Resource pack deployed</b>",
+              "",
+              f"{html.escape(author)} pushed to branch "
+              f'<a href="{html.escape(branch_url, quote=True)}">'
+              f"{html.escape(env['CI_COMMIT_REF_NAME'])}</a> of "
+              f'<a href="{html.escape(project_url, quote=True)}">'
+              f"{html.escape(env['CI_PROJECT_PATH'])}</a>",
+              f'<a href="{html.escape(commit_url, quote=True)}">'
+              f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
+              f"{html.escape(commit_title)}",
+              "",
+              f"📦 Resource pack: <code>{html.escape(resourcepack_hash)}</code>",
+              f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
+              f"{html.escape(pipeline_label)}</a> completed successfully",
+          )
+      )
+
+      payload = {
+          "chat_id": env["GIT_DEPLOY_CHAT_ID"],
+          "text": message,
+          "parse_mode": "HTML",
+          "disable_web_page_preview": True,
+          "reply_markup": {
+              "inline_keyboard": [[
+                  {
+                      "text": "Copy hash",
+                      "copy_text": {"text": resourcepack_hash},
+                  }
+              ]]
+          },
+      }
+      if env.get("GIT_DEPLOY_THREAD_ID"):
+          payload["message_thread_id"] = int(env["GIT_DEPLOY_THREAD_ID"])
+
+      request = urllib.request.Request(
+          f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
+          data=json.dumps(payload).encode(),
+          headers={"Content-Type": "application/json"},
+          method="POST",
+      )
+      with urllib.request.urlopen(request, timeout=20) as response:
+          result = json.load(response)
+      if not result.get("ok"):
+          raise RuntimeError(f"Telegram API rejected the notification: {result}")
+      PY
