@@ -453,6 +453,15 @@ class PackBuilder:
 
         self._copy_cit_non_png_files(src_cit_root, dst_cit_root)
 
+        # Modern OptiFine uses optifine/cit; retain mcpatcher for Cristalix.
+        booster_cit = dst_cit_root / "donate" / "boosters"
+        if booster_cit.is_dir():
+            shutil.copytree(
+                booster_cit,
+                out_minecraft_dir / "optifine" / "cit" / "donate" / "boosters",
+                dirs_exist_ok=True,
+            )
+
     def _copy_model_files(self, in_minecraft_dir: Path, out_minecraft_dir: Path) -> None:
         src_models_root = in_minecraft_dir / "bedrock"
         if not src_models_root.exists():
