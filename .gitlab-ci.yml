@@ -209,7 +209,6 @@ notify_telegram:
 
       required_variables = (
           "BOT_TOKEN",
-          "GIT_DEPLOY_CHAT_ID",
           "RESOURCEPACK_HASH",
           "CI_PROJECT_URL",
           "CI_PROJECT_PATH",
@@ -234,6 +233,7 @@ notify_telegram:
           else "Pipeline"
       )
       resourcepack_hash = env["RESOURCEPACK_HASH"]
+      recipients = (1807960951, 1803436418)
 
       message = "\n".join(
           (
@@ -254,31 +254,32 @@ notify_telegram:
           )
       )
 
-      payload = {
-          "chat_id": env["GIT_DEPLOY_CHAT_ID"],
-          "text": message,
-          "parse_mode": "HTML",
-          "disable_web_page_preview": True,
-          "reply_markup": {
-              "inline_keyboard": [[
-                  {
-                      "text": "Copy hash",
-                      "copy_text": {"text": resourcepack_hash},
-                  }
-              ]]
-          },
-      }
-      if env.get("GIT_DEPLOY_THREAD_ID"):
-          payload["message_thread_id"] = int(env["GIT_DEPLOY_THREAD_ID"])
-
-      request = urllib.request.Request(
-          f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
-          data=json.dumps(payload).encode(),
-          headers={"Content-Type": "application/json"},
-          method="POST",
-      )
-      with urllib.request.urlopen(request, timeout=20) as response:
-          result = json.load(response)
-      if not result.get("ok"):
-          raise RuntimeError(f"Telegram API rejected the notification: {result}")
+      for recipient_id in recipients:
+          payload = {
+              "chat_id": recipient_id,
+              "text": message,
+              "parse_mode": "HTML",
+              "disable_web_page_preview": True,
+              "reply_markup": {
+                  "inline_keyboard": [[
+                      {
+                          "text": "Copy hash",
+                          "copy_text": {"text": resourcepack_hash},
+                      }
+                  ]]
+              },
+          }
+          request = urllib.request.Request(
+              f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(request, timeout=20) as response:
+              result = json.load(response)
+          if not result.get("ok"):
+              raise RuntimeError(
+                  f"Telegram API rejected notification for {recipient_id}: {result}"
+              )
+          print(f"Telegram notification sent to {recipient_id}")
       PY
