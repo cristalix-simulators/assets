@@ -67,6 +67,10 @@
     "pruner": "shears"
   },
   "cit_entries": {
+    "money": {
+      "match_names": ["money"],
+      "items": "CLAY_BALL"
+    },
     "profit-booster": {
       "match_names": ["profit-booster","global-profit-booster","local-profit-booster"],
       "items": "CLAY_BALL"

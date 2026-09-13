@@ -453,6 +453,14 @@ class PackBuilder:
 
         self._copy_cit_non_png_files(src_cit_root, dst_cit_root)
 
+        currency_cit = dst_cit_root / "currency"
+        if currency_cit.is_dir():
+            shutil.copytree(
+                currency_cit,
+                out_minecraft_dir / "optifine" / "cit" / "currency",
+                dirs_exist_ok=True,
+            )
+
         # Modern OptiFine uses optifine/cit; retain mcpatcher for Cristalix.
         booster_cit = dst_cit_root / "donate" / "boosters"
         if booster_cit.is_dir():
