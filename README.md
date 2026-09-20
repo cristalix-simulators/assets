@@ -2,6 +2,10 @@
 
 Resource pack asset builder for AlienSimulator.
 
+## Documentation
+
+- [Alien Simulator (Дом Юрины): ТЗ](docs/tz/alien-simulator-tz.md)
+
 ## Structure
 
 - `builder.py` - builds the resource pack zip from `resourcepack/`.
