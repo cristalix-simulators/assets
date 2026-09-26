@@ -303,36 +303,6 @@
         "mythic-evolite"
       ],
       "items": "CLAY_BALL"
-    },
-    "bp_egg_common": {
-      "match_names": [
-        "bp_egg_common"
-      ],
-      "items": "CLAY_BALL"
-    },
-    "bp_egg_rare": {
-      "match_names": [
-        "bp_egg_rare"
-      ],
-      "items": "CLAY_BALL"
-    },
-    "bp_egg_epic": {
-      "match_names": [
-        "bp_egg_epic"
-      ],
-      "items": "CLAY_BALL"
-    },
-    "bp_egg_legendary": {
-      "match_names": [
-        "bp_egg_legendary"
-      ],
-      "items": "CLAY_BALL"
-    },
-    "bp_egg_mythic": {
-      "match_names": [
-        "bp_egg_mythic"
-      ],
-      "items": "CLAY_BALL"
     }
   }
 }
