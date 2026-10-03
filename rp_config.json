@@ -151,6 +151,11 @@
       ],
       "nbt_key": "sim_pickaxe"
     },
+    "bad_pickaxe": {
+      "match_names": ["bad_pickaxe"],
+      "items": "IRON_PICKAXE",
+      "nbt_key": "sim_pickaxe"
+    },
     "pickaxe": {
       "match_names": [
         "pickaxe"
