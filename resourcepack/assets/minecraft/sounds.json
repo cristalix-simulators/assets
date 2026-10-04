@@ -54,5 +54,23 @@
     "sounds": [
       "opencase_secret"
     ]
+  },
+  "am6_laser_beam_charge_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_charge_sfx_1"
+    ]
+  },
+  "am6_laser_beam_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_sfx_1"
+    ]
+  },
+  "am6_laser_beam_wind_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_wind_sfx_1"
+    ]
   }
 }
