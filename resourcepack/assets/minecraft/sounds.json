@@ -55,6 +55,13 @@
       "opencase_secret"
     ]
   },
+  "awakening_beam": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "awakening_beam"
+    ]
+  },
   "am6_laser_beam_charge_sfx_1": {
     "replace": true,
     "sounds": [
