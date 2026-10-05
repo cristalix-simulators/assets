@@ -267,10 +267,17 @@ notify_telegram:
       branch_url = f"{project_url}/-/commits/{env['CI_COMMIT_REF_NAME']}"
       author = env.get("GITLAB_USER_NAME") or env.get("CI_COMMIT_AUTHOR", "Unknown author")
       commit_title = env.get("CI_COMMIT_TITLE", "")
-      pipeline_label = (
-          f"Pipeline #{env['CI_PIPELINE_IID']}"
-          if env.get("CI_PIPELINE_IID")
-          else "Pipeline"
+      pipeline_id = env.get("CI_PIPELINE_ID") or env.get("CI_PIPELINE_IID", "")
+      pipeline_label = f"Pipeline #{pipeline_id}" if pipeline_id else "Pipeline"
+      login = env.get("GITLAB_USER_LOGIN", "")
+      pipeline_author = f"{author} ({login})" if login else author
+      commit_author = env.get("CI_COMMIT_AUTHOR", author).split(" <", 1)[0]
+      project_label = " / ".join(env["CI_PROJECT_PATH"].split("/"))
+      before_sha = env.get("CI_COMMIT_BEFORE_SHA", "")
+      compare_url = (
+          f"{project_url}/-/compare/{before_sha}...{env['CI_COMMIT_SHA']}"
+          if before_sha and any(char != "0" for char in before_sha)
+          else commit_url
       )
       pipeline_started_at = datetime.fromisoformat(
           env["CI_PIPELINE_CREATED_AT"].replace("Z", "+00:00")
@@ -280,47 +287,37 @@ notify_telegram:
       )
       hours, remainder = divmod(elapsed_seconds, 3600)
       minutes, seconds = divmod(remainder, 60)
-      duration_parts = []
-      if hours:
-          duration_parts.append(f"{hours} ч")
-      if minutes:
-          duration_parts.append(f"{minutes} мин")
-      duration_parts.append(f"{seconds} сек")
-      pipeline_duration = " ".join(duration_parts)
+      pipeline_duration = (
+          f"{hours:02d}:{minutes:02d}:{seconds:02d}"
+          if hours else f"{minutes:02d}:{seconds:02d}"
+      )
       resourcepack_hash = env.get("RESOURCEPACK_HASH", "")
       storage_deployed = env.get("STORAGE_DEPLOYED") == "1"
       if not resourcepack_hash and not storage_deployed:
           raise RuntimeError("No successful deployment artifacts found")
-      if resourcepack_hash and storage_deployed:
-          heading = "Resource pack and storage deployed"
-      elif resourcepack_hash:
-          heading = "Resource pack deployed"
-      else:
-          heading = "Storage deployed"
       recipients = (1807960951, 1803436418)
 
       message_lines = [
-              f"✅ <b>{heading}</b>",
-              "",
-              f"{html.escape(author)} pushed to branch "
-              f'<a href="{html.escape(branch_url, quote=True)}">'
-              f"{html.escape(env['CI_COMMIT_REF_NAME'])}</a> of "
-              f'<a href="{html.escape(project_url, quote=True)}">'
-              f"{html.escape(env['CI_PROJECT_PATH'])}</a>",
-              f'<a href="{html.escape(commit_url, quote=True)}">'
-              f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
-              f"{html.escape(commit_title)}",
-              "",
+          f"{html.escape(author)} pushed to branch "
+          f'<a href="{html.escape(branch_url, quote=True)}">'
+          f"{html.escape(env['CI_COMMIT_REF_NAME'])}</a> of "
+          f'<a href="{html.escape(project_url, quote=True)}">'
+          f"{html.escape(project_label)}</a> "
+          f'(<a href="{html.escape(compare_url, quote=True)}">Compare changes</a>)',
+          f'<a href="{html.escape(commit_url, quote=True)}">'
+          f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
+          f"{html.escape(commit_title)} - {html.escape(commit_author)}",
+          "",
+          f"{html.escape(env.get('CI_PROJECT_NAME') or env['CI_PROJECT_PATH'].split('/')[-1])}: "
+          f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
+          f"{html.escape(pipeline_label)}</a> of branch "
+          f"{html.escape(env['CI_COMMIT_REF_NAME'])} by "
+          f"{html.escape(pipeline_author)} has passed in {pipeline_duration}",
       ]
       if resourcepack_hash:
-          message_lines.append(
-              f"📦 Resource pack: <code>{html.escape(resourcepack_hash)}</code>"
-          )
-      message_lines.append(
-              f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
-              f"{html.escape(pipeline_label)}</a> completed successfully"
-      )
-      message_lines.append(f"⏱ Время pipeline: <b>{pipeline_duration}</b>")
+          message_lines.append(f"Resource pack: <code>{html.escape(resourcepack_hash)}</code>")
+      if storage_deployed:
+          message_lines.append("Storage deployed")
       message = "\n".join(message_lines)
 
       for recipient_id in recipients:
