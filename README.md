@@ -14,6 +14,23 @@ Resource pack asset builder for AlienSimulator.
 - `storage/` - extra source assets kept outside the final resource pack layout.
 - `storage/pets/` - pet skin sources, metadata, and the reusable model template.
 
+## Deployment
+
+Branch push pipelines detect added, modified, renamed, and deleted files:
+
+- Changes in `storage/` run the storage deployment and a Telegram notification
+  without a resource pack hash or copy button.
+- Changes in `resourcepack/`, `builder.py`, or `rp_config.json` run the resource
+  pack build and deployment, followed by the Telegram notification with its hash.
+- Changes affecting both groups run both deployments and send one combined
+  notification with the resource pack hash.
+- Other changes, such as documentation, run neither deployment.
+
+Changes to `.gitlab-ci.yml` run both deployments to validate the updated pipeline.
+New branches and manually started or scheduled branch pipelines run both groups,
+so they can initialize a deployment or force a full redeploy. Storage deployment
+still uploads the whole storage directory whenever its job runs.
+
 ## Build
 
 ```bash

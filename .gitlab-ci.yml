@@ -30,6 +30,13 @@ variables:
 
 build_resourcepack:
   stage: build
+  rules: &resourcepack_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - resourcepack/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
   before_script:
     - python -m pip install --no-cache-dir Pillow
   script:
@@ -43,6 +50,14 @@ build_resourcepack:
 deploy_directories:
   stage: deploy_dirs
   extends: .ssh_setup
+  rules: &deployment_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - resourcepack/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
   script:
     - |
       set -eu
@@ -83,6 +98,7 @@ deploy_directories:
 deploy_resourcepack:
   stage: deploy
   extends: .ssh_setup
+  rules: *resourcepack_rules
   needs:
     - job: build_resourcepack
       artifacts: true
@@ -128,6 +144,11 @@ deploy_resourcepack:
 deploy_storage:
   stage: deploy
   extends: .ssh_setup
+  rules:
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - .gitlab-ci.yml
   needs:
     - job: deploy_directories
   script:
@@ -185,21 +206,39 @@ deploy_storage:
         -b "$SFTP_COMMANDS" \
         "$DEPLOY_USER@$DEPLOY_HOST"
 
+    - mkdir -p build/deployment
+    - touch build/deployment/storage-success
+  artifacts:
+    paths:
+      - build/deployment/storage-success
+    expire_in: 7 days
+
 notify_telegram:
   stage: notify
+  rules: *deployment_rules
   needs:
     - job: build_resourcepack
       artifacts: true
+      optional: true
     - job: deploy_resourcepack
+      optional: true
     - job: deploy_storage
+      artifacts: true
+      optional: true
   script:
     - |
       set -eu
 
-      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
-      test -n "$PACK_SOURCE"
-
-      export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
+      export RESOURCEPACK_HASH=""
+      if [ -d build/resourcepack ]; then
+        PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
+        test -n "$PACK_SOURCE"
+        export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
+      fi
+      export STORAGE_DEPLOYED="0"
+      if [ -f build/deployment/storage-success ]; then
+        export STORAGE_DEPLOYED="1"
+      fi
 
       python - <<'PY'
       import html
@@ -209,7 +248,6 @@ notify_telegram:
 
       required_variables = (
           "BOT_TOKEN",
-          "RESOURCEPACK_HASH",
           "CI_PROJECT_URL",
           "CI_PROJECT_PATH",
           "CI_COMMIT_SHA",
@@ -232,12 +270,20 @@ notify_telegram:
           if env.get("CI_PIPELINE_IID")
           else "Pipeline"
       )
-      resourcepack_hash = env["RESOURCEPACK_HASH"]
+      resourcepack_hash = env.get("RESOURCEPACK_HASH", "")
+      storage_deployed = env.get("STORAGE_DEPLOYED") == "1"
+      if not resourcepack_hash and not storage_deployed:
+          raise RuntimeError("No successful deployment artifacts found")
+      if resourcepack_hash and storage_deployed:
+          heading = "Resource pack and storage deployed"
+      elif resourcepack_hash:
+          heading = "Resource pack deployed"
+      else:
+          heading = "Storage deployed"
       recipients = (1807960951, 1803436418)
 
-      message = "\n".join(
-          (
-              "✅ <b>Resource pack deployed</b>",
+      message_lines = [
+              f"✅ <b>{heading}</b>",
               "",
               f"{html.escape(author)} pushed to branch "
               f'<a href="{html.escape(branch_url, quote=True)}">'
@@ -248,11 +294,16 @@ notify_telegram:
               f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
               f"{html.escape(commit_title)}",
               "",
-              f"📦 Resource pack: <code>{html.escape(resourcepack_hash)}</code>",
-              f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
-              f"{html.escape(pipeline_label)}</a> completed successfully",
+      ]
+      if resourcepack_hash:
+          message_lines.append(
+              f"📦 Resource pack: <code>{html.escape(resourcepack_hash)}</code>"
           )
+      message_lines.append(
+              f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
+              f"{html.escape(pipeline_label)}</a> completed successfully"
       )
+      message = "\n".join(message_lines)
 
       for recipient_id in recipients:
           payload = {
@@ -260,15 +311,16 @@ notify_telegram:
               "text": message,
               "parse_mode": "HTML",
               "disable_web_page_preview": True,
-              "reply_markup": {
+          }
+          if resourcepack_hash:
+              payload["reply_markup"] = {
                   "inline_keyboard": [[
                       {
                           "text": "Copy hash",
                           "copy_text": {"text": resourcepack_hash},
                       }
                   ]]
-              },
-          }
+              }
           request = urllib.request.Request(
               f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
               data=json.dumps(payload).encode(),
