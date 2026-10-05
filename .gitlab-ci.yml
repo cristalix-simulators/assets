@@ -245,6 +245,7 @@ notify_telegram:
       import json
       import os
       import urllib.request
+      from datetime import datetime, timezone
 
       required_variables = (
           "BOT_TOKEN",
@@ -254,6 +255,7 @@ notify_telegram:
           "CI_COMMIT_SHORT_SHA",
           "CI_COMMIT_REF_NAME",
           "CI_PIPELINE_URL",
+          "CI_PIPELINE_CREATED_AT",
       )
       missing = [name for name in required_variables if not os.environ.get(name)]
       if missing:
@@ -270,6 +272,21 @@ notify_telegram:
           if env.get("CI_PIPELINE_IID")
           else "Pipeline"
       )
+      pipeline_started_at = datetime.fromisoformat(
+          env["CI_PIPELINE_CREATED_AT"].replace("Z", "+00:00")
+      )
+      elapsed_seconds = max(
+          0, int((datetime.now(timezone.utc) - pipeline_started_at).total_seconds())
+      )
+      hours, remainder = divmod(elapsed_seconds, 3600)
+      minutes, seconds = divmod(remainder, 60)
+      duration_parts = []
+      if hours:
+          duration_parts.append(f"{hours} ч")
+      if minutes:
+          duration_parts.append(f"{minutes} мин")
+      duration_parts.append(f"{seconds} сек")
+      pipeline_duration = " ".join(duration_parts)
       resourcepack_hash = env.get("RESOURCEPACK_HASH", "")
       storage_deployed = env.get("STORAGE_DEPLOYED") == "1"
       if not resourcepack_hash and not storage_deployed:
@@ -303,6 +320,7 @@ notify_telegram:
               f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
               f"{html.escape(pipeline_label)}</a> completed successfully"
       )
+      message_lines.append(f"⏱ Время pipeline: <b>{pipeline_duration}</b>")
       message = "\n".join(message_lines)
 
       for recipient_id in recipients:
