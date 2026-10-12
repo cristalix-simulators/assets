@@ -1,6 +1,6 @@
-54 fallback-скина для пришельцев на инкубаторах
+45 fallback-скинов для пришельцев на инкубаторах
 
-Номера 01–54 — номера подборки, не игровые ID
+Номера 01–45 — номера подборки, не игровые ID
 PNG 64x64 сохранены без изменений; подписи находятся в каталоге и на превью
 Тип рук указан для каждого скина: Classic 4 px / Slim 3 px
 Для Slim при подключении нужен соответствующий тип модели игрока
@@ -320,66 +320,3 @@ alien_45 — Радиорыцарь
 Автор: GlitchWraith
 Источник: https://www.minecraftskins.com/skin/18193103/radio-knight---skin-fight/
 URL после публикации storage: ${simulator.storage}/alien/incubator/skins/45_radio_knight.png
-
-alien_46 — Инопланетная принцесса
-Файл: 46_alien_princess.png
-Тип: slim
-Автор: DontHugMe
-Источник: https://www.minecraftskins.com/skin/16814793/---alien-princess---/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/46_alien_princess.png
-
-alien_47 — Аметистовая сущность
-Файл: 47_amethyst_entity.png
-Тип: slim
-Автор: ImJustHereAgain
-Источник: https://www.minecraftskins.com/skin/16431754/m-y-s-t-i-c-a-l---ce/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/47_amethyst_entity.png
-
-alien_48 — Исследователь с янтарным визором
-Файл: 48_amber_explorer.png
-Тип: classic
-Автор: FireboltJohn
-Источник: https://www.minecraftskins.com/skin/22591202/hearthian-protagonist--outer-wilds-/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/48_amber_explorer.png
-
-alien_49 — Астронавт в персиковом скафандре
-Файл: 49_peach_astronaut.png
-Тип: slim
-Автор: ChompyLava
-Источник: https://www.minecraftskins.com/skin/21337363/alien-spaceman/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/49_peach_astronaut.png
-
-alien_50 — Металлоед
-Файл: 50_metallivore.png
-Тип: classic
-Автор: Nighthearted
-Источник: https://www.minecraftskins.com/skin/13111897/metallivore/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/50_metallivore.png
-
-alien_51 — Лазурный киборг
-Файл: 51_azure_cyborg.png
-Тип: slim
-Автор: BirbMum
-Источник: https://www.minecraftskins.com/skin/16975791/alienated/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/51_azure_cyborg.png
-
-alien_52 — Ледяной андроид
-Файл: 52_ice_android.png
-Тип: slim
-Автор: ElvenJedi
-Источник: https://www.minecraftskins.com/skin/14058669/overwatch--echo---speedpaint/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/52_ice_android.png
-
-alien_53 — Изумрудный пришелец
-Файл: 53_emerald_alien.png
-Тип: classic
-Автор: Lushyy
-Источник: https://www.minecraftskins.com/skin/20961306/green-is-the-colour-/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/53_emerald_alien.png
-
-alien_54 — Сущность пустоты
-Файл: 54_void_entity.png
-Тип: classic
-Автор: MelvinelXD
-Источник: https://www.minecraftskins.com/skin/23550139/alien-x/
-URL после публикации storage: ${simulator.storage}/alien/incubator/skins/54_void_entity.png
