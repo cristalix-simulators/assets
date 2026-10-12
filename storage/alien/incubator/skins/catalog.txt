@@ -1,0 +1,385 @@
+54 fallback-скина для пришельцев на инкубаторах
+
+Номера 01–54 — номера подборки, не игровые ID
+PNG 64x64 сохранены без изменений; подписи находятся в каталоге и на превью
+Тип рук указан для каждого скина: Classic 4 px / Slim 3 px
+Для Slim при подключении нужен соответствующий тип модели игрока
+Конфиги служебных NPC восстановлены; игровые определения пришельцев не изменены
+
+alien_01 — Лаймовый учёный
+Файл: 01_lime_scientist.png
+Тип: classic
+Автор: ENDOVER
+Источник: https://www.minecraftskins.com/skin/23029366/alien-scientist-fr/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/01_lime_scientist.png
+
+alien_02 — Серый исследователь
+Файл: 02_grey_researcher.png
+Тип: slim
+Автор: ShadowMage2257
+Источник: https://www.minecraftskins.com/skin/18373894/grey-alien-scientist--advanced-studies-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/02_grey_researcher.png
+
+alien_03 — Призматический техник
+Файл: 03_prismatic_technician.png
+Тип: classic
+Автор: TheLunaTicGames
+Источник: https://www.minecraftskins.com/skin/17380299/alien-steampunk-lad/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/03_prismatic_technician.png
+
+alien_04 — Мятная путешественница
+Файл: 04_mint_traveler.png
+Тип: slim
+Автор: Mintt2277
+Источник: https://www.minecraftskins.com/skin/24396300/minty-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/04_mint_traveler.png
+
+alien_05 — Бирюзовый страж
+Файл: 05_turquoise_guardian.png
+Тип: slim
+Автор: 4rthemass
+Источник: https://www.minecraftskins.com/skin/24394192/alien-skin/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/05_turquoise_guardian.png
+
+alien_06 — Фиолетовое существо
+Файл: 06_violet_creature.png
+Тип: classic
+Автор: pirateofthesea
+Источник: https://www.minecraftskins.com/skin/24393141/alien-creature/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/06_violet_creature.png
+
+alien_07 — Синий исследователь
+Файл: 07_blue_explorer.png
+Тип: classic
+Автор: UTsmells44
+Источник: https://www.minecraftskins.com/skin/24393132/alien--updated-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/07_blue_explorer.png
+
+alien_08 — Розоволосая астронавтка
+Файл: 08_pink_astronaut.png
+Тип: slim
+Автор: mitthrawn
+Источник: https://www.minecraftskins.com/skin/24389157/alfie-the-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/08_pink_astronaut.png
+
+alien_09 — Разноглазый пришелец
+Файл: 09_heterochromic_alien.png
+Тип: classic
+Автор: Beanz1230
+Источник: https://www.minecraftskins.com/skin/24388252/xyler/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/09_heterochromic_alien.png
+
+alien_10 — Путник в капюшоне
+Файл: 10_hooded_traveler.png
+Тип: classic
+Автор: kingofcake07
+Источник: https://www.minecraftskins.com/skin/24386772/alien-hoodie-skin/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/10_hooded_traveler.png
+
+alien_11 — Лаймовый пришелец
+Файл: 11_lime_alien.png
+Тип: classic
+Автор: ENDOVER
+Источник: https://www.minecraftskins.com/skin/23029371/alien--no-scientist--he---s-not-smart-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/11_lime_alien.png
+
+alien_12 — Изумрудный учёный
+Файл: 12_emerald_scientist.png
+Тип: slim
+Автор: TheScioptic
+Источник: https://www.minecraftskins.com/skin/18640636/scientist-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/12_emerald_scientist.png
+
+alien_13 — Киберстраж
+Файл: 13_cyber_guardian.png
+Тип: classic
+Автор: raydiationn
+Источник: https://www.minecraftskins.com/skin/23526525/alien-with-futuristic-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/13_cyber_guardian.png
+
+alien_14 — Бирюзовый ковбой
+Файл: 14_turquoise_cowboy.png
+Тип: classic
+Автор: AlienLynx
+Источник: https://www.minecraftskins.com/skin/23520229/alien-cowboy-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/14_turquoise_cowboy.png
+
+alien_15 — Серый дипломат
+Файл: 15_grey_diplomat.png
+Тип: classic
+Автор: exusaero
+Источник: https://www.minecraftskins.com/skin/23497556/alien-mayor/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/15_grey_diplomat.png
+
+alien_16 — Зелёный дипломат
+Файл: 16_green_diplomat.png
+Тип: classic
+Автор: BethaniS17
+Источник: https://www.minecraftskins.com/skin/23485236/alien-in-a-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/16_green_diplomat.png
+
+alien_17 — Синий агент
+Файл: 17_blue_agent.png
+Тип: classic
+Автор: Wertle
+Источник: https://www.minecraftskins.com/skin/23392261/blue-camo-alien-in-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/17_blue_agent.png
+
+alien_18 — Малиновый агент
+Файл: 18_magenta_agent.png
+Тип: classic
+Автор: Confide999
+Источник: https://www.minecraftskins.com/skin/23221642/alien-in-astronaut-tux--layers-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/18_magenta_agent.png
+
+alien_19 — Багровый посланник
+Файл: 19_crimson_envoy.png
+Тип: classic
+Автор: Dant455
+Источник: https://www.minecraftskins.com/skin/23213779/red-alien-thing-wearing-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/19_crimson_envoy.png
+
+alien_20 — Светлый пришелец
+Файл: 20_ivory_alien.png
+Тип: classic
+Автор: pantaloonpatrol
+Источник: https://www.minecraftskins.com/skin/23188330/a-lil-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/20_ivory_alien.png
+
+alien_21 — Голубой дипломат
+Файл: 21_cyan_diplomat.png
+Тип: classic
+Автор: CherryCloud55
+Источник: https://www.minecraftskins.com/skin/23186552/updated-alien-in-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/21_cyan_diplomat.png
+
+alien_22 — Оливковый астронавт
+Файл: 22_olive_astronaut.png
+Тип: slim
+Автор: MrC0ff33
+Источник: https://www.minecraftskins.com/skin/23136354/florpian--alien-in-an-astronaut-suit-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/22_olive_astronaut.png
+
+alien_23 — Серый в синем костюме
+Файл: 23_blue_uniform.png
+Тип: classic
+Автор: BigBanes
+Источник: https://www.minecraftskins.com/skin/23012271/blue-suited-graylien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/23_blue_uniform.png
+
+alien_24 — Серый в зелёном костюме
+Файл: 24_green_uniform.png
+Тип: classic
+Автор: BigBanes
+Источник: https://www.minecraftskins.com/skin/23012269/green-suited-graylien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/24_green_uniform.png
+
+alien_25 — Серый в фиолетовом костюме
+Файл: 25_purple_uniform.png
+Тип: classic
+Автор: BigBanes
+Источник: https://www.minecraftskins.com/skin/23012266/purple-suited-graylien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/25_purple_uniform.png
+
+alien_26 — Серый в красном костюме
+Файл: 26_red_uniform.png
+Тип: classic
+Автор: BigBanes
+Источник: https://www.minecraftskins.com/skin/23012252/red-suited-graylien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/26_red_uniform.png
+
+alien_27 — Лунный астронавт
+Файл: 27_lunar_astronaut.png
+Тип: classic
+Автор: MainMinotaur13
+Источник: https://www.minecraftskins.com/skin/22966237/alien-in-astronaut-suit/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/27_lunar_astronaut.png
+
+alien_28 — Фиолетовый образец
+Файл: 28_violet_specimen.png
+Тип: classic
+Автор: CROWNMASKS4TN
+Источник: https://www.minecraftskins.com/skin/23608502/alien-dna-subject/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/28_violet_specimen.png
+
+alien_29 — Мятный пришелец в худи
+Файл: 29_mint_hoodie.png
+Тип: slim
+Автор: stellarblu
+Источник: https://www.minecraftskins.com/skin/23604375/alien-thing-2/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/29_mint_hoodie.png
+
+alien_30 — Кобальтовый пришелец
+Файл: 30_cobalt_alien.png
+Тип: slim
+Автор: Exartity
+Источник: https://www.minecraftskins.com/skin/23604373/alien-blue/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/30_cobalt_alien.png
+
+alien_31 — Золотая сущность
+Файл: 31_golden_entity.png
+Тип: slim
+Автор: LilyDragon144
+Источник: https://www.minecraftskins.com/skin/23602683/random-yellow-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/31_golden_entity.png
+
+alien_32 — Зелёный странник
+Файл: 32_green_voyager.png
+Тип: classic
+Автор: zEc1ipse
+Источник: https://www.minecraftskins.com/skin/23597118/hive-style-alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/32_green_voyager.png
+
+alien_33 — Космический панк
+Файл: 33_cosmic_punk.png
+Тип: classic
+Автор: maimai99
+Источник: https://www.minecraftskins.com/skin/23597078/cosmic-thing/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/33_cosmic_punk.png
+
+alien_34 — Серая аномалия
+Файл: 34_grey_anomaly.png
+Тип: slim
+Автор: skrowech
+Источник: https://www.minecraftskins.com/skin/23593838/alien----grey-mouth-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/34_grey_anomaly.png
+
+alien_35 — Кибернетический пришелец
+Файл: 35_augmented_alien.png
+Тип: classic
+Автор: ladycmaz
+Источник: https://www.minecraftskins.com/skin/23591050/alien-with-cybernetic-agumentations/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/35_augmented_alien.png
+
+alien_36 — Глубинный пришелец
+Файл: 36_abyssal_alien.png
+Тип: classic
+Автор: CadBane
+Источник: https://www.minecraftskins.com/skin/23586817/alien-axolotl--origins---/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/36_abyssal_alien.png
+
+alien_37 — Серебристый пришелец
+Файл: 37_silver_alien.png
+Тип: slim
+Автор: bebolo123
+Источник: https://www.minecraftskins.com/skin/23586474/alien/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/37_silver_alien.png
+
+alien_38 — Трёхглазый пришелец
+Файл: 38_three_eyed_alien.png
+Тип: slim
+Автор: PeterTaken
+Источник: https://www.minecraftskins.com/skin/22676953/alien-dude--toy-story----c-e/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/38_three_eyed_alien.png
+
+alien_39 — Электрическая сущность
+Файл: 39_electric_entity.png
+Тип: slim
+Автор: antimony
+Источник: https://www.minecraftskins.com/skin/22513082/--ce--electric-extraterrestrial--/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/39_electric_entity.png
+
+alien_40 — Пришелец в розовом худи
+Файл: 40_pink_hoodie.png
+Тип: slim
+Автор: SpindlyJane
+Источник: https://www.minecraftskins.com/skin/13588791/an-alien-i-suppose/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/40_pink_hoodie.png
+
+alien_41 — Неоновый солдат
+Файл: 41_neon_soldier.png
+Тип: classic
+Автор: MagmaMonster
+Источник: https://www.minecraftskins.com/skin/19614720/alien-soldier--with-more-effects-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/41_neon_soldier.png
+
+alien_42 — Оранжевый циклоп
+Файл: 42_orange_cyclops.png
+Тип: classic
+Автор: NovaWRLD
+Источник: https://www.minecraftskins.com/skin/23118358/allen-the-alien---invincible/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/42_orange_cyclops.png
+
+alien_43 — Космическое око
+Файл: 43_cosmic_eye.png
+Тип: slim
+Автор: Zulphiroo
+Источник: https://www.minecraftskins.com/skin/19886039/space-eye/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/43_cosmic_eye.png
+
+alien_44 — Изумрудный робот
+Файл: 44_emerald_robot.png
+Тип: slim
+Автор: Zulphiroo
+Источник: https://www.minecraftskins.com/skin/21199634/space-robot/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/44_emerald_robot.png
+
+alien_45 — Радиорыцарь
+Файл: 45_radio_knight.png
+Тип: slim
+Автор: GlitchWraith
+Источник: https://www.minecraftskins.com/skin/18193103/radio-knight---skin-fight/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/45_radio_knight.png
+
+alien_46 — Инопланетная принцесса
+Файл: 46_alien_princess.png
+Тип: slim
+Автор: DontHugMe
+Источник: https://www.minecraftskins.com/skin/16814793/---alien-princess---/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/46_alien_princess.png
+
+alien_47 — Аметистовая сущность
+Файл: 47_amethyst_entity.png
+Тип: slim
+Автор: ImJustHereAgain
+Источник: https://www.minecraftskins.com/skin/16431754/m-y-s-t-i-c-a-l---ce/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/47_amethyst_entity.png
+
+alien_48 — Исследователь с янтарным визором
+Файл: 48_amber_explorer.png
+Тип: classic
+Автор: FireboltJohn
+Источник: https://www.minecraftskins.com/skin/22591202/hearthian-protagonist--outer-wilds-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/48_amber_explorer.png
+
+alien_49 — Астронавт в персиковом скафандре
+Файл: 49_peach_astronaut.png
+Тип: slim
+Автор: ChompyLava
+Источник: https://www.minecraftskins.com/skin/21337363/alien-spaceman/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/49_peach_astronaut.png
+
+alien_50 — Металлоед
+Файл: 50_metallivore.png
+Тип: classic
+Автор: Nighthearted
+Источник: https://www.minecraftskins.com/skin/13111897/metallivore/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/50_metallivore.png
+
+alien_51 — Лазурный киборг
+Файл: 51_azure_cyborg.png
+Тип: slim
+Автор: BirbMum
+Источник: https://www.minecraftskins.com/skin/16975791/alienated/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/51_azure_cyborg.png
+
+alien_52 — Ледяной андроид
+Файл: 52_ice_android.png
+Тип: slim
+Автор: ElvenJedi
+Источник: https://www.minecraftskins.com/skin/14058669/overwatch--echo---speedpaint/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/52_ice_android.png
+
+alien_53 — Изумрудный пришелец
+Файл: 53_emerald_alien.png
+Тип: classic
+Автор: Lushyy
+Источник: https://www.minecraftskins.com/skin/20961306/green-is-the-colour-/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/53_emerald_alien.png
+
+alien_54 — Сущность пустоты
+Файл: 54_void_entity.png
+Тип: classic
+Автор: MelvinelXD
+Источник: https://www.minecraftskins.com/skin/23550139/alien-x/
+URL после публикации storage: ${simulator.storage}/alien/incubator/skins/54_void_entity.png
