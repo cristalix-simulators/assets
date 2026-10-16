@@ -18,18 +18,16 @@ Resource pack asset builder for AlienSimulator.
 
 Branch push pipelines detect added, modified, renamed, and deleted files:
 
-- Changes in `storage/` run the storage deployment and a Telegram notification
-  without a resource pack hash or copy button.
+- Changes in `storage/` run storage deployment.
 - Changes in `resourcepack/`, `builder.py`, or `rp_config.json` run the resource
-  pack build and deployment, followed by the Telegram notification with its hash.
-- Changes affecting both groups run both deployments and send one combined
-  notification with the resource pack hash.
+  pack build and deployment.
+- Changes affecting both groups run both deployments.
 - Other changes, such as documentation, run neither deployment.
 
 Changes to `.gitlab-ci.yml` run both deployments to validate the updated pipeline.
-New branches and manually started or scheduled branch pipelines run both groups,
-so they can initialize a deployment or force a full redeploy. Storage deployment
-still uploads the whole storage directory whenever its job runs.
+New branches and manually started or scheduled branch pipelines run both groups.
+Storage deployment uploads the whole storage directory whenever its job runs.
+Telegram notifications are disabled.
 
 ## Build
 
@@ -56,7 +54,7 @@ python builder.py --output-dir build/resourcepack --output-name my-pack
 ```
 
 CI passes the full `$CI_COMMIT_SHA`, uploads `<commit>.zip`, and uses the same
-commit identifier in the notification. Copy that commit from GitLab into the
+commit identifier as the deployed filename. Copy that commit from GitLab into the
 configuration field used to construct the resource-pack URL. This name is a
 version identifier, not the ZIP's SHA-1 checksum; the builder still prints the
 actual SHA-1 separately. Storage-only commits do not create a new resource pack,
