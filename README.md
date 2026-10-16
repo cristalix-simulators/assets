@@ -4,7 +4,7 @@ Resource pack asset builder for AlienSimulator.
 
 ## Documentation
 
-- [Alien Simulator (Дом Юрины): ТЗ](docs/tz/alien-simulator-tz.md)
+- [Alien Simulator (Р”РѕРј Р®СЂРёРЅС‹): РўР—](docs/tz/alien-simulator-tz.md)
 
 ## Structure
 
@@ -48,6 +48,19 @@ For CI/cache-friendly output names:
 ```bash
 python builder.py --output-dir build/resourcepack --output-name sha1hex
 ```
+
+To choose the ZIP name yourself, pass `--output-name` (the `.zip` suffix is optional):
+
+```bash
+python builder.py --output-dir build/resourcepack --output-name my-pack
+```
+
+CI passes the full `$CI_COMMIT_SHA`, uploads `<commit>.zip`, and uses the same
+commit identifier in the notification. Copy that commit from GitLab into the
+configuration field used to construct the resource-pack URL. This name is a
+version identifier, not the ZIP's SHA-1 checksum; the builder still prints the
+actual SHA-1 separately. Storage-only commits do not create a new resource pack,
+so use the commit of the latest resource-pack build.
 
 To rebuild the shared pet model with 108 dynamic 64x64 skin variants:
 

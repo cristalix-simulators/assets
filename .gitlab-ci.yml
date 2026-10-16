@@ -40,7 +40,7 @@ build_resourcepack:
   before_script:
     - python -m pip install --no-cache-dir Pillow
   script:
-    - python builder.py --output-dir build/resourcepack --output-name sha1hex
+    - python builder.py --output-dir build/resourcepack --output-name "$CI_COMMIT_SHA"
   artifacts:
     name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
     paths:
@@ -215,6 +215,9 @@ deploy_storage:
 
 notify_telegram:
   stage: notify
+  # Temporary notification connectivity failures must not fail an already completed deploy.
+  allow_failure:
+    exit_codes: 75
   rules: *deployment_rules
   needs:
     - job: build_resourcepack
@@ -229,11 +232,11 @@ notify_telegram:
     - |
       set -eu
 
-      export RESOURCEPACK_HASH=""
+      export RESOURCEPACK_ID=""
       if [ -d build/resourcepack ]; then
         PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
         test -n "$PACK_SOURCE"
-        export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
+        export RESOURCEPACK_ID="$(basename "$PACK_SOURCE" .zip)"
       fi
       export STORAGE_DEPLOYED="0"
       if [ -f build/deployment/storage-success ]; then
@@ -293,9 +296,9 @@ notify_telegram:
           f"{hours:02d}:{minutes:02d}:{seconds:02d}"
           if hours else f"{minutes:02d}:{seconds:02d}"
       )
-      resourcepack_hash = env.get("RESOURCEPACK_HASH", "")
+      resourcepack_id = env.get("RESOURCEPACK_ID", "")
       storage_deployed = env.get("STORAGE_DEPLOYED") == "1"
-      if not resourcepack_hash and not storage_deployed:
+      if not resourcepack_id and not storage_deployed:
           raise RuntimeError("No successful deployment artifacts found")
       recipients = (1807960951, 1803436418)
 
@@ -316,8 +319,8 @@ notify_telegram:
           f"{html.escape(env['CI_COMMIT_REF_NAME'])} by "
           f"{html.escape(pipeline_author)} has passed in {pipeline_duration}",
       ]
-      if resourcepack_hash:
-          message_lines.append(f"Resource pack: <code>{html.escape(resourcepack_hash)}</code>")
+      if resourcepack_id:
+          message_lines.append(f"Resource pack: <code>{html.escape(resourcepack_id)}</code>")
       if storage_deployed:
           message_lines.append("Storage deployed")
       message = "\n".join(message_lines)
@@ -329,12 +332,12 @@ notify_telegram:
               "parse_mode": "HTML",
               "disable_web_page_preview": True,
           }
-          if resourcepack_hash:
+          if resourcepack_id:
               payload["reply_markup"] = {
                   "inline_keyboard": [[
                       {
-                          "text": "Copy hash",
-                          "copy_text": {"text": resourcepack_hash},
+                          "text": "Copy pack ID",
+                          "copy_text": {"text": resourcepack_id},
                       }
                   ]]
               }
@@ -354,6 +357,13 @@ notify_telegram:
                   retryable = status is None or status == 429 or status >= 500
                   if not retryable or attempt == 3:
                       reason = f"HTTP {status}" if status else "network connection unavailable"
+                      if status is None:
+                          print(
+                              "WARNING: deployment succeeded, but Telegram notification was not sent. "
+                              "Runner cannot reach api.telegram.org:443; check outbound routing/firewall.",
+                              flush=True,
+                          )
+                          raise SystemExit(75)
                       raise RuntimeError(
                           f"Telegram notification failed: {reason}; "
                           "deployment already succeeded. Check runner access to api.telegram.org:443."
