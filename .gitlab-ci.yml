@@ -255,7 +255,8 @@ purge_cdn_cache:
 
       # Tower settings arrive on stdin and are exported remotely, so `docker run -e NAME`
       # forwards them without the values ever appearing in a command line.
-      REMOTE_COMMAND='while IFS= read -r line; do export "$line"; done; exec docker run --rm --pull always'
+      # Rootless Docker keeps its CLI in ~/bin, which non-interactive SSH sessions leave off PATH.
+      REMOTE_COMMAND='PATH="$HOME/bin:$PATH"; while IFS= read -r line; do export "$line"; done; exec docker run --rm --pull always'
       for NAME in $TOWER_ENV; do
         REMOTE_COMMAND="$REMOTE_COMMAND -e $NAME"
       done
