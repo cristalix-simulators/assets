@@ -5,7 +5,6 @@ stages:
   - deploy_dirs
   - deploy
   - purge_cdn
-  - notify
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
@@ -40,10 +39,17 @@ variables:
 
 build_resourcepack:
   stage: build
+  rules: &resourcepack_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - resourcepack/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
   before_script:
     - python -m pip install --no-cache-dir Pillow
   script:
-    - python builder.py --output-dir build/resourcepack --output-name sha1hex
+    - python builder.py --output-dir build/resourcepack --output-name "$CI_COMMIT_SHA"
   artifacts:
     name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
     paths:
@@ -53,6 +59,14 @@ build_resourcepack:
 deploy_directories:
   stage: deploy_dirs
   extends: .ssh_setup
+  rules: &deployment_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - resourcepack/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
   script:
     - |
       set -eu
@@ -93,6 +107,7 @@ deploy_directories:
 deploy_resourcepack:
   stage: deploy
   extends: .ssh_setup
+  rules: *resourcepack_rules
   needs:
     - job: build_resourcepack
       artifacts: true
@@ -138,6 +153,11 @@ deploy_resourcepack:
 deploy_storage:
   stage: deploy
   extends: .ssh_setup
+  rules:
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - .gitlab-ci.yml
   needs:
     - job: deploy_directories
   script:
@@ -195,13 +215,23 @@ deploy_storage:
         -b "$SFTP_COMMANDS" \
         "$DEPLOY_USER@$DEPLOY_HOST"
 
+    - mkdir -p build/deployment
+    - touch build/deployment/storage-success
+  artifacts:
+    paths:
+      - build/deployment/storage-success
+    expire_in: 7 days
+
 purge_cdn_cache:
   stage: purge_cdn
   extends: .ssh_setup
   timeout: 10 minutes
+  rules: *deployment_rules
   needs:
     - job: deploy_resourcepack
+      optional: true
     - job: deploy_storage
+      optional: true
   variables:
     GIT_STRATEGY: none
   script:
@@ -245,101 +275,3 @@ purge_cdn_cache:
         "$CDN_PURGE_USER@$CDN_PURGE_HOST" \
         "$REMOTE_COMMAND"
 
-notify_telegram:
-  stage: notify
-  needs:
-    - job: build_resourcepack
-      artifacts: true
-    - job: deploy_resourcepack
-    - job: deploy_storage
-  script:
-    - |
-      set -eu
-
-      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
-      test -n "$PACK_SOURCE"
-
-      export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
-
-      python - <<'PY'
-      import html
-      import json
-      import os
-      import urllib.request
-
-      required_variables = (
-          "BOT_TOKEN",
-          "RESOURCEPACK_HASH",
-          "CI_PROJECT_URL",
-          "CI_PROJECT_PATH",
-          "CI_COMMIT_SHA",
-          "CI_COMMIT_SHORT_SHA",
-          "CI_COMMIT_REF_NAME",
-          "CI_PIPELINE_URL",
-      )
-      missing = [name for name in required_variables if not os.environ.get(name)]
-      if missing:
-          raise RuntimeError(f"Missing CI variables: {', '.join(missing)}")
-
-      env = os.environ
-      project_url = env["CI_PROJECT_URL"].rstrip("/")
-      commit_url = f"{project_url}/-/commit/{env['CI_COMMIT_SHA']}"
-      branch_url = f"{project_url}/-/commits/{env['CI_COMMIT_REF_NAME']}"
-      author = env.get("GITLAB_USER_NAME") or env.get("CI_COMMIT_AUTHOR", "Unknown author")
-      commit_title = env.get("CI_COMMIT_TITLE", "")
-      pipeline_label = (
-          f"Pipeline #{env['CI_PIPELINE_IID']}"
-          if env.get("CI_PIPELINE_IID")
-          else "Pipeline"
-      )
-      resourcepack_hash = env["RESOURCEPACK_HASH"]
-      recipients = (1807960951, 1803436418)
-
-      message = "\n".join(
-          (
-              "✅ <b>Resource pack deployed</b>",
-              "",
-              f"{html.escape(author)} pushed to branch "
-              f'<a href="{html.escape(branch_url, quote=True)}">'
-              f"{html.escape(env['CI_COMMIT_REF_NAME'])}</a> of "
-              f'<a href="{html.escape(project_url, quote=True)}">'
-              f"{html.escape(env['CI_PROJECT_PATH'])}</a>",
-              f'<a href="{html.escape(commit_url, quote=True)}">'
-              f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
-              f"{html.escape(commit_title)}",
-              "",
-              f"📦 Resource pack: <code>{html.escape(resourcepack_hash)}</code>",
-              f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
-              f"{html.escape(pipeline_label)}</a> completed successfully",
-          )
-      )
-
-      for recipient_id in recipients:
-          payload = {
-              "chat_id": recipient_id,
-              "text": message,
-              "parse_mode": "HTML",
-              "disable_web_page_preview": True,
-              "reply_markup": {
-                  "inline_keyboard": [[
-                      {
-                          "text": "Copy hash",
-                          "copy_text": {"text": resourcepack_hash},
-                      }
-                  ]]
-              },
-          }
-          request = urllib.request.Request(
-              f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
-              data=json.dumps(payload).encode(),
-              headers={"Content-Type": "application/json"},
-              method="POST",
-          )
-          with urllib.request.urlopen(request, timeout=20) as response:
-              result = json.load(response)
-          if not result.get("ok"):
-              raise RuntimeError(
-                  f"Telegram API rejected notification for {recipient_id}: {result}"
-              )
-          print(f"Telegram notification sent to {recipient_id}")
-      PY
