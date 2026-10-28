@@ -4,10 +4,20 @@ stages:
   - build
   - deploy_dirs
   - deploy
+  - purge_cdn
   - notify
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
+
+  # CDN folder (trailing '/') that deploy jobs upload "$DEPLOY_PATH/$CI_COMMIT_BRANCH" into.
+  # Mirrors such as rustorage.c7x.dev are purged together with storage.c7x.dev.
+  CDN_PURGE_URL: "https://storage.c7x.dev/matswuuu/simulators/$CI_COMMIT_BRANCH/"
+  STORAGE_SERVICE_IMAGE: "registry.gitlab.com/matswuuu_cristalix/simulators/core/storage-service:latest"
+  TOWER_IP: "tower.c7x.dev"
+  TOWER_PORT: "8587"
+  REALM_TYPE: "WWWW"
+  REALM_ID: 123
 
 .ssh_setup:
   before_script:
@@ -184,6 +194,56 @@ deploy_storage:
         -i "$HOME/.ssh/deploy_key" \
         -b "$SFTP_COMMANDS" \
         "$DEPLOY_USER@$DEPLOY_HOST"
+
+purge_cdn_cache:
+  stage: purge_cdn
+  extends: .ssh_setup
+  timeout: 10 minutes
+  needs:
+    - job: deploy_resourcepack
+    - job: deploy_storage
+  variables:
+    GIT_STRATEGY: none
+  script:
+    - |
+      set -eu
+
+      # TOWER_LOGIN, TOWER_PASSWORD, REALM_TYPE and REALM_ID come from CI/CD settings.
+      TOWER_ENV="TOWER_IP TOWER_PORT TOWER_LOGIN TOWER_PASSWORD REALM_TYPE REALM_ID"
+
+      for NAME in CDN_PURGE_URL CDN_PURGE_HOST CDN_PURGE_USER STORAGE_SERVICE_IMAGE $TOWER_ENV; do
+        if [ -z "${!NAME:-}" ]; then
+          echo "Missing CI variable: $NAME" >&2
+          exit 1
+        fi
+      done
+
+      # Single-quote a value for the remote login shell.
+      quote() {
+        printf "'%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"
+      }
+
+      # Tower settings arrive on stdin and are exported remotely, so `docker run -e NAME`
+      # forwards them without the values ever appearing in a command line.
+      REMOTE_COMMAND='while IFS= read -r line; do export "$line"; done; exec docker run --rm --pull always'
+      for NAME in $TOWER_ENV; do
+        REMOTE_COMMAND="$REMOTE_COMMAND -e $NAME"
+      done
+      REMOTE_COMMAND="$REMOTE_COMMAND $(quote "$STORAGE_SERVICE_IMAGE") $(quote "$CDN_PURGE_URL")"
+
+      echo "Purging CDN cache: $CDN_PURGE_URL"
+
+      # The container exits after the purge; its exit code is the job result.
+      for NAME in $TOWER_ENV; do
+        printf '%s=%s\n' "$NAME" "${!NAME}"
+      done |
+      ssh \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        "$CDN_PURGE_USER@$CDN_PURGE_HOST" \
+        "$REMOTE_COMMAND"
 
 notify_telegram:
   stage: notify
