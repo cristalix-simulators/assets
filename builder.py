@@ -1074,7 +1074,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", help="Directory where the zip should be written.")
     parser.add_argument(
         "--output-name",
-        help='Output zip filename. Use "sha1hex" to name it after the file SHA-1 hex.',
+        help='Custom ZIP filename or commit ID (optional .zip suffix). Use "sha1hex" for the file SHA-1.',
     )
     parser.add_argument("--name", help="Override project name.")
     parser.add_argument("--version", help="Override project version.")
