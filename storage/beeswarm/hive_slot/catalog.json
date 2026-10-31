@@ -1,0 +1,309 @@
+{
+  "model": "minecraft:bedrock/beeswarm/hive_slot.model",
+  "source_model": "assets/minecraft/mcpatcher/cit/basic_hive_slot.json",
+  "author": "AnolXD",
+  "geometry": "normal slot; gifted source models share these textures and add separate star geometry",
+  "variants": [
+    {
+      "id": "basic",
+      "texture_id": 1,
+      "archive_texture": "texture_1.png",
+      "storage_path": "beeswarm/hive_slot/basic_icon.png",
+      "sha256": "9042bdd3300a2e619e14779e306d68c96334f125f0e5012044f23c70d847b7bc"
+    },
+    {
+      "id": "baby",
+      "texture_id": 2,
+      "archive_texture": "texture_2.png",
+      "storage_path": "beeswarm/hive_slot/baby_icon.png",
+      "sha256": "4251d461cde675d059f3f98ac42d15fa43b891ffba47b6d7dce31553c8b47ec8"
+    },
+    {
+      "id": "bear",
+      "texture_id": 3,
+      "archive_texture": "texture_3.png",
+      "storage_path": "beeswarm/hive_slot/bear_icon.png",
+      "sha256": "d95f8d09a39bf6d07e1d6c4c40f0633c57adab05a9eb9041c4620aac36da504d"
+    },
+    {
+      "id": "bomber",
+      "texture_id": 4,
+      "archive_texture": "texture_4.png",
+      "storage_path": "beeswarm/hive_slot/bomber_icon.png",
+      "sha256": "4bfc2cd8981695797909a9fea4e0ccb0f803e3868f946a2a5bf6f3820b3e231f"
+    },
+    {
+      "id": "brave",
+      "texture_id": 5,
+      "archive_texture": "texture_5.png",
+      "storage_path": "beeswarm/hive_slot/brave_icon.png",
+      "sha256": "5ebf3c0166aa4cc02048483923a88c82da988d2d02ce9edb0777cd56b70ca820"
+    },
+    {
+      "id": "bubble",
+      "texture_id": 6,
+      "archive_texture": "texture_6.png",
+      "storage_path": "beeswarm/hive_slot/bubble_icon.png",
+      "sha256": "b248cf4d39b9054bc9188ef5815569f6269ac163573f5e9ffd66a9003d91b885"
+    },
+    {
+      "id": "bucko",
+      "texture_id": 7,
+      "archive_texture": "texture_7.png",
+      "storage_path": "beeswarm/hive_slot/bucko_icon.png",
+      "sha256": "ba084b781d735604a9179c2c91bfabb5b894d140d51c5daff48ee123eb846acb"
+    },
+    {
+      "id": "bumble",
+      "texture_id": 8,
+      "archive_texture": "texture_8.png",
+      "storage_path": "beeswarm/hive_slot/bumble_icon.png",
+      "sha256": "74ee7be1ddd3407c265f5716ef9b2b41b932ef4eaf76e0d7c76e64819e554aba"
+    },
+    {
+      "id": "carpenter",
+      "texture_id": 9,
+      "archive_texture": "texture_9.png",
+      "storage_path": "beeswarm/hive_slot/carpenter_icon.png",
+      "sha256": "83c5038bae373d5df2830c36934f7037f66dc5bc17d2283f166eb99978e4866a"
+    },
+    {
+      "id": "cobalt",
+      "texture_id": 10,
+      "archive_texture": "texture_10.png",
+      "storage_path": "beeswarm/hive_slot/cobalt_icon.png",
+      "sha256": "a3912a6328c10e4cb081cf7cc7078d842fbb3102423d3f4a5ae9924795e03604"
+    },
+    {
+      "id": "commander",
+      "texture_id": 11,
+      "archive_texture": "texture_11.png",
+      "storage_path": "beeswarm/hive_slot/commander_icon.png",
+      "sha256": "7b2878139ac488e4af4520e22841cd76a405fb764c3b32e35f8941deb01922f0"
+    },
+    {
+      "id": "cool",
+      "texture_id": 12,
+      "archive_texture": "texture_12.png",
+      "storage_path": "beeswarm/hive_slot/cool_icon.png",
+      "sha256": "db1879d96b6a4f0f058e5724eaf3ec7f9723a732e81cce4e28752700b1a8c811"
+    },
+    {
+      "id": "crimson",
+      "texture_id": 13,
+      "archive_texture": "texture_13.png",
+      "storage_path": "beeswarm/hive_slot/crimson_icon.png",
+      "sha256": "89a90d9e3026c29bce8c0d90a4f00c6315cd434735e0c140ceddaf5713fcf7ed"
+    },
+    {
+      "id": "demo",
+      "texture_id": 14,
+      "archive_texture": "texture_14.png",
+      "storage_path": "beeswarm/hive_slot/demo_icon.png",
+      "sha256": "4ab322bdff5cf1b756c2a47ec026f7f964335f6474c15cb1c35c2ef130d0b516"
+    },
+    {
+      "id": "demon",
+      "texture_id": 15,
+      "archive_texture": "texture_15.png",
+      "storage_path": "beeswarm/hive_slot/demon_icon.png",
+      "sha256": "3fe86c78db2b8468fccc38fe0c382a397ee82d442795ec05d7d76fad47f65457"
+    },
+    {
+      "id": "diamond",
+      "texture_id": 16,
+      "archive_texture": "texture_16.png",
+      "storage_path": "beeswarm/hive_slot/diamond_icon.png",
+      "sha256": "bd4f00cef987b88d0b3da0ccc9240988ef0989c58676e27d63db65f043d8c3d1"
+    },
+    {
+      "id": "easter",
+      "texture_id": 17,
+      "archive_texture": "texture_17.png",
+      "storage_path": "beeswarm/hive_slot/easter_icon.png",
+      "sha256": "c0030a04bd9ec504e6cb713d946fd51798935b10956c79f5484687566f83a7b8"
+    },
+    {
+      "id": "empty_hive_slot",
+      "texture_id": 18,
+      "archive_texture": "texture_18.png",
+      "storage_path": "beeswarm/hive_slot/empty_hive_slot.png",
+      "sha256": "3092dda7d80541df322c3902e930913d3ef6b6d4ca90523c5c37634e311ae6ef"
+    },
+    {
+      "id": "exhausted",
+      "texture_id": 19,
+      "archive_texture": "texture_19.png",
+      "storage_path": "beeswarm/hive_slot/exhausted_icon.png",
+      "sha256": "62d8221b234664de7cbf63a00c2aea071f9a123071616132734446d02345fc0e"
+    },
+    {
+      "id": "festive",
+      "texture_id": 20,
+      "archive_texture": "texture_20.png",
+      "storage_path": "beeswarm/hive_slot/festive_icon.png",
+      "sha256": "319882f4541a8128167269633f691e477504dfd2293171a3faf229568dfaf3fc"
+    },
+    {
+      "id": "fire",
+      "texture_id": 21,
+      "archive_texture": "texture_21.png",
+      "storage_path": "beeswarm/hive_slot/fire_icon.png",
+      "sha256": "24a45522af5d7f6a314e1917ba8eafd32e813b9f248e89517f3de81e0eec405e"
+    },
+    {
+      "id": "flower",
+      "texture_id": 22,
+      "archive_texture": "texture_22.png",
+      "storage_path": "beeswarm/hive_slot/flower_icon.png",
+      "sha256": "fae0660e65c55744043659fea5851bf86391479ee7db9cc3685846a1948cd77f"
+    },
+    {
+      "id": "frosty",
+      "texture_id": 23,
+      "archive_texture": "texture_23.png",
+      "storage_path": "beeswarm/hive_slot/frosty_icon.png",
+      "sha256": "118d3891bcec24d349573f1d863d589f0ae55b97ed1619174213e5ad579e09a0"
+    },
+    {
+      "id": "gummy",
+      "texture_id": 24,
+      "archive_texture": "texture_24.png",
+      "storage_path": "beeswarm/hive_slot/gummy_icon.png",
+      "sha256": "a2309ebb889122d3b9a2a69718dac11fa05457a46e2fdc5d002ba78d7abd8fc9"
+    },
+    {
+      "id": "hasty",
+      "texture_id": 25,
+      "archive_texture": "texture_25.png",
+      "storage_path": "beeswarm/hive_slot/hasty_icon.png",
+      "sha256": "685994dde93f95b267efba9fc48beb8e4ab3146a74d008ede9912e72bfb45121"
+    },
+    {
+      "id": "honey",
+      "texture_id": 26,
+      "archive_texture": "texture_26.png",
+      "storage_path": "beeswarm/hive_slot/honey_icon.png",
+      "sha256": "91c978bceaaf9e82d3ee23e3c4b77bfae5a22614deab50b1cdc1f0a95b724ad4"
+    },
+    {
+      "id": "lion",
+      "texture_id": 27,
+      "archive_texture": "texture_27.png",
+      "storage_path": "beeswarm/hive_slot/lion_icon.png",
+      "sha256": "8f1a5482c7eba4c54eaf8f2ded50dc32434f3e30b06e3ab6f9d589e4c39e0897"
+    },
+    {
+      "id": "looker",
+      "texture_id": 28,
+      "archive_texture": "texture_28.png",
+      "storage_path": "beeswarm/hive_slot/looker_icon.png",
+      "sha256": "ec96ea67db0a837fea4d6b685eaf5b94b0688073c2a9bfd1c5c5efee22226fee"
+    },
+    {
+      "id": "love",
+      "texture_id": 29,
+      "archive_texture": "texture_29.png",
+      "storage_path": "beeswarm/hive_slot/love_icon.png",
+      "sha256": "95498dbf13b2c55f75ab135d3068a8b7c8692a052ffdb3654941207f6f3aade3"
+    },
+    {
+      "id": "music",
+      "texture_id": 30,
+      "archive_texture": "texture_30.png",
+      "storage_path": "beeswarm/hive_slot/music_icon.png",
+      "sha256": "2cb109497bad37d60116039cd728f582cfc3854b0563275916c9f19aa7ae27ef"
+    },
+    {
+      "id": "ninja",
+      "texture_id": 31,
+      "archive_texture": "texture_31.png",
+      "storage_path": "beeswarm/hive_slot/ninja_icon.png",
+      "sha256": "3bb4fd46f25bda6d92cd280314f384906af56e88a31b4d89176411982b9fb2a5"
+    },
+    {
+      "id": "photon",
+      "texture_id": 32,
+      "archive_texture": "texture_32.png",
+      "storage_path": "beeswarm/hive_slot/photon_icon.png",
+      "sha256": "b650785715a55541d588bebc9ca1d7f0ec3d5995fdf0c8c6f60202cb5c4bd09d"
+    },
+    {
+      "id": "puppy",
+      "texture_id": 33,
+      "archive_texture": "texture_33.png",
+      "storage_path": "beeswarm/hive_slot/puppy_icon.png",
+      "sha256": "24c1933ab7208aa322a15914adf29ba207d803c8574f8a31774cfcf22b97735a"
+    },
+    {
+      "id": "rage",
+      "texture_id": 34,
+      "archive_texture": "texture_34.png",
+      "storage_path": "beeswarm/hive_slot/rage_icon.png",
+      "sha256": "43f52374144f9f4f4abe2d25408f5df5b18ba1f85894beb877327194cb01ebc6"
+    },
+    {
+      "id": "rascal",
+      "texture_id": 35,
+      "archive_texture": "texture_35.png",
+      "storage_path": "beeswarm/hive_slot/rascal_icon.png",
+      "sha256": "2586bafb883841fd39540be8f82a5729b02ab0344784a3eb3410baba1012193c"
+    },
+    {
+      "id": "red",
+      "texture_id": 36,
+      "archive_texture": "texture_36.png",
+      "storage_path": "beeswarm/hive_slot/red_icon.png",
+      "sha256": "b8ad283fb1f2685ba883460ee6955103b563fd624217e884934f8e26273bf3ae"
+    },
+    {
+      "id": "riley",
+      "texture_id": 37,
+      "archive_texture": "texture_37.png",
+      "storage_path": "beeswarm/hive_slot/riley_icon.png",
+      "sha256": "46cf9e5a6343c36bb3e5f6f9a5f01531e9270dab7b70eba0d7130cbe59b29942"
+    },
+    {
+      "id": "shocked",
+      "texture_id": 38,
+      "archive_texture": "texture_38.png",
+      "storage_path": "beeswarm/hive_slot/shocked_icon.png",
+      "sha256": "1be0ae09994a452559a97c1116f5179451cb956b4b8133e4b31a923bbe1d05e0"
+    },
+    {
+      "id": "shy",
+      "texture_id": 39,
+      "archive_texture": "texture_39.png",
+      "storage_path": "beeswarm/hive_slot/shy_icon.png",
+      "sha256": "11000718adb1a2d6d10761390892faa542dd49373be04e12479a1b7c0e555478"
+    },
+    {
+      "id": "stubborn",
+      "texture_id": 40,
+      "archive_texture": "texture_40.png",
+      "storage_path": "beeswarm/hive_slot/stubborn_icon.png",
+      "sha256": "c39a87fd0195340f1a12bb7236bb9d908622d602c0a0a0a24cfaeb28cd8fd242"
+    },
+    {
+      "id": "tabby",
+      "texture_id": 41,
+      "archive_texture": "texture_41.png",
+      "storage_path": "beeswarm/hive_slot/tabby_icon.png",
+      "sha256": "2282d21714e89a0f8499810cc2a4d46d9af05f86917731413d1f89fa51d3113c"
+    },
+    {
+      "id": "vector",
+      "texture_id": 42,
+      "archive_texture": "texture_42.png",
+      "storage_path": "beeswarm/hive_slot/vector_icon.png",
+      "sha256": "16a38bdbaceb578bc461e10e6a056dcf29983022e263a3881ecc5c9cfe8e77d7"
+    },
+    {
+      "id": "vicious",
+      "texture_id": 43,
+      "archive_texture": "texture_43.png",
+      "storage_path": "beeswarm/hive_slot/vicious_icon.png",
+      "sha256": "996ae2ff019a08169dcf77ec530ef76cf0b4051abc3ffba0a6635dd4dae8a24c"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Вдвое больше слотов в инвентаре подарков",
+    "file": "gift-inventory-x2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      5,
+      2,
+      61,
+      60
+    ],
+    "colors": 1981,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/gift-inventory-x2.png",
+    "resource_path": "simulator:textures/donate/upgrades/gift-inventory-x2.png",
+    "sha256": "45b8f6bbd4d561b3fd612f086f5a8bc94b1e9252ba20ad9833d2bb2af26dd5e1"
+  },
+  {
+    "title": "+100 слотов во вкладке игрушек",
+    "file": "toy-inventory-plus100.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      3,
+      2,
+      61,
+      61
+    ],
+    "colors": 2138,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/toy-inventory-plus100.png",
+    "resource_path": "simulator:textures/donate/upgrades/toy-inventory-plus100.png",
+    "sha256": "47a7551c5f5b69ce597c3c6d4deeb68ff14c97dfb64705aa1ccd710d95a604be"
+  },
+  {
+    "title": "+100 слотов на складе подарков",
+    "file": "gift-storage-plus100.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      4,
+      3,
+      62,
+      57
+    ],
+    "colors": 1987,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/gift-storage-plus100.png",
+    "resource_path": "simulator:textures/donate/upgrades/gift-storage-plus100.png",
+    "sha256": "b37ab0d8d395a269f41fe157250e19ae355f072cfccee1c5fa3204f8131836f6"
+  },
+  {
+    "title": "Дополнительный слот эльфов",
+    "file": "elf-slot.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      2,
+      8,
+      62,
+      59
+    ],
+    "colors": 1455,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/elf-slot.png",
+    "resource_path": "simulator:textures/donate/upgrades/elf-slot.png",
+    "sha256": "90ac2b4dec4e9748eb8e87815f15bd9e98f82a259ab6303dc58c073f09d8fd10"
+  },
+  {
+    "title": "Быстрое восстановление энергии эльфов",
+    "file": "elf-energy-recovery.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      6,
+      2,
+      60,
+      57
+    ],
+    "colors": 1523,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/elf-energy-recovery.png",
+    "resource_path": "simulator:textures/donate/upgrades/elf-energy-recovery.png",
+    "sha256": "8802d6d4ae212786b711eb4d13173bc27b942825d7032eff6a9de2740b0ef4f6"
+  },
+  {
+    "title": "Больше энергии у эльфов x2",
+    "file": "elf-energy-x2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "visible_bounds": [
+      9,
+      3,
+      59,
+      59
+    ],
+    "colors": 1534,
+    "logical_grid": [
+      64,
+      64
+    ],
+    "transparent_background": true,
+    "storage_path": "storage/new-year/donate/upgrades/elf-energy-x2.png",
+    "resource_path": "simulator:textures/donate/upgrades/elf-energy-x2.png",
+    "sha256": "f3d45b4b7173d689a6fdc894994ebbd59f4966df36ecb8b3901dbb1c940c973c"
+  }
+]

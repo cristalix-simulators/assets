@@ -1,0 +1,7 @@
+Hive slot by AnolXD (credit preserved from the supplied source model).
+Source archive: resource-pack-5.0.0-1.zip, supplied by the user.
+Source SHA-256: b94e4b85402adfa93504cc66a2b4b0e3c280d22477cf6012938c975e8543fd1d
+Selected model: assets/minecraft/mcpatcher/cit/basic_hive_slot.json.
+Converted with native Blockbench 5.2.1 Java and Bedrock codecs.
+One original nine-cube geometry; original face UVs; 43 embedded PNG variants.
+Gifted source models share the same skins but add star geometry; only the selected ordinary geometry is exported.

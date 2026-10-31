@@ -1,0 +1,298 @@
+{
+  "nbt_key": "sim_tool",
+  "cit_directory": "assets/minecraft/mcpatcher/cit/beeswarm/tools",
+  "sources": {
+    "tactical-3d-tools": {
+      "title": "Tactical 3D Tools PvP X Simply Swords",
+      "author": "BishopMCNuggets",
+      "project_url": "https://modrinth.com/resourcepack/tactical-3d-tools",
+      "version": "10.2",
+      "license": "CC-BY-4.0",
+      "archive": "tactical-3d-tools.zip",
+      "download_url": "https://cdn.modrinth.com/data/t3aIu2PW/versions/qB9HMY9l/Tactical3DTools%5B10.2%5D.zip",
+      "sha512": "0ffc0703bb6c86652fc9a6d3f5292a79a7a391a414bce7e8ed4434106b4d2ca3388a44f54cd9c13b357b07559e0668bca8907f7b6f883058d1d27727c7fd0564"
+    },
+    "mb3d-items-pack": {
+      "title": "MB-3D Items Pack",
+      "author": "mbanders",
+      "project_url": "https://modrinth.com/resourcepack/mb3d-items-pack",
+      "version": "2.4.0",
+      "license": "MIT",
+      "archive": "mb3d-items-pack.zip",
+      "download_url": "https://cdn.modrinth.com/data/jZM0fp9Q/versions/eL9owlE1/MB-3D%20Items%20Pack%202.4.0.zip",
+      "sha512": "25b2041fe532797d8999fc14951b049f0dcac7d16e1603b6e328cb593567f8bb8b963daa7a2037635dfa2f5a6c908fff3c1e305b2c2c06813147b5726b9da115"
+    }
+  },
+  "tools": [
+    {
+      "id": "tool_01",
+      "tier": 1,
+      "name": "Деревянная лопата MB",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "mb3d-items-pack",
+      "model_path": "assets/minecraft/models/item/wooden_shovel.json"
+    },
+    {
+      "id": "tool_02",
+      "tier": 2,
+      "name": "Деревянная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/wooden_shovel.json"
+    },
+    {
+      "id": "tool_03",
+      "tier": 3,
+      "name": "Каменная лопата MB",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "mb3d-items-pack",
+      "model_path": "assets/minecraft/models/item/stone_shovel.json"
+    },
+    {
+      "id": "tool_04",
+      "tier": 4,
+      "name": "Простые ножницы MB",
+      "kind": "shears",
+      "item": "SHEARS",
+      "source": "mb3d-items-pack",
+      "model_path": "assets/minecraft/models/item/shears.json"
+    },
+    {
+      "id": "tool_05",
+      "tier": 5,
+      "name": "Кленовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/maple_shovel.json"
+    },
+    {
+      "id": "tool_06",
+      "tier": 6,
+      "name": "Сумеречная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/dusk_shovel.json"
+    },
+    {
+      "id": "tool_07",
+      "tier": 7,
+      "name": "Лопата Bluebright",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/bluebright_shovel.json"
+    },
+    {
+      "id": "tool_08",
+      "tier": 8,
+      "name": "Лопата Frostbright",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/frostbright_shovel.json"
+    },
+    {
+      "id": "tool_09",
+      "tier": 9,
+      "name": "Звёздная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/starlit_shovel.json"
+    },
+    {
+      "id": "tool_10",
+      "tier": 10,
+      "name": "Кометная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/comet_shovel.json"
+    },
+    {
+      "id": "tool_11",
+      "tier": 11,
+      "name": "Лунная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/lunar_shovel.json"
+    },
+    {
+      "id": "tool_12",
+      "tier": 12,
+      "name": "Каменная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/stone_shovel.json"
+    },
+    {
+      "id": "tool_13",
+      "tier": 13,
+      "name": "Лопата из лунного камня",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/lunar_stone_shovel.json"
+    },
+    {
+      "id": "tool_14",
+      "tier": 14,
+      "name": "Бирюзовая каменная",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/turquoise_stone_shovel.json"
+    },
+    {
+      "id": "tool_15",
+      "tier": 15,
+      "name": "Медная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/copper_shovel.json"
+    },
+    {
+      "id": "tool_16",
+      "tier": 16,
+      "name": "Металлические ножницы",
+      "kind": "shears",
+      "item": "SHEARS",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/shears.json"
+    },
+    {
+      "id": "tool_17",
+      "tier": 17,
+      "name": "Железная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/iron_shovel.json"
+    },
+    {
+      "id": "tool_18",
+      "tier": 18,
+      "name": "Стальная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/immersiveengineering/models/item/shovel_steel.json"
+    },
+    {
+      "id": "tool_19",
+      "tier": 19,
+      "name": "Лопата из чёрной стали",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/cataclysm/models/item/black_steel_shovel.json"
+    },
+    {
+      "id": "tool_20",
+      "tier": 20,
+      "name": "Пироповая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/pyrope_shovel.json"
+    },
+    {
+      "id": "tool_21",
+      "tier": 21,
+      "name": "Золотая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/golden_shovel.json"
+    },
+    {
+      "id": "tool_22",
+      "tier": 22,
+      "name": "Вентиумные ножницы",
+      "kind": "shears",
+      "item": "SHEARS",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/ventium_shears.json"
+    },
+    {
+      "id": "tool_23",
+      "tier": 23,
+      "name": "Аквитовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/aquite_shovel.json"
+    },
+    {
+      "id": "tool_24",
+      "tier": 24,
+      "name": "Аметистовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/better_weaponry/models/item/amethyst_shovel.json"
+    },
+    {
+      "id": "tool_25",
+      "tier": 25,
+      "name": "Чароитовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/charoite_shovel.json"
+    },
+    {
+      "id": "tool_26",
+      "tier": 26,
+      "name": "Горизонитовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/horizonite_shovel.json"
+    },
+    {
+      "id": "tool_27",
+      "tier": 27,
+      "name": "Изумрудная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/better_weaponry/models/item/emerald_shovel.json"
+    },
+    {
+      "id": "tool_28",
+      "tier": 28,
+      "name": "Диопсидовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/blue_skies/models/item/diopside_shovel.json"
+    },
+    {
+      "id": "tool_29",
+      "tier": 29,
+      "name": "Алмазная лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/diamond_shovel.json"
+    },
+    {
+      "id": "tool_30",
+      "tier": 30,
+      "name": "Незеритовая лопата",
+      "kind": "shovel",
+      "item": "IRON_SHOVEL",
+      "source": "tactical-3d-tools",
+      "model_path": "assets/minecraft/models/item/netherite_shovel.json"
+    }
+  ]
+}

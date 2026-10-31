@@ -1,0 +1,220 @@
+{
+  "general": {
+    "project_name": "Beeswarm",
+    "project_version": "1.0.0",
+    "nbt_key": "sim_tool",
+    "default_type": "IRON_SHOVEL"
+  },
+  "cit_entries": {
+    "tool_01": {
+      "match_names": [
+        "tool_01"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_02": {
+      "match_names": [
+        "tool_02"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_03": {
+      "match_names": [
+        "tool_03"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_04": {
+      "match_names": [
+        "tool_04"
+      ],
+      "items": "SHEARS",
+      "nbt_key": "sim_tool"
+    },
+    "tool_05": {
+      "match_names": [
+        "tool_05"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_06": {
+      "match_names": [
+        "tool_06"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_07": {
+      "match_names": [
+        "tool_07"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_08": {
+      "match_names": [
+        "tool_08"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_09": {
+      "match_names": [
+        "tool_09"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_10": {
+      "match_names": [
+        "tool_10"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_11": {
+      "match_names": [
+        "tool_11"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_12": {
+      "match_names": [
+        "tool_12"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_13": {
+      "match_names": [
+        "tool_13"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_14": {
+      "match_names": [
+        "tool_14"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_15": {
+      "match_names": [
+        "tool_15"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_16": {
+      "match_names": [
+        "tool_16"
+      ],
+      "items": "SHEARS",
+      "nbt_key": "sim_tool"
+    },
+    "tool_17": {
+      "match_names": [
+        "tool_17"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_18": {
+      "match_names": [
+        "tool_18"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_19": {
+      "match_names": [
+        "tool_19"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_20": {
+      "match_names": [
+        "tool_20"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_21": {
+      "match_names": [
+        "tool_21"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_22": {
+      "match_names": [
+        "tool_22"
+      ],
+      "items": "SHEARS",
+      "nbt_key": "sim_tool"
+    },
+    "tool_23": {
+      "match_names": [
+        "tool_23"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_24": {
+      "match_names": [
+        "tool_24"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_25": {
+      "match_names": [
+        "tool_25"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_26": {
+      "match_names": [
+        "tool_26"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_27": {
+      "match_names": [
+        "tool_27"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_28": {
+      "match_names": [
+        "tool_28"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_29": {
+      "match_names": [
+        "tool_29"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    },
+    "tool_30": {
+      "match_names": [
+        "tool_30"
+      ],
+      "items": "IRON_SHOVEL",
+      "nbt_key": "sim_tool"
+    }
+  }
+}

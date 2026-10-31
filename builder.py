@@ -92,6 +92,7 @@ class Config:
     exact_types: Dict[str, str]
     keyword_types: Dict[str, str]
     cit_entries: Dict[str, Dict[str, Any]]
+    normalize_pet_alpha: bool = False
 
     @property
     def output_zip(self) -> Path:
@@ -136,6 +137,7 @@ class Config:
         ).upper()
 
         return cls(
+            normalize_pet_alpha=bool(general.get("normalize_pet_alpha", False)),
             pack_name=pack_name,
             project_name=project_name
             or str(os.environ.get("RP_PROJECT_NAME", general.get("project_name", pack_name))),
@@ -243,7 +245,7 @@ def merge_pack_layers(layer_dirs: List[Path], staging_dir: Path) -> None:
         if not layer_dir.is_dir():
             raise FileNotFoundError(f"Resource pack layer was not found: {layer_dir}")
         for src in sorted(layer_dir.rglob("*")):
-            if not src.is_file():
+            if not src.is_file() or src.name == ".gitkeep":
                 continue
             rel_path = src.relative_to(layer_dir).as_posix()
             if rel_path == PACK_CONFIG_NAME:
@@ -419,6 +421,7 @@ class PackBuilder:
             self._write_cit_properties_index(out_minecraft_dir)
             self._copy_extra_asset_namespaces(temp_dir)
             self._copy_root_pack_files(temp_dir)
+            self._validate_chest_cit_textures(out_minecraft_dir)
             self._write_zip(temp_dir)
 
         if self.config.should_hash_output_name:
@@ -427,6 +430,50 @@ class PackBuilder:
         resourcepack_sha1 = self.sha1_file(self.config.output_zip)
         print(f"\nResource pack SHA-1: {resourcepack_sha1}")
         print(f"\nResource pack saved to: {self.config.output_zip}")
+
+    @staticmethod
+    def _validate_chest_cit_textures(minecraft_dir: Path) -> None:
+        """Reject incomplete chest models instead of shipping missing texture references."""
+        chest_dir = minecraft_dir / "mcpatcher" / "cit" / "chests"
+        assets_dir = minecraft_dir.parent.resolve()
+        missing = []
+        for model_path in sorted(chest_dir.glob("*.json")):
+            model = json.loads(model_path.read_text(encoding="utf-8"))
+            textures = model.get("textures", {})
+            for key, reference in textures.items():
+                visited = set()
+                while reference.startswith("#"):
+                    alias = reference[1:]
+                    if alias in visited or alias not in textures:
+                        raise ValueError(f"Invalid texture alias {reference} in {model_path.name}")
+                    visited.add(alias)
+                    reference = textures[alias]
+                suffix = reference if reference.endswith(".png") else reference + ".png"
+                if reference.startswith("./"):
+                    texture_path = model_path.parent / suffix[2:]
+                else:
+                    namespace, separator, relative = suffix.partition(":")
+                    if not separator:
+                        namespace, relative = "minecraft", namespace
+                    texture_path = assets_dir / namespace / "textures" / relative
+                texture_path = texture_path.resolve()
+                if not texture_path.is_relative_to(assets_dir):
+                    raise ValueError(f"Texture outside resource pack: {reference}")
+                if not texture_path.is_file():
+                    missing.append(f"{model_path.name} #{key}: {reference}")
+                elif texture_path.suffix == ".png":
+                    header = texture_path.read_bytes()[:24]
+                    if header[:8] != b"\x89PNG\r\n\x1a\n":
+                        raise ValueError(f"Invalid chest PNG: {texture_path}")
+                    width = int.from_bytes(header[16:20], "big")
+                    height = int.from_bytes(header[20:24], "big")
+                    if width > 0 and height > width and height % width == 0:
+                        metadata = texture_path.with_suffix(".png.mcmeta")
+                        if not metadata.is_file():
+                            missing.append(f"{model_path.name} #{key}: {reference}.mcmeta")
+        if missing:
+            raise FileNotFoundError("Missing CIT chest textures; include their files in the repository:\n" + "\n".join(missing))
+
 
     def resolve_item_type(self, name: str) -> str:
         normalized_name = name.lower()
@@ -824,9 +871,12 @@ class PackBuilder:
                 compression=zipfile.ZIP_DEFLATED,
                 compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
             ) as zf:
-                self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
+                self.add_folder_to_zip(
+                    zf, temp_dir, arcname_base=temp_dir,
+                    normalize_pet_alpha=self.config.normalize_pet_alpha,
+                )
 
-            self._validate_zip(temporary_zip)
+            self._validate_zip(temporary_zip, normalize_pet_alpha=self.config.normalize_pet_alpha)
 
             try:
                 os.replace(temporary_zip, output_zip)
@@ -925,7 +975,7 @@ class PackBuilder:
             os.fsync(output_file.fileno())
 
     @classmethod
-    def _validate_zip(cls, path: Path) -> None:
+    def _validate_zip(cls, path: Path, *, normalize_pet_alpha: bool = False) -> None:
         with zipfile.ZipFile(path, "r") as zf:
             broken_entry = zf.testzip()
             if broken_entry is not None:
@@ -956,7 +1006,7 @@ class PackBuilder:
                         "Generated cit_properties index does not exactly match packed CIT rules"
                     )
             for name in zf.namelist():
-                if cls._is_pet_model_path(name):
+                if normalize_pet_alpha and cls._is_pet_model_path(name):
                     _, fixed_pixels = cls._normalize_pet_model_alpha(
                         zf.read(name),
                         name,
@@ -1010,6 +1060,8 @@ class PackBuilder:
         zf: zipfile.ZipFile,
         folder: Path,
         arcname_base: Optional[Path] = None,
+        *,
+        normalize_pet_alpha: bool = False,
     ) -> None:
         base = arcname_base or folder.parent
         for file in sorted(folder.rglob("*")):
@@ -1019,7 +1071,7 @@ class PackBuilder:
                 cls._warn_if_oversized(archive_path, file_size)
                 if file.suffix.lower() == ".model":
                     cls._warn_about_model_contents(file, archive_path)
-                if cls._is_pet_model_path(archive_path):
+                if normalize_pet_alpha and cls._is_pet_model_path(archive_path):
                     payload, fixed_pixels = cls._normalize_pet_model_alpha(
                         file.read_bytes(),
                         archive_path,
