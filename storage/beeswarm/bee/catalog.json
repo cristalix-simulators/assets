@@ -7,8 +7,9 @@
       "id": "original",
       "texture_key": "texture",
       "archive_texture": "texture.png",
-      "source": "bee_companion_mob_blockbench.glb",
-      "description": "Original GLB appearance, remapped face island"
+      "storage_path": "beeswarm/bee/texture.png",
+      "source": "minecraft_bee.glb",
+      "sha256": "d2c018806f66c9c5e2cbbf6dea6414edf5456ed311d06cf5bfb9eed16b5c7991"
     },
     {
       "id": "basic",
@@ -28,7 +29,8 @@
         "#dba741",
         "#654323"
       ],
-      "sha256": "cfedbf19321cef13d87cdad87c084a911591abf8666848c2e861674828232252"
+      "sha256": "343f70e95141661354550e6de5b01cb0956dfc26e190df000766acb3db9b459e",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "baby",
@@ -48,7 +50,8 @@
         "#9bd8eb",
         "#367aaf"
       ],
-      "sha256": "58a82a51a9185d7fdc75290aff514db14033001367ffd3b5363410053626860a"
+      "sha256": "3f67513983f1abb14547e0ddea4f1aaadb6952e7dd0c82c451d1db58a917cae5",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "bear",
@@ -68,7 +71,8 @@
         "#aa774c",
         "#4e3328"
       ],
-      "sha256": "c523eb188ffebdc3a8ff5d429bf9db36777cdc39cbaa4379d3ce8621f3c65851"
+      "sha256": "0c47a4da6c2329f079d07c71b4cb202cbea63adc9f18078456281ac18899f0de",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "bomber",
@@ -88,7 +92,8 @@
         "#757b85",
         "#242832"
       ],
-      "sha256": "8aa341eb94b38a559c2b119f1c750f45ffc35719956aa4d07c75aa7a3eb0c0b6"
+      "sha256": "aad2a0cc61df88faa8996a262dd25373ac7ff8036e06b562e3cccbc4cb9ecf6e",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "brave",
@@ -108,7 +113,8 @@
         "#5b86ad",
         "#283a58"
       ],
-      "sha256": "21c6a1943fedbff4ac44e94036ef00964bf10ca06019f9d4bb05d1b835df80c2"
+      "sha256": "a7f98d3264a853ad4c55a2a37b34da07e722bbeda372e9a62c88d9d1642f6cd3",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "bubble",
@@ -128,7 +134,8 @@
         "#55cfe1",
         "#2679b3"
       ],
-      "sha256": "eca47008e78da786fffd1ed6d9f69ac93d29bfad2738545e64d6a4cf7ce8b457"
+      "sha256": "4636f4c11f0bd49dfc7db3e34a67ad32e574e903123ca0e87b312e3c33f87fb5",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "bucko",
@@ -148,7 +155,8 @@
         "#5285df",
         "#1e3974"
       ],
-      "sha256": "faa928e05cf5d833d5771963fd46091b81b5679e1f7e8ce1869eaa01096b413b"
+      "sha256": "c9e952366addc29d149d2743d6cd3b230846188b56c47dc5208d038af92a26a4",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "bumble",
@@ -168,7 +176,8 @@
         "#f4ce43",
         "#6f4d25"
       ],
-      "sha256": "5d4ee3738db85e19aa31abbd934fae097586dc31b79489264182747c3444cc31"
+      "sha256": "c3cc5e69821066d47ad19d9fbd7f5701a41e7580fa47744b5076a1a4d90754f5",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "carpenter",
@@ -188,7 +197,8 @@
         "#bb8d53",
         "#624631"
       ],
-      "sha256": "38ad6ff5cbead5f9125937583d9386b7881586440c073c7915c84e309b94961c"
+      "sha256": "fbabe7e55c1042b9d2b98521f0cc334b8dad1a88f32c99a069b2b9efa0c7f22a",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "cobalt",
@@ -208,7 +218,8 @@
         "#4b93eb",
         "#183a70"
       ],
-      "sha256": "d4c3aa165dc38382312fda91e624029efcd9f99e8d33ceeaedb3b6a74bd05db6"
+      "sha256": "f3abd877df356f823f6164b9e14a2f187c4e3c7c0232ce9d04564aa1c17d87aa",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "commander",
@@ -228,7 +239,8 @@
         "#929d73",
         "#444d3d"
       ],
-      "sha256": "3fcce5ff740301fae49a215b53c1987360a0ef24e42840669c7a28b61d959216"
+      "sha256": "69bd10048a5bb56c5472fe6dd5a01381ac8463810b88f82f41911d0fd4fabfef",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "cool",
@@ -248,7 +260,8 @@
         "#9bdbe8",
         "#4178ad"
       ],
-      "sha256": "fe8dce06df3c90d801d4f29a1ecb6a5768c32c894c0a8625299a2d6e1b794f3f"
+      "sha256": "18f368ba7f5ff245cc75d403f4acdd61cbbb31823d61e9d59415eb78a3958147",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "crimson",
@@ -268,7 +281,8 @@
         "#db5868",
         "#6c2738"
       ],
-      "sha256": "6268f16197eba5e7c27426b257fb24d04f301c3e0c3f8b210a03e3c2ecd82e7b"
+      "sha256": "2dedacca00452b4f9cf5c044fee721c99a93c83331e22b1d3fe2b5c8cf60361d",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "demo",
@@ -288,7 +302,8 @@
         "#dca46d",
         "#694637"
       ],
-      "sha256": "44ba134f937b44577e988830726badcc8927e023d09cd99cf81668d5d474a682"
+      "sha256": "7b329bbd8e6d28cc2f2ee2d288e02338a31e5e5479553646ca5f07652b05e4be",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "demon",
@@ -308,7 +323,8 @@
         "#d3533b",
         "#35282e"
       ],
-      "sha256": "f282e53bf586a4a9d83e6ed4f7c32332eef6057759f3feae2212c1351ea74e36"
+      "sha256": "d83e8a19d4c4d61670903ed606547aff23e53d3e4bf1427534591d92f11a6a77",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "diamond",
@@ -328,7 +344,8 @@
         "#b7e7f1",
         "#5d9cca"
       ],
-      "sha256": "4d7639f9bcc7b14df27081c3a141dc2fe1f27df0ecc8cbf13d3ea2ffbbbc87f4"
+      "sha256": "0e2605b35f9bfcb3c442730615861e4ba62fb472a0e7a06e759cba36a5b758cd",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "easter",
@@ -348,7 +365,8 @@
         "#d4b4e7",
         "#8471af"
       ],
-      "sha256": "d17714d24c9c3b7f5ec8b1427fd86464c1d779528f96829c614e5d9ca74539c4"
+      "sha256": "588cb97418989ce19e96f348ce4d9922265256ac238480fe9297e2f8304c7043",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "exhausted",
@@ -368,7 +386,8 @@
         "#94a5b3",
         "#495c73"
       ],
-      "sha256": "6dde61a49124ee2c015dd147dab94b66719a256338ded4c0f1c86dfa8edb1984"
+      "sha256": "1a65f3e4cff47ae8de1cbdcf51928d67e1e8f84dd3ee856d1c92633ee2209c76",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "festive",
@@ -388,7 +407,8 @@
         "#cc4b46",
         "#3d7049"
       ],
-      "sha256": "1e7613914fd6ecc932f4392197da77c89b8a24443d59ec535ea51023d7257a52"
+      "sha256": "d9312c26e1286ff19242e7d17219a88f6255509332274392d7b9fc00292e48fa",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "fire",
@@ -408,7 +428,8 @@
         "#f3a13f",
         "#a33228"
       ],
-      "sha256": "bd881d73b3b27c9adfb97be0abcd908c21589e2cb2c35a8ef36cec8a26b54a7a"
+      "sha256": "b0a7f3fd009c86e9c7283f15b593e00f1973089136b746c213bf2f5cccc6ee4d",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "flower",
@@ -428,7 +449,8 @@
         "#edacd7",
         "#698a4d"
       ],
-      "sha256": "ab55f5882c1cdf8b365980f16083649b22abc7d8d7c9d764bc2380cc7abaeb73"
+      "sha256": "01f1b038e0f649271dfb7d055e7b14460bb62b9df2f560a225f02a95b184e6f0",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "frosty",
@@ -448,7 +470,8 @@
         "#d9eef0",
         "#74a3d2"
       ],
-      "sha256": "1568422b0f7475c5b97ffc6147823219a1e486ff934de79a66f66453dbcc2e77"
+      "sha256": "9533a4f8baa0b8c5ed876df5949510ca4ea26a6ff95b1f7c518822c62c97f2bd",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "gummy",
@@ -468,7 +491,8 @@
         "#ef9ce3",
         "#76d7c2"
       ],
-      "sha256": "e28fcc078da24d17c89eac217829c75354f5059b69896aaba856a54a78ad1924"
+      "sha256": "46733ba84b6addf757fbcd8968c877cd1a3d2b9bde83ed6b04fbc87af50c7969",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "hasty",
@@ -488,7 +512,8 @@
         "#9ace61",
         "#477c46"
       ],
-      "sha256": "c487d7ba4b2eae6d1545056022aee0b0b5ff1249ed836a16cfcfe172f8eb32df"
+      "sha256": "919723fe40978534040708eba3cb44a45a54a859c7ac143b03eee28b5a187a23",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "honey",
@@ -508,7 +533,8 @@
         "#ecc667",
         "#a06b24"
       ],
-      "sha256": "a36917732db9b663afad9502013b23c81b8fc9343ecbb899b0b1a577c2193d78"
+      "sha256": "9e2e10a6544d666a1a1bf0bdaf1d91b9ed9ef6fdd75ac7da54898e19b9edcdfe",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "lion",
@@ -528,7 +554,8 @@
         "#d9b465",
         "#795333"
       ],
-      "sha256": "25267d4475b7c6ef058c08d8f64510f149ba0330a5ca51b0ac0edad515d1dc75"
+      "sha256": "964bec0891ab6374583445d57dc3f7687e8216f5478f8c128838dfffe2e7e8bb",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "looker",
@@ -548,7 +575,8 @@
         "#c4b68f",
         "#615f5a"
       ],
-      "sha256": "f7b36a99885a7d1a7ab16b26c068453448a43b1658f19f381aefc38219a33139"
+      "sha256": "892351e1fc58a2e1149cb5f5940a28f697b191124b495a83fa326cd47215d42b",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "love",
@@ -568,7 +596,8 @@
         "#e7a6c0",
         "#ae557d"
       ],
-      "sha256": "aa0c4626c930da716fabcc5aadbccd475ef10804cc476902ab4741128422beb6"
+      "sha256": "017a182f8cd6be07f78980fb2b9d080cfd477d2e46e28ff109be46aab88a94ec",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "music",
@@ -588,7 +617,8 @@
         "#a5a0d6",
         "#52537e"
       ],
-      "sha256": "fc85d979a506ce481b36cfc754ea91432bbbeb9c673e692059c996fb89b74aa3"
+      "sha256": "71902ff4b80800c773d3c1734fb9c3b87073c62f0b8fc952f5667e187c88895d",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "ninja",
@@ -608,7 +638,8 @@
         "#606e8a",
         "#262e47"
       ],
-      "sha256": "8701b7a6eb58f3581f029b685a91a52baef3ec1ad752baa168a46845a7b72d66"
+      "sha256": "405ea4bc6001bfcad813dda54fa5f606a715391abb9857e4decb9a975f778657",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "photon",
@@ -628,7 +659,8 @@
         "#edee8b",
         "#b7af38"
       ],
-      "sha256": "0c99cebbd991d5ca6cc93a65fa8be2ac34673979eaf4df6b15742474c340b596"
+      "sha256": "6e3df9539ecb5d9b0a4cc92c81d0e4169a6bf6f50bd2dc1a404c75507c34dc35",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "puppy",
@@ -648,7 +680,8 @@
         "#c89a6d",
         "#72523d"
       ],
-      "sha256": "1f41e7fe9cfec75635aa811e42d7153f7116d274bd93999f612b279a7550650a"
+      "sha256": "48cdd65132acf92eaaa87ac57fab06959ba2138d7bc3897be63a81ae791dd032",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "rage",
@@ -668,7 +701,8 @@
         "#c26c68",
         "#5c3f4f"
       ],
-      "sha256": "c077e809f1715c305f5ddcd90bf20176a94382cc3b7738695f3b7d37e24daae7"
+      "sha256": "57f23f1cccb3adf383593d89116f18ea4c8e44f5a44d8b88e016e494546465ab",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "rascal",
@@ -688,7 +722,8 @@
         "#d38b72",
         "#7b493a"
       ],
-      "sha256": "af4905309c50fa89d93d0ade0a2d29f8ea40e5d20a68faf7b48d5b4274440095"
+      "sha256": "c84814ad1472addb88ce23c0233a8cd73683974e7628ba3cf3b2684cb06476c5",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "red",
@@ -708,7 +743,8 @@
         "#dd6562",
         "#782f3e"
       ],
-      "sha256": "c931f3580ae6141a1f761b4a09fd7bddc6b6126b7bb6cd674b3676ee55c5ab3c"
+      "sha256": "3d15cf33482ee8b289d2f5d6a1e8bfde251fe9aac20afcfdae0ec7e817e8a18f",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "riley",
@@ -728,7 +764,8 @@
         "#df6469",
         "#922e42"
       ],
-      "sha256": "7bc8dc9f3b2d1833d80f0b88612cd785aa37552f9f37d6074cd1a6bfaacc0315"
+      "sha256": "de5ccd6e99ef7e142ad9de1c3306057b53be118faf28100ac654e0e7837947ca",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "shocked",
@@ -748,7 +785,8 @@
         "#e2d58e",
         "#746c55"
       ],
-      "sha256": "308f6bd842f89cd4f0eccf79bdc15a69f4559d7c26a2e6607d71fd28289ae490"
+      "sha256": "47878048f3b37e79d51b612de987ebccec3b41be1a7c87204cb4f23438bea904",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "shy",
@@ -768,7 +806,8 @@
         "#c3a19d",
         "#72555c"
       ],
-      "sha256": "f64f49108142ccea1e42fb729b20ea2e557035c042828b7a88134e8c537eb00c"
+      "sha256": "9831ca3396a93ea67f3b8a11b30d74a87acc43f1c1ef687b35f07318e2de6b2c",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "stubborn",
@@ -788,7 +827,8 @@
         "#a3b1be",
         "#4b5b75"
       ],
-      "sha256": "81dc6bf455edc9b1a8b341abc45e9a6db2a16b66c2eaccfb32ba1ec480a3127f"
+      "sha256": "fc2ab35c6468a8b999855b0311be162a41a8269866bdb240c0ffcc9b5b1deaf7",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "tabby",
@@ -808,7 +848,8 @@
         "#df974c",
         "#775038"
       ],
-      "sha256": "2948c8b4a4feb5a60393a06d7ba1acaa4def075ffe3bfc45dbbcca0cc9a6b6bc"
+      "sha256": "8d548bbfb886aa257cbbc93b1321c3674d97b0bdaa2d70e2b1de0955b02ffe98",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "vector",
@@ -828,7 +869,8 @@
         "#d4dfca",
         "#667b71"
       ],
-      "sha256": "43bce5394d4e4449ebfa8b12785e13e124abb026d7467aa0c189f9ef00cbc13f"
+      "sha256": "cf360aa47d112f10d5a4de2be9faf9b04e1a90bd9cbe41b208db8a9c10838ba1",
+      "face_remap": "Torso north face, native UV island"
     },
     {
       "id": "vicious",
@@ -848,7 +890,8 @@
         "#287d8b",
         "#102c42"
       ],
-      "sha256": "d62bce4e29c13ad44aa7ffdae1aa0afdda5a0b5bcc724b3f03aae28bd1c94ea0"
+      "sha256": "d89fabdcc4e8dae3ec4d7702120ef86dbbf4d356bd906703f6d7b18195173ed5",
+      "face_remap": "Torso north face, native UV island"
     }
   ],
   "excluded": [
