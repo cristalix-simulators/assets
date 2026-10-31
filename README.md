@@ -63,7 +63,6 @@ Storage публикуется в `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/` с со�
 Инструменты используют NBT `sim_tool=tool_01`–`tool_30`.
 Базовый предмет — `IRON_SHOVEL`; для `tool_04`, `tool_16` и `tool_22` — `SHEARS`.
 Правила инструментов находятся в `resourcepacks/beeswarm/pack_config.json`.
-Лицензии и сведения об авторах включены в ресурс-пак.
 
 Готовая модель: `minecraft:bedrock/beeswarm/hive_slot.model`.
 В модели находятся 43 текстуры 128×128; отдельные PNG лежат в `storage/beeswarm/hive_slot/`.
