@@ -5,5 +5,4 @@ Body and costume are opaque; outside silhouette is transparent.
 Use accompanying JSON frame rectangles and timing in the consuming UI. PNG alone is not animated.
 Base URL: ${simulator.storage}/new-year/sprites/cats/
 Generated with built-in image_gen, one four-pose sheet per character.
-Prompts and unmodified generated originals: model_sources/generated-cats/.
 GIF review previews: output/generated-cats/.

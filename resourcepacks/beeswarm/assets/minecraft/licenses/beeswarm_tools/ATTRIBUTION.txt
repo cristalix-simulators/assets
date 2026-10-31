@@ -1,5 +1,5 @@
 Beeswarm tools: 30 selected item variants (27 shovels, 3 shears).
-Order and Russian labels are project-specific; see tools/beeswarm_tools.json.
+Tool variants are ordered by their tool_01 through tool_30 identifiers.
 
 Tactical 3D Tools PvP X Simply Swords 10.2 - BishopMCNuggets
 https://modrinth.com/resourcepack/tactical-3d-tools

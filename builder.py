@@ -671,8 +671,8 @@ class PackBuilder:
             token = unsupported_molang.group(0).decode("ascii", errors="replace")
             raise ValueError(
                 f'Model "{model_file}" contains unsupported Cristalix Molang '
-                f'token "{token}". Run tools/fix_cristalix_model_molang.py '
-                "for this model before building."
+                f'token "{token}". Replace unsupported expressions in '
+                "model.animation before building."
             )
 
         sound_names: List[str] = []

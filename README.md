@@ -11,9 +11,6 @@
 - `resourcepacks/beeswarm/` — 30 инструментов и общая модель слота с вариантами текстур.
 - `resourcepacks/<simulator>/pack_config.json` — настройки конкретного режима.
 - `storage/` — файлы для загрузки по URL; `storage/new-year/` сохранён целиком.
-- `model_sources/beeswarm/hive_slot/` — редактируемый `.bbmodel`, экспорт геометрии и превью.
-- `tools/beeswarm_tools.json` — порядок 30 инструментов и их исходники.
-- `дизайн/New Year's Eve/` — перенесённое ТЗ НГ-сима.
 
 Файлы режима перекрывают одноимённые файлы `shared`. `sounds.json` объединяется
 по ключам. Правила предметов Alien находятся в его собственном конфиге.
@@ -65,22 +62,11 @@ Storage публикуется в `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/` с со�
 
 Инструменты используют NBT `sim_tool=tool_01`–`tool_30`.
 Базовый предмет — `IRON_SHOVEL`; для `tool_04`, `tool_16` и `tool_22` — `SHEARS`.
-Каталог и лицензии сохранены рядом с исходниками.
+Правила инструментов находятся в `resourcepacks/beeswarm/pack_config.json`.
+Лицензии и сведения об авторах включены в ресурс-пак.
 
-Слот: [hive_slot.bbmodel](model_sources/beeswarm/hive_slot/hive_slot.bbmodel).
-В одном проекте Blockbench находятся 43 встроенные текстуры 128×128.
-Для смены внешнего вида выберите нужную текстуру в списке.
 Готовая модель: `minecraft:bedrock/beeswarm/hive_slot.model`.
+В модели находятся 43 текстуры 128×128; отдельные PNG лежат в `storage/beeswarm/hive_slot/`.
 Каталог с номерами текстур: `storage/beeswarm/hive_slot/catalog.json`.
 Исходные gifted-слоты используют те же текстуры, но другую геометрию звезды;
 здесь выбрана одна обычная основа по заданию.
-
-```powershell
-py -3 tools/import_beeswarm_tools.py "C:/path/to/source-archives"
-py -3 tools/package_hive_slot.py
-```
-
-Первый скрипт проверяет SHA-512 архивов инструментов. Второй собирает модель
-слота и отдельные PNG из встроенных текстур `.bbmodel` и нативного Bedrock-экспорта.
-
-Документация НГ-сима: [docs/new-year/README.md](docs/new-year/README.md).
