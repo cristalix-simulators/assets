@@ -1,0 +1,861 @@
+{
+  "model": "minecraft:bedrock/beeswarm/bee.model",
+  "default_texture": "texture",
+  "texture_selection": "bedrockTexture / ModelDisplay.texturePath / WorldBedrockModel.setTexture",
+  "variants": [
+    {
+      "id": "original",
+      "texture_key": "texture",
+      "archive_texture": "texture.png",
+      "source": "bee_companion_mob_blockbench.glb",
+      "description": "Original GLB appearance, remapped face island"
+    },
+    {
+      "id": "basic",
+      "texture_id": 1,
+      "texture_key": "texture_1",
+      "archive_texture": "texture_1.png",
+      "storage_path": "beeswarm/bee/texture_1.png",
+      "source": "assets/minecraft/mcpatcher/cit/basic_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "9042bdd3300a2e619e14779e306d68c96334f125f0e5012044f23c70d847b7bc",
+      "palette": [
+        "#dba741",
+        "#654323"
+      ],
+      "sha256": "cfedbf19321cef13d87cdad87c084a911591abf8666848c2e861674828232252"
+    },
+    {
+      "id": "baby",
+      "texture_id": 2,
+      "texture_key": "texture_2",
+      "archive_texture": "texture_2.png",
+      "storage_path": "beeswarm/bee/texture_2.png",
+      "source": "assets/minecraft/mcpatcher/cit/baby_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4251d461cde675d059f3f98ac42d15fa43b891ffba47b6d7dce31553c8b47ec8",
+      "palette": [
+        "#9bd8eb",
+        "#367aaf"
+      ],
+      "sha256": "58a82a51a9185d7fdc75290aff514db14033001367ffd3b5363410053626860a"
+    },
+    {
+      "id": "bear",
+      "texture_id": 3,
+      "texture_key": "texture_3",
+      "archive_texture": "texture_3.png",
+      "storage_path": "beeswarm/bee/texture_3.png",
+      "source": "assets/minecraft/mcpatcher/cit/bear_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "d95f8d09a39bf6d07e1d6c4c40f0633c57adab05a9eb9041c4620aac36da504d",
+      "palette": [
+        "#aa774c",
+        "#4e3328"
+      ],
+      "sha256": "c523eb188ffebdc3a8ff5d429bf9db36777cdc39cbaa4379d3ce8621f3c65851"
+    },
+    {
+      "id": "bomber",
+      "texture_id": 4,
+      "texture_key": "texture_4",
+      "archive_texture": "texture_4.png",
+      "storage_path": "beeswarm/bee/texture_4.png",
+      "source": "assets/minecraft/mcpatcher/cit/bomber_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4bfc2cd8981695797909a9fea4e0ccb0f803e3868f946a2a5bf6f3820b3e231f",
+      "palette": [
+        "#757b85",
+        "#242832"
+      ],
+      "sha256": "8aa341eb94b38a559c2b119f1c750f45ffc35719956aa4d07c75aa7a3eb0c0b6"
+    },
+    {
+      "id": "brave",
+      "texture_id": 5,
+      "texture_key": "texture_5",
+      "archive_texture": "texture_5.png",
+      "storage_path": "beeswarm/bee/texture_5.png",
+      "source": "assets/minecraft/mcpatcher/cit/brave_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "5ebf3c0166aa4cc02048483923a88c82da988d2d02ce9edb0777cd56b70ca820",
+      "palette": [
+        "#5b86ad",
+        "#283a58"
+      ],
+      "sha256": "21c6a1943fedbff4ac44e94036ef00964bf10ca06019f9d4bb05d1b835df80c2"
+    },
+    {
+      "id": "bubble",
+      "texture_id": 6,
+      "texture_key": "texture_6",
+      "archive_texture": "texture_6.png",
+      "storage_path": "beeswarm/bee/texture_6.png",
+      "source": "assets/minecraft/mcpatcher/cit/bubble_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b248cf4d39b9054bc9188ef5815569f6269ac163573f5e9ffd66a9003d91b885",
+      "palette": [
+        "#55cfe1",
+        "#2679b3"
+      ],
+      "sha256": "eca47008e78da786fffd1ed6d9f69ac93d29bfad2738545e64d6a4cf7ce8b457"
+    },
+    {
+      "id": "bucko",
+      "texture_id": 7,
+      "texture_key": "texture_7",
+      "archive_texture": "texture_7.png",
+      "storage_path": "beeswarm/bee/texture_7.png",
+      "source": "assets/minecraft/mcpatcher/cit/bucko_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "ba084b781d735604a9179c2c91bfabb5b894d140d51c5daff48ee123eb846acb",
+      "palette": [
+        "#5285df",
+        "#1e3974"
+      ],
+      "sha256": "faa928e05cf5d833d5771963fd46091b81b5679e1f7e8ce1869eaa01096b413b"
+    },
+    {
+      "id": "bumble",
+      "texture_id": 8,
+      "texture_key": "texture_8",
+      "archive_texture": "texture_8.png",
+      "storage_path": "beeswarm/bee/texture_8.png",
+      "source": "assets/minecraft/mcpatcher/cit/bumble_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "74ee7be1ddd3407c265f5716ef9b2b41b932ef4eaf76e0d7c76e64819e554aba",
+      "palette": [
+        "#f4ce43",
+        "#6f4d25"
+      ],
+      "sha256": "5d4ee3738db85e19aa31abbd934fae097586dc31b79489264182747c3444cc31"
+    },
+    {
+      "id": "carpenter",
+      "texture_id": 9,
+      "texture_key": "texture_9",
+      "archive_texture": "texture_9.png",
+      "storage_path": "beeswarm/bee/texture_9.png",
+      "source": "assets/minecraft/mcpatcher/cit/carpenter_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "83c5038bae373d5df2830c36934f7037f66dc5bc17d2283f166eb99978e4866a",
+      "palette": [
+        "#bb8d53",
+        "#624631"
+      ],
+      "sha256": "38ad6ff5cbead5f9125937583d9386b7881586440c073c7915c84e309b94961c"
+    },
+    {
+      "id": "cobalt",
+      "texture_id": 10,
+      "texture_key": "texture_10",
+      "archive_texture": "texture_10.png",
+      "storage_path": "beeswarm/bee/texture_10.png",
+      "source": "assets/minecraft/mcpatcher/cit/cobalt_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "a3912a6328c10e4cb081cf7cc7078d842fbb3102423d3f4a5ae9924795e03604",
+      "palette": [
+        "#4b93eb",
+        "#183a70"
+      ],
+      "sha256": "d4c3aa165dc38382312fda91e624029efcd9f99e8d33ceeaedb3b6a74bd05db6"
+    },
+    {
+      "id": "commander",
+      "texture_id": 11,
+      "texture_key": "texture_11",
+      "archive_texture": "texture_11.png",
+      "storage_path": "beeswarm/bee/texture_11.png",
+      "source": "assets/minecraft/mcpatcher/cit/commander_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "7b2878139ac488e4af4520e22841cd76a405fb764c3b32e35f8941deb01922f0",
+      "palette": [
+        "#929d73",
+        "#444d3d"
+      ],
+      "sha256": "3fcce5ff740301fae49a215b53c1987360a0ef24e42840669c7a28b61d959216"
+    },
+    {
+      "id": "cool",
+      "texture_id": 12,
+      "texture_key": "texture_12",
+      "archive_texture": "texture_12.png",
+      "storage_path": "beeswarm/bee/texture_12.png",
+      "source": "assets/minecraft/mcpatcher/cit/cool_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "db1879d96b6a4f0f058e5724eaf3ec7f9723a732e81cce4e28752700b1a8c811",
+      "palette": [
+        "#9bdbe8",
+        "#4178ad"
+      ],
+      "sha256": "fe8dce06df3c90d801d4f29a1ecb6a5768c32c894c0a8625299a2d6e1b794f3f"
+    },
+    {
+      "id": "crimson",
+      "texture_id": 13,
+      "texture_key": "texture_13",
+      "archive_texture": "texture_13.png",
+      "storage_path": "beeswarm/bee/texture_13.png",
+      "source": "assets/minecraft/mcpatcher/cit/crimson_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "89a90d9e3026c29bce8c0d90a4f00c6315cd434735e0c140ceddaf5713fcf7ed",
+      "palette": [
+        "#db5868",
+        "#6c2738"
+      ],
+      "sha256": "6268f16197eba5e7c27426b257fb24d04f301c3e0c3f8b210a03e3c2ecd82e7b"
+    },
+    {
+      "id": "demo",
+      "texture_id": 14,
+      "texture_key": "texture_14",
+      "archive_texture": "texture_14.png",
+      "storage_path": "beeswarm/bee/texture_14.png",
+      "source": "assets/minecraft/mcpatcher/cit/demo_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4ab322bdff5cf1b756c2a47ec026f7f964335f6474c15cb1c35c2ef130d0b516",
+      "palette": [
+        "#dca46d",
+        "#694637"
+      ],
+      "sha256": "44ba134f937b44577e988830726badcc8927e023d09cd99cf81668d5d474a682"
+    },
+    {
+      "id": "demon",
+      "texture_id": 15,
+      "texture_key": "texture_15",
+      "archive_texture": "texture_15.png",
+      "storage_path": "beeswarm/bee/texture_15.png",
+      "source": "assets/minecraft/mcpatcher/cit/demon_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "3fe86c78db2b8468fccc38fe0c382a397ee82d442795ec05d7d76fad47f65457",
+      "palette": [
+        "#d3533b",
+        "#35282e"
+      ],
+      "sha256": "f282e53bf586a4a9d83e6ed4f7c32332eef6057759f3feae2212c1351ea74e36"
+    },
+    {
+      "id": "diamond",
+      "texture_id": 16,
+      "texture_key": "texture_16",
+      "archive_texture": "texture_16.png",
+      "storage_path": "beeswarm/bee/texture_16.png",
+      "source": "assets/minecraft/mcpatcher/cit/diamond_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "bd4f00cef987b88d0b3da0ccc9240988ef0989c58676e27d63db65f043d8c3d1",
+      "palette": [
+        "#b7e7f1",
+        "#5d9cca"
+      ],
+      "sha256": "4d7639f9bcc7b14df27081c3a141dc2fe1f27df0ecc8cbf13d3ea2ffbbbc87f4"
+    },
+    {
+      "id": "easter",
+      "texture_id": 17,
+      "texture_key": "texture_17",
+      "archive_texture": "texture_17.png",
+      "storage_path": "beeswarm/bee/texture_17.png",
+      "source": "assets/minecraft/mcpatcher/cit/easter_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "c0030a04bd9ec504e6cb713d946fd51798935b10956c79f5484687566f83a7b8",
+      "palette": [
+        "#d4b4e7",
+        "#8471af"
+      ],
+      "sha256": "d17714d24c9c3b7f5ec8b1427fd86464c1d779528f96829c614e5d9ca74539c4"
+    },
+    {
+      "id": "exhausted",
+      "texture_id": 19,
+      "texture_key": "texture_19",
+      "archive_texture": "texture_19.png",
+      "storage_path": "beeswarm/bee/texture_19.png",
+      "source": "assets/minecraft/mcpatcher/cit/exhausted_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "62d8221b234664de7cbf63a00c2aea071f9a123071616132734446d02345fc0e",
+      "palette": [
+        "#94a5b3",
+        "#495c73"
+      ],
+      "sha256": "6dde61a49124ee2c015dd147dab94b66719a256338ded4c0f1c86dfa8edb1984"
+    },
+    {
+      "id": "festive",
+      "texture_id": 20,
+      "texture_key": "texture_20",
+      "archive_texture": "texture_20.png",
+      "storage_path": "beeswarm/bee/texture_20.png",
+      "source": "assets/minecraft/mcpatcher/cit/festive_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "319882f4541a8128167269633f691e477504dfd2293171a3faf229568dfaf3fc",
+      "palette": [
+        "#cc4b46",
+        "#3d7049"
+      ],
+      "sha256": "1e7613914fd6ecc932f4392197da77c89b8a24443d59ec535ea51023d7257a52"
+    },
+    {
+      "id": "fire",
+      "texture_id": 21,
+      "texture_key": "texture_21",
+      "archive_texture": "texture_21.png",
+      "storage_path": "beeswarm/bee/texture_21.png",
+      "source": "assets/minecraft/mcpatcher/cit/fire_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "24a45522af5d7f6a314e1917ba8eafd32e813b9f248e89517f3de81e0eec405e",
+      "palette": [
+        "#f3a13f",
+        "#a33228"
+      ],
+      "sha256": "bd881d73b3b27c9adfb97be0abcd908c21589e2cb2c35a8ef36cec8a26b54a7a"
+    },
+    {
+      "id": "flower",
+      "texture_id": 22,
+      "texture_key": "texture_22",
+      "archive_texture": "texture_22.png",
+      "storage_path": "beeswarm/bee/texture_22.png",
+      "source": "assets/minecraft/mcpatcher/cit/flower_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "fae0660e65c55744043659fea5851bf86391479ee7db9cc3685846a1948cd77f",
+      "palette": [
+        "#edacd7",
+        "#698a4d"
+      ],
+      "sha256": "ab55f5882c1cdf8b365980f16083649b22abc7d8d7c9d764bc2380cc7abaeb73"
+    },
+    {
+      "id": "frosty",
+      "texture_id": 23,
+      "texture_key": "texture_23",
+      "archive_texture": "texture_23.png",
+      "storage_path": "beeswarm/bee/texture_23.png",
+      "source": "assets/minecraft/mcpatcher/cit/frosty_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "118d3891bcec24d349573f1d863d589f0ae55b97ed1619174213e5ad579e09a0",
+      "palette": [
+        "#d9eef0",
+        "#74a3d2"
+      ],
+      "sha256": "1568422b0f7475c5b97ffc6147823219a1e486ff934de79a66f66453dbcc2e77"
+    },
+    {
+      "id": "gummy",
+      "texture_id": 24,
+      "texture_key": "texture_24",
+      "archive_texture": "texture_24.png",
+      "storage_path": "beeswarm/bee/texture_24.png",
+      "source": "assets/minecraft/mcpatcher/cit/gummy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "a2309ebb889122d3b9a2a69718dac11fa05457a46e2fdc5d002ba78d7abd8fc9",
+      "palette": [
+        "#ef9ce3",
+        "#76d7c2"
+      ],
+      "sha256": "e28fcc078da24d17c89eac217829c75354f5059b69896aaba856a54a78ad1924"
+    },
+    {
+      "id": "hasty",
+      "texture_id": 25,
+      "texture_key": "texture_25",
+      "archive_texture": "texture_25.png",
+      "storage_path": "beeswarm/bee/texture_25.png",
+      "source": "assets/minecraft/mcpatcher/cit/hasty_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "685994dde93f95b267efba9fc48beb8e4ab3146a74d008ede9912e72bfb45121",
+      "palette": [
+        "#9ace61",
+        "#477c46"
+      ],
+      "sha256": "c487d7ba4b2eae6d1545056022aee0b0b5ff1249ed836a16cfcfe172f8eb32df"
+    },
+    {
+      "id": "honey",
+      "texture_id": 26,
+      "texture_key": "texture_26",
+      "archive_texture": "texture_26.png",
+      "storage_path": "beeswarm/bee/texture_26.png",
+      "source": "assets/minecraft/mcpatcher/cit/honey_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "91c978bceaaf9e82d3ee23e3c4b77bfae5a22614deab50b1cdc1f0a95b724ad4",
+      "palette": [
+        "#ecc667",
+        "#a06b24"
+      ],
+      "sha256": "a36917732db9b663afad9502013b23c81b8fc9343ecbb899b0b1a577c2193d78"
+    },
+    {
+      "id": "lion",
+      "texture_id": 27,
+      "texture_key": "texture_27",
+      "archive_texture": "texture_27.png",
+      "storage_path": "beeswarm/bee/texture_27.png",
+      "source": "assets/minecraft/mcpatcher/cit/lion_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "8f1a5482c7eba4c54eaf8f2ded50dc32434f3e30b06e3ab6f9d589e4c39e0897",
+      "palette": [
+        "#d9b465",
+        "#795333"
+      ],
+      "sha256": "25267d4475b7c6ef058c08d8f64510f149ba0330a5ca51b0ac0edad515d1dc75"
+    },
+    {
+      "id": "looker",
+      "texture_id": 28,
+      "texture_key": "texture_28",
+      "archive_texture": "texture_28.png",
+      "storage_path": "beeswarm/bee/texture_28.png",
+      "source": "assets/minecraft/mcpatcher/cit/looker_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "ec96ea67db0a837fea4d6b685eaf5b94b0688073c2a9bfd1c5c5efee22226fee",
+      "palette": [
+        "#c4b68f",
+        "#615f5a"
+      ],
+      "sha256": "f7b36a99885a7d1a7ab16b26c068453448a43b1658f19f381aefc38219a33139"
+    },
+    {
+      "id": "love",
+      "texture_id": 29,
+      "texture_key": "texture_29",
+      "archive_texture": "texture_29.png",
+      "storage_path": "beeswarm/bee/texture_29.png",
+      "source": "assets/minecraft/mcpatcher/cit/love_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "95498dbf13b2c55f75ab135d3068a8b7c8692a052ffdb3654941207f6f3aade3",
+      "palette": [
+        "#e7a6c0",
+        "#ae557d"
+      ],
+      "sha256": "aa0c4626c930da716fabcc5aadbccd475ef10804cc476902ab4741128422beb6"
+    },
+    {
+      "id": "music",
+      "texture_id": 30,
+      "texture_key": "texture_30",
+      "archive_texture": "texture_30.png",
+      "storage_path": "beeswarm/bee/texture_30.png",
+      "source": "assets/minecraft/mcpatcher/cit/music_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2cb109497bad37d60116039cd728f582cfc3854b0563275916c9f19aa7ae27ef",
+      "palette": [
+        "#a5a0d6",
+        "#52537e"
+      ],
+      "sha256": "fc85d979a506ce481b36cfc754ea91432bbbeb9c673e692059c996fb89b74aa3"
+    },
+    {
+      "id": "ninja",
+      "texture_id": 31,
+      "texture_key": "texture_31",
+      "archive_texture": "texture_31.png",
+      "storage_path": "beeswarm/bee/texture_31.png",
+      "source": "assets/minecraft/mcpatcher/cit/ninja_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "3bb4fd46f25bda6d92cd280314f384906af56e88a31b4d89176411982b9fb2a5",
+      "palette": [
+        "#606e8a",
+        "#262e47"
+      ],
+      "sha256": "8701b7a6eb58f3581f029b685a91a52baef3ec1ad752baa168a46845a7b72d66"
+    },
+    {
+      "id": "photon",
+      "texture_id": 32,
+      "texture_key": "texture_32",
+      "archive_texture": "texture_32.png",
+      "storage_path": "beeswarm/bee/texture_32.png",
+      "source": "assets/minecraft/mcpatcher/cit/photon_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b650785715a55541d588bebc9ca1d7f0ec3d5995fdf0c8c6f60202cb5c4bd09d",
+      "palette": [
+        "#edee8b",
+        "#b7af38"
+      ],
+      "sha256": "0c99cebbd991d5ca6cc93a65fa8be2ac34673979eaf4df6b15742474c340b596"
+    },
+    {
+      "id": "puppy",
+      "texture_id": 33,
+      "texture_key": "texture_33",
+      "archive_texture": "texture_33.png",
+      "storage_path": "beeswarm/bee/texture_33.png",
+      "source": "assets/minecraft/mcpatcher/cit/puppy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "24c1933ab7208aa322a15914adf29ba207d803c8574f8a31774cfcf22b97735a",
+      "palette": [
+        "#c89a6d",
+        "#72523d"
+      ],
+      "sha256": "1f41e7fe9cfec75635aa811e42d7153f7116d274bd93999f612b279a7550650a"
+    },
+    {
+      "id": "rage",
+      "texture_id": 34,
+      "texture_key": "texture_34",
+      "archive_texture": "texture_34.png",
+      "storage_path": "beeswarm/bee/texture_34.png",
+      "source": "assets/minecraft/mcpatcher/cit/rage_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "43f52374144f9f4f4abe2d25408f5df5b18ba1f85894beb877327194cb01ebc6",
+      "palette": [
+        "#c26c68",
+        "#5c3f4f"
+      ],
+      "sha256": "c077e809f1715c305f5ddcd90bf20176a94382cc3b7738695f3b7d37e24daae7"
+    },
+    {
+      "id": "rascal",
+      "texture_id": 35,
+      "texture_key": "texture_35",
+      "archive_texture": "texture_35.png",
+      "storage_path": "beeswarm/bee/texture_35.png",
+      "source": "assets/minecraft/mcpatcher/cit/rascal_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2586bafb883841fd39540be8f82a5729b02ab0344784a3eb3410baba1012193c",
+      "palette": [
+        "#d38b72",
+        "#7b493a"
+      ],
+      "sha256": "af4905309c50fa89d93d0ade0a2d29f8ea40e5d20a68faf7b48d5b4274440095"
+    },
+    {
+      "id": "red",
+      "texture_id": 36,
+      "texture_key": "texture_36",
+      "archive_texture": "texture_36.png",
+      "storage_path": "beeswarm/bee/texture_36.png",
+      "source": "assets/minecraft/mcpatcher/cit/red_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b8ad283fb1f2685ba883460ee6955103b563fd624217e884934f8e26273bf3ae",
+      "palette": [
+        "#dd6562",
+        "#782f3e"
+      ],
+      "sha256": "c931f3580ae6141a1f761b4a09fd7bddc6b6126b7bb6cd674b3676ee55c5ab3c"
+    },
+    {
+      "id": "riley",
+      "texture_id": 37,
+      "texture_key": "texture_37",
+      "archive_texture": "texture_37.png",
+      "storage_path": "beeswarm/bee/texture_37.png",
+      "source": "assets/minecraft/mcpatcher/cit/riley_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "46cf9e5a6343c36bb3e5f6f9a5f01531e9270dab7b70eba0d7130cbe59b29942",
+      "palette": [
+        "#df6469",
+        "#922e42"
+      ],
+      "sha256": "7bc8dc9f3b2d1833d80f0b88612cd785aa37552f9f37d6074cd1a6bfaacc0315"
+    },
+    {
+      "id": "shocked",
+      "texture_id": 38,
+      "texture_key": "texture_38",
+      "archive_texture": "texture_38.png",
+      "storage_path": "beeswarm/bee/texture_38.png",
+      "source": "assets/minecraft/mcpatcher/cit/shocked_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "1be0ae09994a452559a97c1116f5179451cb956b4b8133e4b31a923bbe1d05e0",
+      "palette": [
+        "#e2d58e",
+        "#746c55"
+      ],
+      "sha256": "308f6bd842f89cd4f0eccf79bdc15a69f4559d7c26a2e6607d71fd28289ae490"
+    },
+    {
+      "id": "shy",
+      "texture_id": 39,
+      "texture_key": "texture_39",
+      "archive_texture": "texture_39.png",
+      "storage_path": "beeswarm/bee/texture_39.png",
+      "source": "assets/minecraft/mcpatcher/cit/shy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "11000718adb1a2d6d10761390892faa542dd49373be04e12479a1b7c0e555478",
+      "palette": [
+        "#c3a19d",
+        "#72555c"
+      ],
+      "sha256": "f64f49108142ccea1e42fb729b20ea2e557035c042828b7a88134e8c537eb00c"
+    },
+    {
+      "id": "stubborn",
+      "texture_id": 40,
+      "texture_key": "texture_40",
+      "archive_texture": "texture_40.png",
+      "storage_path": "beeswarm/bee/texture_40.png",
+      "source": "assets/minecraft/mcpatcher/cit/stubborn_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "c39a87fd0195340f1a12bb7236bb9d908622d602c0a0a0a24cfaeb28cd8fd242",
+      "palette": [
+        "#a3b1be",
+        "#4b5b75"
+      ],
+      "sha256": "81dc6bf455edc9b1a8b341abc45e9a6db2a16b66c2eaccfb32ba1ec480a3127f"
+    },
+    {
+      "id": "tabby",
+      "texture_id": 41,
+      "texture_key": "texture_41",
+      "archive_texture": "texture_41.png",
+      "storage_path": "beeswarm/bee/texture_41.png",
+      "source": "assets/minecraft/mcpatcher/cit/tabby_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2282d21714e89a0f8499810cc2a4d46d9af05f86917731413d1f89fa51d3113c",
+      "palette": [
+        "#df974c",
+        "#775038"
+      ],
+      "sha256": "2948c8b4a4feb5a60393a06d7ba1acaa4def075ffe3bfc45dbbcca0cc9a6b6bc"
+    },
+    {
+      "id": "vector",
+      "texture_id": 42,
+      "texture_key": "texture_42",
+      "archive_texture": "texture_42.png",
+      "storage_path": "beeswarm/bee/texture_42.png",
+      "source": "assets/minecraft/mcpatcher/cit/vector_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "16a38bdbaceb578bc461e10e6a056dcf29983022e263a3881ecc5c9cfe8e77d7",
+      "palette": [
+        "#d4dfca",
+        "#667b71"
+      ],
+      "sha256": "43bce5394d4e4449ebfa8b12785e13e124abb026d7467aa0c189f9ef00cbc13f"
+    },
+    {
+      "id": "vicious",
+      "texture_id": 43,
+      "texture_key": "texture_43",
+      "archive_texture": "texture_43.png",
+      "storage_path": "beeswarm/bee/texture_43.png",
+      "source": "assets/minecraft/mcpatcher/cit/vicious_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "996ae2ff019a08169dcf77ec530ef76cf0b4051abc3ffba0a6635dd4dae8a24c",
+      "palette": [
+        "#287d8b",
+        "#102c42"
+      ],
+      "sha256": "d62bce4e29c13ad44aa7ffdae1aa0afdda5a0b5bcc724b3f03aae28bd1c94ea0"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "empty_hive_slot",
+      "texture_id": 18,
+      "reason": "Empty hive slot; not a bee skin"
+    }
+  ]
+}
