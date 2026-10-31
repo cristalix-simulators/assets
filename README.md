@@ -8,10 +8,32 @@ Resource pack asset builder for AlienSimulator.
 
 ## Structure
 
-- `builder.py` - builds the resource pack zip from `resourcepack/`.
-- `rp_config.json` - project name, version, NBT key, output paths, and CIT item mapping.
-- `resourcepack/` - source resource pack files.
+- `builder.py` - builds one resource pack zip per simulator.
+- `rp_config.json` - packs directory, shared pack name, and output paths.
+- `resourcepacks/shared/` - assets included in every simulator pack
+  (`pack.mcmeta`, `pack.png`, common UI textures, sounds, models).
+- `resourcepacks/<simulator>/` - simulator-specific assets, e.g. `resourcepacks/alien/`.
+- `resourcepacks/*/pack_config.json` - pack settings (project name, version, NBT key,
+  CIT item mapping). The simulator's config is deep-merged over `shared/pack_config.json`.
 - `storage/` - extra source assets kept outside the final resource pack layout.
+
+### Shared assets
+
+Every simulator pack is `shared/` with the simulator folder laid on top of it:
+
+- A file at the same path in the simulator folder **overrides** the shared file
+  (the builder logs every override).
+- `assets/minecraft/sounds.json` is merged by key instead of replaced, so shared
+  and simulator sounds coexist.
+- Simple-block IDs (`simple_block_<id>`) live in simulator folders; keep ID ranges
+  distinct if you ever move simple blocks into `shared/`.
+
+### Adding a simulator
+
+1. Create `resourcepacks/<name>/pack_config.json` with at least
+   `{"general": {"project_name": "...", "nbt_key": "..."}}`.
+2. Add simulator assets under `resourcepacks/<name>/assets/`.
+3. Run `python builder.py <name>`. CI picks up the new folder automatically.
 - `storage/pets/` - pet skin sources, metadata, and the reusable model template.
 
 ## Deployment
@@ -19,8 +41,8 @@ Resource pack asset builder for AlienSimulator.
 Branch push pipelines detect added, modified, renamed, and deleted files:
 
 - Changes in `storage/` run storage deployment.
-- Changes in `resourcepack/`, `builder.py`, or `rp_config.json` run the resource
-  pack build and deployment.
+- Changes in `resourcepacks/`, `builder.py`, or `rp_config.json` build and deploy
+  every simulator pack.
 - Changes affecting both groups run both deployments.
 - Other changes, such as documentation, run neither deployment.
 
@@ -32,10 +54,14 @@ Telegram notifications are disabled.
 ## Build
 
 ```bash
-python builder.py
+python builder.py          # all simulator packs
+python builder.py alien    # one pack
+python builder.py --list   # available packs
 ```
 
-The default output is written to `build/resourcepack/AlienSimulator-rp-1.0.0.zip`.
+Each pack is written to the configured `output_dir` as
+`<project_name>-rp-<version>.zip`, e.g. `AlienSimulator-rp-1.0.0.zip`.
+`{pack}` in `--output-dir` or `--output-name` is replaced with the simulator name.
 
 If Minecraft has the configured output ZIP open, the builder keeps a verified
 backup, updates the existing file in place, and validates the finished archive.
@@ -53,7 +79,8 @@ To choose the ZIP name yourself, pass `--output-name` (the `.zip` suffix is opti
 python builder.py --output-dir build/resourcepack --output-name my-pack
 ```
 
-CI passes the full `$CI_COMMIT_SHA`, uploads `<commit>.zip`, and uses the same
+CI runs `python builder.py --output-dir "build/resourcepack/{pack}" --output-name "$CI_COMMIT_SHA"`
+and uploads each pack to `<branch>/rp/<simulator>/<commit>.zip`, using the same
 commit identifier as the deployed filename. Copy that commit from GitLab into the
 configuration field used to construct the resource-pack URL. This name is a
 version identifier, not the ZIP's SHA-1 checksum; the builder still prints the

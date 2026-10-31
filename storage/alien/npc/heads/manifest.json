@@ -12,7 +12,7 @@
         "awakening-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_upgrade.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_upgrade.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_upgrade.model"
     },
     {
       "name": "C-3PO",
@@ -20,7 +20,7 @@
         "bestiary-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_bestiary.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_bestiary.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_bestiary.model"
     },
     {
       "name": "Фурина",
@@ -28,7 +28,7 @@
         "donate-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_donate.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_donate.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_donate.model"
     },
     {
       "name": "R2D2",
@@ -36,7 +36,7 @@
         "event-shop-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_event.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_event.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_event.model"
     },
     {
       "name": "Гривус",
@@ -44,7 +44,7 @@
         "quest-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_quest.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_quest.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_quest.model"
     },
     {
       "name": "Никсос",
@@ -53,7 +53,7 @@
         "scanner2-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_scanner.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_scanner.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_scanner.model"
     },
     {
       "name": "Мияби",
@@ -61,7 +61,7 @@
         "tutorial-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_tutorial.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_tutorial.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_tutorial.model"
     },
     {
       "name": "Азума",
@@ -69,7 +69,7 @@
         "rebirth-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_rebirth.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_rebirth.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_rebirth.model"
     },
     {
       "name": "Ксено",
@@ -77,7 +77,7 @@
         "egg-seller-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_seller.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_seller.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_seller.model"
     },
     {
       "name": "Крэг",
@@ -85,7 +85,7 @@
         "pickaxe-shop<index>"
       ],
       "texture": "alien/npc/heads/npc_pickaxe.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_pickaxe.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_pickaxe.model"
     },
     {
       "name": "Юмэко",
@@ -93,7 +93,7 @@
         "location-npc<index>"
       ],
       "texture": "alien/npc/heads/npc_location.png",
-      "source": "resourcepack/assets/minecraft/bedrock/npc/npc_location.model"
+      "source": "resourcepacks/alien/assets/minecraft/bedrock/npc/npc_location.model"
     }
   ]
 }

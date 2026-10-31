@@ -1,0 +1,34 @@
+{
+  "night_start": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "night_start"
+    ]
+  },
+  "awakening_beam": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "awakening_beam"
+    ]
+  },
+  "am6_laser_beam_charge_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_charge_sfx_1"
+    ]
+  },
+  "am6_laser_beam_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_sfx_1"
+    ]
+  },
+  "am6_laser_beam_wind_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_wind_sfx_1"
+    ]
+  }
+}

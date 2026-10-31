@@ -42,18 +42,19 @@ build_resourcepack:
   rules: &resourcepack_rules
     - if: '$CI_COMMIT_BRANCH'
       changes:
-        - resourcepack/**/*
+        - resourcepacks/**/*
         - builder.py
         - rp_config.json
         - .gitlab-ci.yml
   before_script:
     - python -m pip install --no-cache-dir Pillow
   script:
-    - python builder.py --output-dir build/resourcepack --output-name "$CI_COMMIT_SHA"
+    # Builds every simulator pack (each layered on resourcepacks/shared).
+    - python builder.py --output-dir "build/resourcepack/{pack}" --output-name "$CI_COMMIT_SHA"
   artifacts:
     name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
     paths:
-      - build/resourcepack/*.zip
+      - build/resourcepack/*/*.zip
     expire_in: 7 days
 
 deploy_directories:
@@ -63,7 +64,7 @@ deploy_directories:
     - if: '$CI_COMMIT_BRANCH'
       changes:
         - storage/**/*
-        - resourcepack/**/*
+        - resourcepacks/**/*
         - builder.py
         - rp_config.json
         - .gitlab-ci.yml
@@ -116,31 +117,41 @@ deploy_resourcepack:
     - |
       set -eu
       
-      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
-      test -n "$PACK_SOURCE"
-      
-      PACK_NAME="$(basename "$PACK_SOURCE")"
-      
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
-      REMOTE_PATH="$REMOTE_BASE/rp"
+      REMOTE_RP="$REMOTE_BASE/rp"
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
       
       # Create rp directory.
-      printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
-      printf 'chmod 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      printf -- '-mkdir "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
+      printf 'chmod 755 "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
       
-      # Upload resource pack.
-      printf 'put "%s" "%s/%s"\n' \
-        "$PACK_SOURCE" \
-        "$REMOTE_PATH" \
-        "$PACK_NAME" >> "$SFTP_COMMANDS"
+      # Each simulator pack is built into build/resourcepack/<simulator>/<commit>.zip
+      # and uploaded to rp/<simulator>/<commit>.zip.
+      PACK_COUNT=0
+      for PACK_SOURCE in build/resourcepack/*/*.zip; do
+        test -f "$PACK_SOURCE" || continue
       
-      # Set file permissions.
-      printf 'chmod 644 "%s/%s"\n' \
-        "$REMOTE_PATH" \
-        "$PACK_NAME" >> "$SFTP_COMMANDS"
+        SIMULATOR="$(basename "$(dirname "$PACK_SOURCE")")"
+        PACK_NAME="$(basename "$PACK_SOURCE")"
+        REMOTE_PATH="$REMOTE_RP/$SIMULATOR"
+      
+        printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+        printf 'chmod 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      
+        printf 'put "%s" "%s/%s"\n' \
+          "$PACK_SOURCE" \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        printf 'chmod 644 "%s/%s"\n' \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        PACK_COUNT=$((PACK_COUNT + 1))
+      done
+      test "$PACK_COUNT" -gt 0
       
       sftp \
         -o BatchMode=yes \
