@@ -1,0 +1,1127 @@
+{
+  "schemaVersion": 1,
+  "assetRevision": 3,
+  "count": 40,
+  "items": [
+    {
+      "id": "01_frost_goblet",
+      "name": "Кубок · Забытый иней",
+      "type": "goblet",
+      "collection": "Забытый иней",
+      "collectionId": "frost",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/01_frost_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/01_frost_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/01_frost_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/01_frost_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_01_frost_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_01_frost_goblet.png"
+      },
+      "sha256": {
+        "model": "f386fb237ae666e4d06e437fb2338d5c6f062a51a25bfa10ef2129bfe80ec787",
+        "modelTexture": "b5e9ef94a095e7e180f66e9490ac8937a89dedb37d8f4a69825bf440d50106a5",
+        "icon64": "859af528173b1dd5696a786e2ba090bb704c0bd8e6ecfc058f4d621d173c6a18",
+        "icon128": "073818561a71598f60db00a858c2f2d0f4126339646c830f99301d9650161071"
+      }
+    },
+    {
+      "id": "01_frost_crown",
+      "name": "Корона · Забытый иней",
+      "type": "crown",
+      "collection": "Забытый иней",
+      "collectionId": "frost",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/01_frost_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/01_frost_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/01_frost_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/01_frost_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_01_frost_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_01_frost_crown.png"
+      },
+      "sha256": {
+        "model": "a408d830fa42615cc775f435df6d6782dbc36f9c1c3b6da8c375babd8b524b1c",
+        "modelTexture": "2911e7248666f52443d21da720f3e2b6e122edbc84be7d12c27ebc2480ddc3f5",
+        "icon64": "b439da819f1b21b5020a2e065a154828a52c85f8060c83b688a0f180a0dcc47c",
+        "icon128": "73230960cbaf2763a24b94362accee798a3e92e92f42e4fda77dfecdb5941be9"
+      }
+    },
+    {
+      "id": "01_frost_flower",
+      "name": "Цветок · Забытый иней",
+      "type": "flower",
+      "collection": "Забытый иней",
+      "collectionId": "frost",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/01_frost_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/01_frost_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/01_frost_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/01_frost_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_01_frost_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_01_frost_flower.png"
+      },
+      "sha256": {
+        "model": "896c1842fbae61cf4ed0d7c7453db0e1efa841a4160642c146cae339a4797e32",
+        "modelTexture": "3b4b9965e6fd8978cd69feee5dfcf06787d12aa8f2f1a69ab96337c5f6c41cbd",
+        "icon64": "23b22d2409561473941da3b2cd307c33eeeeba9daa345bfad4fb328fcbc16c94",
+        "icon128": "e7464467c4112c6ea049eb1af31e1c1a34c06ffbff0066771a11c36b618257a2"
+      }
+    },
+    {
+      "id": "01_frost_clock",
+      "name": "Часы · Забытый иней",
+      "type": "clock",
+      "collection": "Забытый иней",
+      "collectionId": "frost",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/01_frost_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/01_frost_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/01_frost_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/01_frost_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_01_frost_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_01_frost_clock.png"
+      },
+      "sha256": {
+        "model": "beb75c5fca7e03c53c16509ab7c0649048b4d0ff495b6ec294578bf7b49c4ed8",
+        "modelTexture": "40cea0de8c1c5c809775a3ae19f892eab7f0d7efccd1db20616726043bfe7fe0",
+        "icon64": "9613f42451906285bbef78cfcd5d5af981d4a50c04b5f76c047b00606c7926a3",
+        "icon128": "895c17e8f9272a0e15fb8019b4bf8b0127d508a7bef3b26e00a5ee4bd819c4b2"
+      }
+    },
+    {
+      "id": "02_amber_goblet",
+      "name": "Кубок · Янтарная династия",
+      "type": "goblet",
+      "collection": "Янтарная династия",
+      "collectionId": "amber",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/02_amber_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/02_amber_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/02_amber_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/02_amber_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_02_amber_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_02_amber_goblet.png"
+      },
+      "sha256": {
+        "model": "a282dabe91fa13785cf03389837ad0507b690b498856b39c24971510a376d012",
+        "modelTexture": "72cf8c83ffce7ef56a2966c2c808b754dff94088aca89cf282d805d2a0a36ecf",
+        "icon64": "d9bf6d32439fc39cae12f48b89904f02a35f25fae606be7460b2280928167082",
+        "icon128": "36a020ed1ef2e2ab13861af4508717136168090cd829377fd5f8107d6bbc76b8"
+      }
+    },
+    {
+      "id": "02_amber_crown",
+      "name": "Корона · Янтарная династия",
+      "type": "crown",
+      "collection": "Янтарная династия",
+      "collectionId": "amber",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/02_amber_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/02_amber_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/02_amber_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/02_amber_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_02_amber_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_02_amber_crown.png"
+      },
+      "sha256": {
+        "model": "9d9eab1254cd385a59fb61b66bc93c63a959303d2c431f8dd5745bc56027dbbd",
+        "modelTexture": "3a609db011c642a7e36e6427f13c0a92b92ae4258d8012b22c583d0cbf5dfe77",
+        "icon64": "8096dee5480bdae9be34215da28caf54d6b23480369f8718e69706c04e12ed13",
+        "icon128": "4c44407ab7df9eba11c344d73ef94bee24c34c77b26b2ea341e91256b423fb56"
+      }
+    },
+    {
+      "id": "02_amber_flower",
+      "name": "Цветок · Янтарная династия",
+      "type": "flower",
+      "collection": "Янтарная династия",
+      "collectionId": "amber",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/02_amber_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/02_amber_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/02_amber_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/02_amber_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_02_amber_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_02_amber_flower.png"
+      },
+      "sha256": {
+        "model": "8b94cca29edaa29b8bd0b719e066d79ad0d57346a3378bbeb491268de6b2d23e",
+        "modelTexture": "07321374314ec4831496f4d33a3e4dc4f19925c18e25e56fc65a857c9f78d0a0",
+        "icon64": "70ab1f4996a5570052d7dfaa15315d82d9d96c50d003b441583961c8bbf53700",
+        "icon128": "7013c958fc3c8794e2c3b53f58b7a6b2b208c870219f5dfbc4dc4b768ea4ff2d"
+      }
+    },
+    {
+      "id": "02_amber_clock",
+      "name": "Часы · Янтарная династия",
+      "type": "clock",
+      "collection": "Янтарная династия",
+      "collectionId": "amber",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/02_amber_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/02_amber_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/02_amber_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/02_amber_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_02_amber_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_02_amber_clock.png"
+      },
+      "sha256": {
+        "model": "c3b85bf8544907d33e3710b338cd4c54385e76e08997b9e7e14d74e13b3cbb0a",
+        "modelTexture": "f926c14ee3e2ce772695e18999643309311742ace9d724905417047c97e497a3",
+        "icon64": "e18563cfe66298325aba1ba2c581561d47d913c972be865d4dc7aa3c2575f990",
+        "icon128": "5fde557a4d32563a1cef72d9322d98e916d3da0ae41c8e297f9adbb5cb61ffa3"
+      }
+    },
+    {
+      "id": "03_moss_goblet",
+      "name": "Кубок · Заросшее святилище",
+      "type": "goblet",
+      "collection": "Заросшее святилище",
+      "collectionId": "moss",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/03_moss_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/03_moss_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/03_moss_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/03_moss_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_03_moss_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_03_moss_goblet.png"
+      },
+      "sha256": {
+        "model": "5e5f5986e3de9263446299f53dac31b65e8efdd9d001e4ca83b1ae8ad26b9a71",
+        "modelTexture": "27c2f334a0d367f67c5f8293075ca1a129a327e9605e5b6f12226d34250ab313",
+        "icon64": "0da2e1cf1449e3ac4931bd629e61525cdfb982650109ec3a2a54511d6b9b63ef",
+        "icon128": "ddebc753232518bd9d2d7172dbf3a1ebceb2563075b9fe66a87f2d9080e67eea"
+      }
+    },
+    {
+      "id": "03_moss_crown",
+      "name": "Корона · Заросшее святилище",
+      "type": "crown",
+      "collection": "Заросшее святилище",
+      "collectionId": "moss",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/03_moss_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/03_moss_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/03_moss_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/03_moss_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_03_moss_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_03_moss_crown.png"
+      },
+      "sha256": {
+        "model": "3c0271502488e3b428cd25a6474cd04e5cc408ab14611b2319a03f64e34fa747",
+        "modelTexture": "a8235e4134029d274c5885b0f7d0b2a377652a5a6dedd303aca3d96b6df62e7e",
+        "icon64": "b5ee1e857b75d77ddcfdcf15de187f5c47472b832cbab4a9f92752e217518d49",
+        "icon128": "0a7df28da476e270180085866c2b22cef77f7358c484a9822586db275badfe4a"
+      }
+    },
+    {
+      "id": "03_moss_flower",
+      "name": "Цветок · Заросшее святилище",
+      "type": "flower",
+      "collection": "Заросшее святилище",
+      "collectionId": "moss",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/03_moss_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/03_moss_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/03_moss_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/03_moss_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_03_moss_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_03_moss_flower.png"
+      },
+      "sha256": {
+        "model": "ffddbc92e10427ce3c1026cde6a5f40992a85afdb3539a29b2d2f88658aa0070",
+        "modelTexture": "ee19508f5e3d410f9be8a0792dfad59dc7cfa9ec8910b240afa74f77a3bd381b",
+        "icon64": "7ec6ced440caa3b4c7d60d7f5bc18555e28e2b85d34611b476b32d693c06c609",
+        "icon128": "7ac4675813570e168334999b079536805df73e8f5b700e8652e23d3790598149"
+      }
+    },
+    {
+      "id": "03_moss_clock",
+      "name": "Часы · Заросшее святилище",
+      "type": "clock",
+      "collection": "Заросшее святилище",
+      "collectionId": "moss",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/03_moss_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/03_moss_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/03_moss_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/03_moss_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_03_moss_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_03_moss_clock.png"
+      },
+      "sha256": {
+        "model": "8ce29cb150d7b0aedb4dd34decdfe6ed1b53333fbeebf1025f5366e788246749",
+        "modelTexture": "5a87c3edf795c8d73ac64ecc18ccf8834243a23ceddf128a1305ed884f618dca",
+        "icon64": "139f0822cbef3e559c43664a7d73c80d86ac5f82cbdd83518770e235e12de8d5",
+        "icon128": "b1aa37afd9c57fa722cf074238b80d7079ff239f55e48188a2e289a4b527bf65"
+      }
+    },
+    {
+      "id": "04_crimson_goblet",
+      "name": "Кубок · Багряный престол",
+      "type": "goblet",
+      "collection": "Багряный престол",
+      "collectionId": "crimson",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/04_crimson_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/04_crimson_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/04_crimson_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/04_crimson_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_04_crimson_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_04_crimson_goblet.png"
+      },
+      "sha256": {
+        "model": "cc63a5ad5c4fd601258656c6302d5911418eed27e815dc4bb9c91da18bdae55e",
+        "modelTexture": "969f32da10a67edc6389bd65c6284b7d4bc1436c1f71f4277c38da2dcafd1909",
+        "icon64": "80d20f1c5c1b84df35bbcd65d765dd6072f26d3ba43f0d421b61cde50dbb957a",
+        "icon128": "dcd964fc9e39720f47e455e52ede7e2ef78b99cf1878f9ada20fc9d10e468878"
+      }
+    },
+    {
+      "id": "04_crimson_crown",
+      "name": "Корона · Багряный престол",
+      "type": "crown",
+      "collection": "Багряный престол",
+      "collectionId": "crimson",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/04_crimson_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/04_crimson_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/04_crimson_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/04_crimson_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_04_crimson_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_04_crimson_crown.png"
+      },
+      "sha256": {
+        "model": "1fefe9982149a269ce60bb876ccf79fb5b4a96a0307bde675dbd68fc3ed1ebae",
+        "modelTexture": "c3d1502a957eecdefc62d8a9525d9f539adcfd8fc933d60bbaecd055621d1a97",
+        "icon64": "aebed614a9b9e5aa82129761b92a59cfa411c6eb2dbf10780beb4cc6c1ac45ad",
+        "icon128": "2d8b06540b581e265ad167f3e7711b11b41c75193114609d95d0eba6b79e6934"
+      }
+    },
+    {
+      "id": "04_crimson_flower",
+      "name": "Цветок · Багряный престол",
+      "type": "flower",
+      "collection": "Багряный престол",
+      "collectionId": "crimson",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/04_crimson_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/04_crimson_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/04_crimson_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/04_crimson_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_04_crimson_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_04_crimson_flower.png"
+      },
+      "sha256": {
+        "model": "623a02ef0fdc5c7eb1084d6495ef39d5771ee42bf526887cfa98ef282709b2e7",
+        "modelTexture": "0a16e8e068448ad793127533514fe6ee85258cae65803f9f2a4228f9396175c8",
+        "icon64": "070296e173842a5e2ca55c18bfa31210c1ffc5d41e275bf50cd1e8a71e0e1c84",
+        "icon128": "3b3a894e54b2a0133d555daa4fac4de3369b69d540c5466c4396e68c5bf2aaa0"
+      }
+    },
+    {
+      "id": "04_crimson_clock",
+      "name": "Часы · Багряный престол",
+      "type": "clock",
+      "collection": "Багряный престол",
+      "collectionId": "crimson",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/04_crimson_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/04_crimson_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/04_crimson_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/04_crimson_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_04_crimson_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_04_crimson_clock.png"
+      },
+      "sha256": {
+        "model": "e7ce56ea01f62094ac7f8952d76cf4987c8b2e0bd46322c814084c5a6b247fbe",
+        "modelTexture": "018f9633c07fd19652159f7b57aedabfacbe6354a5218be1faba20aae6d6c0b6",
+        "icon64": "b076007ba6b7b541fb8a3fec4af78f0225a2177c4641d1eec26132c4f9582e21",
+        "icon128": "6c9a5de6968167d50bab259bfa2ba9fb3d16cf201359e6a2225148c75e6d7805"
+      }
+    },
+    {
+      "id": "05_moon_goblet",
+      "name": "Кубок · Лунный обет",
+      "type": "goblet",
+      "collection": "Лунный обет",
+      "collectionId": "moon",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/05_moon_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/05_moon_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/05_moon_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/05_moon_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_05_moon_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_05_moon_goblet.png"
+      },
+      "sha256": {
+        "model": "c9c319399b7324b1ca9bad02ff7190fcc447ba94da09dfdddf2d84abe72011dd",
+        "modelTexture": "347ecbfc584a89a64ddb3615fa1c975b006fbfe07a61193b3388606aaf393776",
+        "icon64": "f4945fefe42060230b5495c4ef1f0561c1603cb50cc7e5caa26fa619b62d8b91",
+        "icon128": "6a5975ca86aa090645c6f1dfcfe6b92784d05f5114fa674275f70545f29293b7"
+      }
+    },
+    {
+      "id": "05_moon_crown",
+      "name": "Корона · Лунный обет",
+      "type": "crown",
+      "collection": "Лунный обет",
+      "collectionId": "moon",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/05_moon_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/05_moon_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/05_moon_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/05_moon_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_05_moon_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_05_moon_crown.png"
+      },
+      "sha256": {
+        "model": "7f0d09832cbfb0fd72183f35e8a10d33513a03f9af9b5c00030bca548bb83dca",
+        "modelTexture": "c598060c9fc27c6c23f2189afe12e5e6218ba91d8250a6a2ceaf9383eaed8125",
+        "icon64": "7728ee2e736d7f43adc832b01f174941e255c4a6e74b19a6e2a0dac3cfa69f18",
+        "icon128": "3a4bac5cb704dbf7150b4faa9b423f50bc8463f1fb3e22bd6c3f37d6b55340fa"
+      }
+    },
+    {
+      "id": "05_moon_flower",
+      "name": "Цветок · Лунный обет",
+      "type": "flower",
+      "collection": "Лунный обет",
+      "collectionId": "moon",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/05_moon_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/05_moon_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/05_moon_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/05_moon_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_05_moon_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_05_moon_flower.png"
+      },
+      "sha256": {
+        "model": "2186fc305556104249eed9b82f953b2fcb52fc2341d0238ebaceac2afed73377",
+        "modelTexture": "9d6ee1e0782bd2a24930e44df0007884ee1db128d44763a9d14c8503fae24b16",
+        "icon64": "c5d0b2d81c81752596b12414be1720a059a87d9f9535143e4c255e2276604fc7",
+        "icon128": "b108e95ee9e71b4249fbbcfd6f2db3deea377148c6d7f7533580b8ade70f37eb"
+      }
+    },
+    {
+      "id": "05_moon_clock",
+      "name": "Часы · Лунный обет",
+      "type": "clock",
+      "collection": "Лунный обет",
+      "collectionId": "moon",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/05_moon_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/05_moon_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/05_moon_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/05_moon_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_05_moon_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_05_moon_clock.png"
+      },
+      "sha256": {
+        "model": "db6a2a1f554e44b7b208adfef69860e5b63c62199f7cfa19403f29ab33e1ab63",
+        "modelTexture": "8c249593ad1bf80d2ef9da2773a2a88a091eae1beff9b1bbdfa6a9c715bf0a9a",
+        "icon64": "c9c1916adcb8961bb7860493ef8b5613d75a984ed9cde3e04fe7819b31f4759f",
+        "icon128": "3046c5d9f571b1069c0a61949a0b875193c835c536baa963834dba30924fa3d7"
+      }
+    },
+    {
+      "id": "06_storm_goblet",
+      "name": "Кубок · Печать грозы",
+      "type": "goblet",
+      "collection": "Печать грозы",
+      "collectionId": "storm",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/06_storm_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/06_storm_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/06_storm_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/06_storm_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_06_storm_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_06_storm_goblet.png"
+      },
+      "sha256": {
+        "model": "65da9fa50dcdffd3678a502442dfc187921d7a0096e86d16015400bb22c1b4c4",
+        "modelTexture": "ecfca034a0f2b585fa983b7af7da309561dbd50aeb39cc26cfc6900f6db9607b",
+        "icon64": "0e7e1cfa77555c1cf0eb45665b4e5e01875b83eab6dc34a14064692a1f127e6b",
+        "icon128": "7869e2fd2a1e99dc4db86d24d13e98211002dfa0f9199135e3507744493c842e"
+      }
+    },
+    {
+      "id": "06_storm_crown",
+      "name": "Корона · Печать грозы",
+      "type": "crown",
+      "collection": "Печать грозы",
+      "collectionId": "storm",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/06_storm_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/06_storm_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/06_storm_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/06_storm_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_06_storm_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_06_storm_crown.png"
+      },
+      "sha256": {
+        "model": "b5f4b976c18f78dd038b33ab70bea073aa9ea0911637ec4b23fc88509b98bb66",
+        "modelTexture": "2efa3bd95b8d61ce9c2cdb3c341255d405b5a89bfc39e7e7faf394e0ae631306",
+        "icon64": "4d66f9c481531ccfd987df9589fd21f0c6dee7a976aa48b48c0cf561c4047984",
+        "icon128": "5dba1314373d2e6e5422d04977800dd558c48f73774c10e6fa0f5cdd621ba16a"
+      }
+    },
+    {
+      "id": "06_storm_flower",
+      "name": "Цветок · Печать грозы",
+      "type": "flower",
+      "collection": "Печать грозы",
+      "collectionId": "storm",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/06_storm_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/06_storm_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/06_storm_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/06_storm_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_06_storm_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_06_storm_flower.png"
+      },
+      "sha256": {
+        "model": "b233ddcc18af44b32c92ca68d8e2a8d2d12e98199131222ec45d43308fda22c6",
+        "modelTexture": "57f4285414f90841388f82a6ed37f9150d1f190f48d362ea194993ef08384eb0",
+        "icon64": "e20132f51add68f845e7f640b29e38c96bb3b436fc40ee734cf70cfb6c9de31a",
+        "icon128": "c3923086e62b02a1774b358b13351fe85179b9284829468d4a9d6c46d0ab34db"
+      }
+    },
+    {
+      "id": "06_storm_clock",
+      "name": "Часы · Печать грозы",
+      "type": "clock",
+      "collection": "Печать грозы",
+      "collectionId": "storm",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/06_storm_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/06_storm_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/06_storm_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/06_storm_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_06_storm_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_06_storm_clock.png"
+      },
+      "sha256": {
+        "model": "fd33e14c793656111496c592c0d5912ea8b5b08ec16833c98721f32cfb7dddbe",
+        "modelTexture": "009a19a6c9c42be3e8a22026c6fac39cff37ecf55e7c3284a3b555e70abdd4d5",
+        "icon64": "1c31af4ba532b9300b55edb114d1728c1b343ba88c4fe1d12bdcfd365feaadbf",
+        "icon128": "1786be2425fad001b86c4adc8ed1714c60d84a205948d1f427d47e67c4c9c1e6"
+      }
+    },
+    {
+      "id": "07_tide_goblet",
+      "name": "Кубок · Память глубин",
+      "type": "goblet",
+      "collection": "Память глубин",
+      "collectionId": "tide",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/07_tide_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/07_tide_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/07_tide_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/07_tide_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_07_tide_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_07_tide_goblet.png"
+      },
+      "sha256": {
+        "model": "c53dd98bf95b5777722b7ac17f5879664be981b39328ed5205de5291ffd9fe32",
+        "modelTexture": "e5e33f86cda5b6850744dbae55f85ffb1d38cf9b02daedec3f94ec1c93b7b60d",
+        "icon64": "6cc0a632e26eaac29fff352047fc349be9346d7a73e4aae960e2254f320ef36e",
+        "icon128": "c642fa6e2970c9d9dabb20f4a62e65aa0d1d91764ed1fb58a86ec33a868211ac"
+      }
+    },
+    {
+      "id": "07_tide_crown",
+      "name": "Корона · Память глубин",
+      "type": "crown",
+      "collection": "Память глубин",
+      "collectionId": "tide",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/07_tide_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/07_tide_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/07_tide_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/07_tide_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_07_tide_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_07_tide_crown.png"
+      },
+      "sha256": {
+        "model": "f9d150a2c7495264cc9414b963512ea05e57e6808dfe720c7b3caed7aaaf5987",
+        "modelTexture": "c9b3313bfbcf8a005d324d83de1534d962efef582cc8d9becf754411cf9ab7fe",
+        "icon64": "bedd60ace2b96d0717b094cbc8dd5b620570fa278ebacc8a746d4a22514321b8",
+        "icon128": "1b998d6158cb6ae85dceed21740c0147d55e27fb9ce750b80787a586d844e8f9"
+      }
+    },
+    {
+      "id": "07_tide_flower",
+      "name": "Цветок · Память глубин",
+      "type": "flower",
+      "collection": "Память глубин",
+      "collectionId": "tide",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/07_tide_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/07_tide_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/07_tide_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/07_tide_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_07_tide_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_07_tide_flower.png"
+      },
+      "sha256": {
+        "model": "1f8acc5eb350d39a330382c00b11fe825f60a45dbd385e39fc78575113e066b3",
+        "modelTexture": "d73466c12becb408f26bd75af7af2b99fa5fae11167f820daf95eb908ab369c2",
+        "icon64": "4bad0e49baeefe3cececb609fa56d817f0d8f326c4774396f67446bece1c7fa9",
+        "icon128": "c83a9cdae7aa7fb22efb7b447bd3732fb99c0f793eb73456742f90efd5cfe10c"
+      }
+    },
+    {
+      "id": "07_tide_clock",
+      "name": "Часы · Память глубин",
+      "type": "clock",
+      "collection": "Память глубин",
+      "collectionId": "tide",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/07_tide_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/07_tide_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/07_tide_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/07_tide_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_07_tide_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_07_tide_clock.png"
+      },
+      "sha256": {
+        "model": "848dbb40e687501b05c3eef8add198c729673bc33e5c07e707cf533ff3dbbc41",
+        "modelTexture": "85a3bbde1adc6ee50d3f757fda20a14af71086e81b04d08dc07b7e87ca49f5e2",
+        "icon64": "ded8159e4c5d2a11b919d676455de0b75b089c3eabf2a7242c74942a6fd5e560",
+        "icon128": "e67adb73de5d31cd5f492d85b391162322d00e054ef780365b7d61c59e29c745"
+      }
+    },
+    {
+      "id": "08_sun_goblet",
+      "name": "Кубок · Солнечный храм",
+      "type": "goblet",
+      "collection": "Солнечный храм",
+      "collectionId": "sun",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/08_sun_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/08_sun_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/08_sun_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/08_sun_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_08_sun_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_08_sun_goblet.png"
+      },
+      "sha256": {
+        "model": "2c68c1a68b15d93352dda4e62aa70cca868726d7b04388f7377d7ac06cf6162b",
+        "modelTexture": "e57cbf7fb660b55c5ce4fc498231b28867a7c5135f4922867fccf029d32bce34",
+        "icon64": "b789a51125d865ffc69bad488a65e9a799eedfbe293fa60f10aea673d4b57fdc",
+        "icon128": "21959f295e19985b0fa410c5889f0a99a852587a419eb5bc36ed3b8dc8b2953a"
+      }
+    },
+    {
+      "id": "08_sun_crown",
+      "name": "Корона · Солнечный храм",
+      "type": "crown",
+      "collection": "Солнечный храм",
+      "collectionId": "sun",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/08_sun_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/08_sun_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/08_sun_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/08_sun_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_08_sun_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_08_sun_crown.png"
+      },
+      "sha256": {
+        "model": "871489d18d7200e3b9cb2f1d9a4dd8957546feb9e5f1f997256e05d4a3dadeb1",
+        "modelTexture": "75439560afe1a60f93b98321c7abce5bbf600d0d39bba3d77bbd8dc0a31027a1",
+        "icon64": "f0ca235cd2fbe1b38c1fd2df3eb171a87e1f7c3f1d53d558791a5eeda6642e70",
+        "icon128": "02f533e6f715243fe4867096d718f8b103af961c0bc3f47966f08a496baf49b7"
+      }
+    },
+    {
+      "id": "08_sun_flower",
+      "name": "Цветок · Солнечный храм",
+      "type": "flower",
+      "collection": "Солнечный храм",
+      "collectionId": "sun",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/08_sun_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/08_sun_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/08_sun_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/08_sun_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_08_sun_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_08_sun_flower.png"
+      },
+      "sha256": {
+        "model": "df6771ec12e036cdc9f454e5df059edfa7455eab785aae541fe034ce93a57ff3",
+        "modelTexture": "c81102612e097175fbc744545db49ea0fef0359128d54b7ef1c086d23cd13885",
+        "icon64": "13807627b384dfd49ad131174fe7c7cc1a9d5af55bf020260c8962040deef7ec",
+        "icon128": "2776a118fe662a5836927ea710d989992aa42de145fac0d009c9faa86dbd8859"
+      }
+    },
+    {
+      "id": "08_sun_clock",
+      "name": "Часы · Солнечный храм",
+      "type": "clock",
+      "collection": "Солнечный храм",
+      "collectionId": "sun",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/08_sun_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/08_sun_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/08_sun_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/08_sun_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_08_sun_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_08_sun_clock.png"
+      },
+      "sha256": {
+        "model": "1113471c7d6e525df974ecc34e0e04fed2d0aef872c1ded317e3c57743bab9e3",
+        "modelTexture": "d5cffd8a17dce299a41dff6ffa1f87dc9d3c3035d279c447a6647bbb13fadcf7",
+        "icon64": "b27beb963609050c4fd4512943b341f37b8820bf9093fb05256d5091ceb8c625",
+        "icon128": "f7ea02bf6e4fa5e3fec336866aa68d6728b81fbed78a5638661c8e748e1e89d3"
+      }
+    },
+    {
+      "id": "09_pine_goblet",
+      "name": "Кубок · Зимняя роща",
+      "type": "goblet",
+      "collection": "Зимняя роща",
+      "collectionId": "pine",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/09_pine_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/09_pine_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/09_pine_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/09_pine_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_09_pine_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_09_pine_goblet.png"
+      },
+      "sha256": {
+        "model": "fe79fc5d33f403a99768235f973de775dd231189686721a0b51a7480cf997902",
+        "modelTexture": "b71778d7be0c87faaebde7a696397781bb1f9daae9001ab742470aa167546210",
+        "icon64": "18ad6215a0ef57daeb0203051eb621770dd471550d3c9d904f9e7393922cc456",
+        "icon128": "0a994dc33a78b01ac66be69a188a6d7e80776ca0f802eb7c17ee4026f9f86b36"
+      }
+    },
+    {
+      "id": "09_pine_crown",
+      "name": "Корона · Зимняя роща",
+      "type": "crown",
+      "collection": "Зимняя роща",
+      "collectionId": "pine",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/09_pine_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/09_pine_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/09_pine_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/09_pine_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_09_pine_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_09_pine_crown.png"
+      },
+      "sha256": {
+        "model": "de8e4ac7e23170bbccfa315daa33be7cd42d286d49ab6274295c5757fc81410c",
+        "modelTexture": "e158a56907ef313a2c779b8a8c518bd23609d042abea2085d07c38e714fa05e7",
+        "icon64": "ebcb2bec6ac9bf219d9088988b11a89d67c0c9ef692197bd46cc575270318067",
+        "icon128": "2339eda6545a10cd73d558a07f05cf1a0fb471253241757597b352725a00ea30"
+      }
+    },
+    {
+      "id": "09_pine_flower",
+      "name": "Цветок · Зимняя роща",
+      "type": "flower",
+      "collection": "Зимняя роща",
+      "collectionId": "pine",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/09_pine_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/09_pine_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/09_pine_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/09_pine_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_09_pine_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_09_pine_flower.png"
+      },
+      "sha256": {
+        "model": "033baa72826fbeea110839bcfc00587e5886161cb06042b3c7a9bc044b0960b0",
+        "modelTexture": "398aa4797ff5c1a11b697bdb770a388739b3eee23c69817040593bf102cca670",
+        "icon64": "7186524212693b7544774864fcea0d37dc6eadbb4c3c4f23d5bbc58c5a00ccbd",
+        "icon128": "db5e1a9f706b2b3f181c460aea0a8cd33fe1a4e43f82ada8d4d6275c87fb7d08"
+      }
+    },
+    {
+      "id": "09_pine_clock",
+      "name": "Часы · Зимняя роща",
+      "type": "clock",
+      "collection": "Зимняя роща",
+      "collectionId": "pine",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/09_pine_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/09_pine_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/09_pine_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/09_pine_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_09_pine_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_09_pine_clock.png"
+      },
+      "sha256": {
+        "model": "5af4cb2ee65e8fd3388aac9a585ae222a638193d718e2b9fdcaf7d8b68e34170",
+        "modelTexture": "97b32edff41bbafcfcdc686d9d6b2ec50fbc99985b5ba2477c47c497592d99a8",
+        "icon64": "954e2b9af9004e16f09f0e523468dbfc0b090f89d16a769f28ce1cba7ed6fb14",
+        "icon128": "4374cecca67891c29361d8958ae3204496387c93c8142db7512aae5bf46c302c"
+      }
+    },
+    {
+      "id": "10_comet_goblet",
+      "name": "Кубок · Падшая звезда",
+      "type": "goblet",
+      "collection": "Падшая звезда",
+      "collectionId": "comet",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/10_comet_goblet.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/10_comet_goblet.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/10_comet_goblet.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/10_comet_goblet.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_10_comet_goblet"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_10_comet_goblet.png"
+      },
+      "sha256": {
+        "model": "dc643b1ff2b9b3b0a49d457a4f0f54902856672c24908ee1d99496cf6e452c3f",
+        "modelTexture": "1661d1272feb63a1d0d0c65a636a16ffb023bd0f91d641c296483e9d28700ba7",
+        "icon64": "bcb7681b118dea9ac7a67a0cea0155aaa4bf77e164c782528eb56a9d7f1f797c",
+        "icon128": "ecbcc3f0b3350b6236e5828678ec0ff5c88fa3b64bfc96f0c73fcfd58907be43"
+      }
+    },
+    {
+      "id": "10_comet_crown",
+      "name": "Корона · Падшая звезда",
+      "type": "crown",
+      "collection": "Падшая звезда",
+      "collectionId": "comet",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/10_comet_crown.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/10_comet_crown.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/10_comet_crown.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/10_comet_crown.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_10_comet_crown"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_10_comet_crown.png"
+      },
+      "sha256": {
+        "model": "4e1194145a6df8639d4560e61956bc6c9ca6b1b23d2d8b48c224eed17311bc10",
+        "modelTexture": "5e90e9a015f733041da44d8118cf6944e493e05e9d3d366866fe43d2d60fb801",
+        "icon64": "20a8d0ca7abda38248bb99e73ff2f47f41071686f130f99b6b637fb277165eee",
+        "icon128": "80b4ad1007372917864ea6f6af2b895d0ae564113b861d47069d1ffff3f91ef6"
+      }
+    },
+    {
+      "id": "10_comet_flower",
+      "name": "Цветок · Падшая звезда",
+      "type": "flower",
+      "collection": "Падшая звезда",
+      "collectionId": "comet",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/10_comet_flower.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/10_comet_flower.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/10_comet_flower.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/10_comet_flower.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_10_comet_flower"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_10_comet_flower.png"
+      },
+      "sha256": {
+        "model": "8324d4755b6848d63a65977ced16bf80b1dbad63a471fe741a3c7d4d2a3ea245",
+        "modelTexture": "60fa1297405607150eade9bb60e40bb95d308f13f9b18cfd84c1fd142ba4c26b",
+        "icon64": "666407f1388b00ced09316cba4c14757b73ba269204f241c7b3c020e7dbb20af",
+        "icon128": "6133c68e98cba40f2fc3fe3a8103d137a9e89b393f1d85747e0198c79b0f0904"
+      }
+    },
+    {
+      "id": "10_comet_clock",
+      "name": "Часы · Падшая звезда",
+      "type": "clock",
+      "collection": "Падшая звезда",
+      "collectionId": "comet",
+      "geometryRevision": 3,
+      "textureRevision": 2,
+      "modelResourcePath": "minecraft:bedrock/artifacts/10_comet_clock.model",
+      "modelTexture": "texture",
+      "animation": "idle",
+      "modelTextureUrl": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/textures/10_comet_clock.png",
+      "icon64Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/64/10_comet_clock.png",
+      "icon128Url": "https://storage.c7x.dev/matswuuu/simulators/dev/new-year/artifacts/icons/128/10_comet_clock.png",
+      "item": {
+        "material": "CLAY_BALL",
+        "nbt": {
+          "nye": "artifact_10_comet_clock"
+        },
+        "textureResourcePath": "minecraft:mcpatcher/cit/artifacts/artifact_10_comet_clock.png"
+      },
+      "sha256": {
+        "model": "8ddb9b2ac0549959d4e9672567bf92373979bfea0ef6b3cd54711cc38856c965",
+        "modelTexture": "f914470bda2ec1a804b83fe30fe773af359a76bafa0da476cb40e6f22b778052",
+        "icon64": "ef4386251492cb202d39087dab38f4bbd74cdc38106a8b031a6a5dfb3d99dbb4",
+        "icon128": "feec6ef0ca215d929a9f211c5910b93cbfdcdac1aa3037c2dfde4a2c75ba245f"
+      }
+    }
+  ]
+}

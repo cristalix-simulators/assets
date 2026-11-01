@@ -58,6 +58,17 @@ Storage публикуется в `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/` с со�
 не создаёт новую версию ресурс-пака. Перед использованием НГ-сима из общего
 `dev` задайте потребителю новый путь `rp/new-year/` и базовый адрес storage `dev/`.
 
+## Артефакты НГ-сима
+
+40 моделей: по 10 кубков, корон, цветов и часов. Модели находятся в
+`resourcepacks/new-year/assets/minecraft/bedrock/artifacts/`, иконки предметов —
+в `mcpatcher/cit/artifacts/` того же слоя. Базовый предмет — `CLAY_BALL`,
+NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
+
+Путь модели: `minecraft:bedrock/artifacts/<id>.model`; анимация — `idle`.
+PNG 64×64, 128×128 и отдельные модельные атласы 512×512 находятся в
+`storage/new-year/artifacts/`. [Каталог и правила подключения](storage/new-year/artifacts/README.md).
+
 ## Beeswarm
 
 Инструменты используют NBT `sim_tool=tool_01`–`tool_30`.
