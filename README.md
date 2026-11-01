@@ -66,8 +66,7 @@ Storage публикуется в `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/` с со�
 NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 
 Путь модели: `minecraft:bedrock/artifacts/<id>.model`; анимация — `idle`.
-PNG 64×64, 128×128 и отдельные модельные атласы 512×512 находятся в
-`storage/new-year/artifacts/`. [Каталог и правила подключения](storage/new-year/artifacts/README.md).
+Текстуры моделей встроены в `.model`, иконки 64×64 включены в ресурс-пак.
 
 ## Beeswarm
 

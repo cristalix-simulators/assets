@@ -181,6 +181,12 @@ deploy_storage:
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
+
+      # Retire only the 122 standalone relic exports removed from dev storage.
+      # The models and their embedded textures remain in the resource pack.
+      if [ "$CI_COMMIT_BRANCH" = "dev" ]; then
+        python ci/retire_new_year_artifact_exports.py "$REMOTE_STORAGE" >> "$SFTP_COMMANDS"
+      fi
       
       #
       # Create storage/ itself.
