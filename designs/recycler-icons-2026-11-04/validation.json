@@ -1,0 +1,169 @@
+{
+  "icons": [
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/snow-primrose.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        17,
+        4,
+        47,
+        60
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/snow-primrose.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        34,
+        8,
+        94,
+        120
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/frost-fireflower.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        13,
+        4,
+        51,
+        60
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/frost-fireflower.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        25,
+        8,
+        103,
+        120
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/ice-orchid.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        19,
+        4,
+        45,
+        60
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/ice-orchid.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        37,
+        8,
+        91,
+        120
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/aurora-bloom.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        18,
+        4,
+        47,
+        60
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/aurora-bloom.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        35,
+        8,
+        93,
+        120
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/winter-solstice-star.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        4,
+        8,
+        60,
+        56
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/winter-solstice-star.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        8,
+        16,
+        120,
+        112
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/64/wood.png",
+      "size": [
+        64,
+        64
+      ],
+      "bounds": [
+        6,
+        10,
+        58,
+        58
+      ]
+    },
+    {
+      "file": "designs/recycler-icons-2026-11-04/128/wood.png",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        12,
+        20,
+        116,
+        116
+      ]
+    }
+  ],
+  "archive_crc": "passed",
+  "source_models": "unchanged",
+  "client_tested": false,
+  "resourcepack": {
+    "archive": "build/recycler-icons-2026-11-04/resourcepack/recycler-icons-preview.zip",
+    "icons": 6,
+    "crc": "passed",
+    "png_hashes": "match"
+  }
+}

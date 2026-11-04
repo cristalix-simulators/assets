@@ -1,0 +1,135 @@
+{
+  "method": "offline native model render; existing wood sprite reused",
+  "entries": [
+    {
+      "id": "snow-primrose",
+      "label": "Снежный первоцвет",
+      "source": "resourcepacks/new-year/assets/minecraft/bedrock/flowers/flower_common.model",
+      "source_sha256": "14107b18ba35fad3bedbe64af4a7bdd07e1aa6bb7882d776aaac4aaba13424d0",
+      "yaw": -40,
+      "pitch": 24,
+      "pose": "idle at 0 seconds",
+      "texture": "simulator:textures/recycler/snow-primrose.png",
+      "storage": "new-year/recycler/snow-primrose.png",
+      "sha256": "e18f104882d93e7ca30006551f3b729c97ae31c8f0c059886e4b980fd9397261",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        34,
+        8,
+        94,
+        120
+      ]
+    },
+    {
+      "id": "frost-fireflower",
+      "label": "Морозный огнецвет",
+      "source": "resourcepacks/new-year/assets/minecraft/bedrock/flowers/flower_rare.model",
+      "source_sha256": "2d27b6006acebeccf52fd3e2f1ee386d8fe7f0aa3e781c7d717699105a24ba42",
+      "yaw": -25,
+      "pitch": 24,
+      "pose": "idle at 0 seconds",
+      "texture": "simulator:textures/recycler/frost-fireflower.png",
+      "storage": "new-year/recycler/frost-fireflower.png",
+      "sha256": "84c175c15ffdca2db6058eeb8218c4fd6e5821dc334c913ed3b4fda41892700e",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        25,
+        8,
+        103,
+        120
+      ]
+    },
+    {
+      "id": "ice-orchid",
+      "label": "Ледяная орхидея",
+      "source": "resourcepacks/new-year/assets/minecraft/bedrock/flowers/flower_epic.model",
+      "source_sha256": "5855a2ce1e914376b10483b2fad38c6ac75b9dc7b95e871cbab6daf05bae0ff1",
+      "yaw": -20,
+      "pitch": 24,
+      "pose": "idle at 0 seconds",
+      "texture": "simulator:textures/recycler/ice-orchid.png",
+      "storage": "new-year/recycler/ice-orchid.png",
+      "sha256": "99dcf2cd81e397964b72fd2100e7a36c7118ee61e6a4df2dfc527a385eb7a947",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        37,
+        8,
+        91,
+        120
+      ]
+    },
+    {
+      "id": "aurora-bloom",
+      "label": "Северное сияние",
+      "source": "resourcepacks/new-year/assets/minecraft/bedrock/flowers/flower_legendary.model",
+      "source_sha256": "46e99dc6f3aefbf11eb8fcc778917bf3c18f9935f05a467dad7efcd2245866a0",
+      "yaw": -35,
+      "pitch": 24,
+      "pose": "idle at 0 seconds",
+      "texture": "simulator:textures/recycler/aurora-bloom.png",
+      "storage": "new-year/recycler/aurora-bloom.png",
+      "sha256": "c5a247b048ecd580fac5b2de2590c561e00e006d89cdaa02b99eae7bbfea1ff4",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        35,
+        8,
+        93,
+        120
+      ]
+    },
+    {
+      "id": "winter-solstice-star",
+      "label": "Звезда солнцестояния",
+      "source": "resourcepacks/new-year/assets/minecraft/bedrock/flowers/flower_mythic.model",
+      "source_sha256": "fb508ff580b5a383b57d58d143798f72fc7f2736b83347114fa96a9859a6d1c9",
+      "yaw": -25,
+      "pitch": 32,
+      "pose": "idle at 0 seconds",
+      "texture": "simulator:textures/recycler/winter-solstice-star.png",
+      "storage": "new-year/recycler/winter-solstice-star.png",
+      "sha256": "93515cc8c2beb8db8c1d84775ee2c5ced96757af011554158afdb28279c39098",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        8,
+        16,
+        120,
+        112
+      ]
+    },
+    {
+      "id": "wood",
+      "label": "Брёвна",
+      "source": "resourcepacks/new-year/assets/minecraft/mcpatcher/cit/resources/wood.png",
+      "source_sha256": "5e0bea5ac83d2ce0625c44bbfe50d8a3911cadd186c834c309db5fb960665e53",
+      "reused_existing_icon": true,
+      "texture": "simulator:textures/recycler/wood.png",
+      "storage": "new-year/recycler/wood.png",
+      "sha256": "81e59c30299c19e6f8341744a8c57e61370593bf0f430751d33bb44f52acbb6c",
+      "size": [
+        128,
+        128
+      ],
+      "bounds": [
+        12,
+        20,
+        116,
+        116
+      ]
+    }
+  ]
+}
