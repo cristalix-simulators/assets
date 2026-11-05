@@ -1,0 +1,33 @@
+{
+  "valid": true,
+  "model_sha256": "24ca2ddfc32bcf8abb2085a0db74397e074fc2adff1b4a2ab2b20cb7c88e4a6e",
+  "stats": {
+    "cube_count": 28,
+    "bone_count": 15,
+    "empty_bones": 1,
+    "zero_thickness_cubes": 13,
+    "texture_size": "128x128",
+    "idle_height_blocks": 2.0000008127179494
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "category": "bone",
+      "message": "Empty Body bone is the required hierarchy and animation root."
+    },
+    {
+      "severity": "info",
+      "category": "cube",
+      "message": "13 source planes are intentional hat, note or costume detail; visibility inspected in four native renders."
+    }
+  ],
+  "checks": {
+    "zip_crc": true,
+    "json_utf8_no_bom": true,
+    "per_face_uv_in_bounds": true,
+    "animation_bones_resolve": true,
+    "idle_loop_bounds_seam": 0.0,
+    "native_preview_reviewed": true,
+    "client_tested": false
+  }
+}
