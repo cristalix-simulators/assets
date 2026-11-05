@@ -1,9 +1,0 @@
-{
-  "valid": true,
-  "zip_crc": true,
-  "entry_count": 131,
-  "token_path": "assets/minecraft/bedrock/beeswarm/token.model",
-  "token_bytes_preserved": true,
-  "sha256": "8b4aeb616dc758ee6c1d0fca3b8aace5087aff533538e2f0691a831492eb4d83",
-  "base_commit": "4977fab09cec4a75399dd3e5741577e15d1e5147"
-}
