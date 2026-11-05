@@ -91,6 +91,33 @@ def scale_export(result, factor):
                         keyframe[key] = scale_position_channel(keyframe[key], factor)
 
 
+def add_choco_blink(geometry, animation):
+    """Blink with the existing eye layer and bridge the original idle seam."""
+    idle = animation['animations']['idle']
+    assert idle['animation_length'] == 4
+    idle['loop'] = True
+    for channels in idle['bones'].values():
+        for channel, keyframes in list(channels.items()):
+            assert isinstance(keyframes, dict)
+            def vector(key):
+                value = keyframes[key]
+                return value['post'] if isinstance(value, dict) else value
+            before, after = vector('3.8'), vector('0.2')
+            kept = {t: value for t, value in keyframes.items() if .2 < float(t) < 3.8}
+            for time, weight in [('3.8', 0), ('3.9', .25), ('4', .5),
+                                 ('0', .5), ('0.1', .75), ('0.2', 1)]:
+                kept[time] = [round(a + (b-a)*weight, 7) for a, b in zip(before, after)]
+            channels[channel] = dict(sorted(kept.items(), key=lambda item: float(item[0])))
+    bones = {bone['name']: bone for bone in geometry['minecraft:geometry'][0]['bones']}
+    eye_center = sum(bones[name]['pivot'][1] for name in ['eyes2', 'eyes3']) / 2
+    compensation = eye_center - bones['eyes']['pivot'][1]
+    timeline = [('0', 1), ('1.6', 1), ('1.68', .025), ('1.74', .025), ('1.86', 1), ('4', 1)]
+    idle['bones']['eyes'] = {
+        'scale': {time: [1, height, 1] for time, height in timeline},
+        'position': {time: [0, round(compensation*(1-height), 7), 0] for time, height in timeline},
+    }
+
+
 def source_jobs():
     with zipfile.ZipFile(ROOT / 'sources/chococat.model') as archive:
         assert archive.testzip() is None
@@ -118,6 +145,7 @@ def source_jobs():
         clip['bones'] = channels
         clean[name.rsplit('.', 1)[-1]] = clip
     animation['animations'] = clean
+    add_choco_blink(geometry, animation)
     (ROOT / 'cat-source-repairs.json').write_bytes(json_bytes(repairs))
     return [
         {'name': 'npc_choco', 'geometry': geometry, 'animation': animation, 'texture': texture},
@@ -147,8 +175,10 @@ def launch():
     raise RuntimeError('Blockbench did not start')
 
 
-def run():
+def run(names=None):
     jobs = source_jobs()
+    if names:
+        jobs = [job for job in jobs if job['name'] in names]
     process, port = launch()
     try:
         with sync_playwright() as pw:
@@ -187,4 +217,10 @@ def run():
 
 
 if __name__ == '__main__':
-    run()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('names', nargs='*', metavar='MODEL')
+    args = parser.parse_args()
+    if set(args.names) - SCALES.keys():
+        parser.error('Available models: ' + ', '.join(SCALES))
+    run(args.names)
