@@ -1,0 +1,40 @@
+{
+  "asset": "E:\\dev\\simulators-assets\\resourcepacks\\alien\\assets\\minecraft\\bedrock\\npc\\npc_miner1.model",
+  "geometry_changed": false,
+  "animations_changed": false,
+  "accessory_pixels_changed": false,
+  "variants": [
+    {
+      "texture": "texture_dwarf",
+      "location": "miner1-npc0",
+      "animation": "sleep",
+      "source": "https://www.minecraftskins.net/dwarf",
+      "author": "Jumble",
+      "source_size": [
+        64,
+        32
+      ],
+      "atlas_size": [
+        1024,
+        512
+      ],
+      "opaque_body_faces": true
+    },
+    {
+      "texture": "texture_miner",
+      "location": "miner2-npc0",
+      "animation": "mine.wall",
+      "source": "https://www.minecraftskins.net/miner",
+      "author": "beginningtwo",
+      "source_size": [
+        64,
+        64
+      ],
+      "atlas_size": [
+        1024,
+        512
+      ],
+      "opaque_body_faces": true
+    }
+  ]
+}
