@@ -6,7 +6,7 @@ import json
 import zipfile
 from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
-from build_models import ROOT, TARGET, launch, json_bytes
+from build_models import ROOT, TARGET, SCALES, launch, json_bytes
 
 
 def read_archive(name):
@@ -39,6 +39,18 @@ def make_sheet():
             sheet.paste(frame, (col * 400, row * 510 + 70), frame)
         draw.text((30, row * 510 + 472), 'Готовая модель из ресурс-пака, нативный рендер Blockbench', font=small, fill='#b9cad5')
     sheet.save(ROOT / 'preview.png')
+    comparison = Image.new('RGB', (1200, 760), '#202933')
+    draw = ImageDraw.Draw(comparison)
+    for blocks in [0, 1, 2]:
+        y = 685 - blocks * 200
+        draw.line((0, y, 1200, y), fill='#536573', width=2)
+        draw.text((15, y - 30), f'{blocks} блок.', font=small, fill='#b9cad5')
+    for index, (name, title) in enumerate([('npc_choco', 'Чоко — ≈1,8 блока'), ('npc_darik', 'Дарик — ≈1,95 блока')]):
+        draw.text((index * 600 + 140, 30), title, font=font, fill='white')
+        frame = Image.open(ROOT / 'previews' / name / 'scale-front.png').convert('RGBA')
+        comparison.paste(frame, (index * 600, 110), frame)
+    draw.text((240, 720), 'Одинаковый масштаб: 200 пикселей = 1 блок', font=small, fill='#b9cad5')
+    comparison.save(ROOT / 'scale-preview.png')
 
 
 def run():
@@ -66,6 +78,7 @@ def run():
                     assert source['animation'] == exported['animation'] and source['time'] == exported['time']
                     differences.extend(abs(a - b) for key in ['min', 'max'] for a, b in zip(source[key], exported[key], strict=True))
                 report['project_roundtrip_max_bounds_error'] = max(differences)
+                report['source_scale'] = SCALES[name]
                 if max(differences) >= 0.002:
                     (ROOT / (name + '-debug.json')).write_bytes(json_bytes({'archive': report, 'project': reference}))
                     ranked = []

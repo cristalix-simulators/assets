@@ -57,10 +57,12 @@ async job => {
     const preview = Preview.selected || Preview.all[0], size = 600;
     const center = bounds.getCenter(new THREE.Vector3()), dimensions = bounds.getSize(new THREE.Vector3());
     const span = Math.max(...dimensions.toArray()) * 1.4;
-    function capture(direction) {
-        const camera = new THREE.OrthographicCamera(-span/2, span/2, span/2, -span/2, .1, 10000);
-        camera.position.copy(center).add(new THREE.Vector3(...direction).normalize().multiplyScalar(500));
-        camera.lookAt(center); camera.updateProjectionMatrix();
+    function capture(direction, fixedScale = false) {
+        const cameraSpan = fixedScale ? 48 : span;
+        const target = fixedScale ? new THREE.Vector3(0, 22, 0) : center;
+        const camera = new THREE.OrthographicCamera(-cameraSpan/2, cameraSpan/2, cameraSpan/2, -cameraSpan/2, .1, 10000);
+        camera.position.copy(target).add(new THREE.Vector3(...direction).normalize().multiplyScalar(500));
+        camera.lookAt(target); camera.updateProjectionMatrix();
         const oldSize = preview.renderer.getSize(new THREE.Vector2()), oldRatio = preview.renderer.getPixelRatio(), oldBackground = Canvas.scene.background;
         const helpers = Canvas.scene.children.filter(o => ['grid_group', 'outline_group'].includes(o.name));
         const visible = helpers.map(o => o.visible); helpers.forEach(o => o.visible = false);
@@ -73,6 +75,7 @@ async job => {
         return data;
     }
     const files = {};
+    if (!job.no_previews) files[job.name + '/scale-front.png'] = capture([0, 0, -1], true);
     if (!job.no_previews) for (const [label, angle] of Object.entries({front: [0, 6, -50], oblique: [28, 16, -45], reverse: [-28, 16, 45], side: [50, 8, 0]})) {
         files[job.name + '/' + label + '.png'] = capture(angle);
     }

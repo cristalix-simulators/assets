@@ -39,6 +39,12 @@ async job => {
     if (Texture.all.length !== 1) throw new Error('Expected one texture');
     Project.geometry_name = job.name;
     for (const cube of Cube.all) if (!Number.isFinite(cube.inflate)) cube.inflate = 0;
+    // Freeze each face's UV before changing physical cube dimensions.
+    // Box UV otherwise derives its atlas layout from the new cube sizes.
+    if (job.scale !== 1) {
+        for (const cube of Cube.all) cube.setUVMode(false);
+        Project.box_uv = false;
+    }
     const geometry = Codecs.bedrock.compile({raw: true});
     // The cat already has Bedrock keyframes. Keep their exact timestamps:
     // re-exporting the imported first clip snaps its 120 Hz keys to 24 Hz.
