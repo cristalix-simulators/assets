@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "zip_entries": 131,
+  "sha1": "1529589ac1cac58483f9a998e922742eb3e92861",
+  "verified_models": [
+    "bee.model",
+    "hive_slot.model",
+    "token.model"
+  ]
+}

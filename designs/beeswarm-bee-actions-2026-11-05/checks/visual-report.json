@@ -1,0 +1,96 @@
+{
+  "models": [
+    {
+      "file": "bee.model",
+      "valid": true,
+      "issues": [
+        {
+          "severity": "info",
+          "category": "bone",
+          "message": "Body and Head are intentional empty hierarchy bones. The face and torso share one cube, so the gathering tilt moves the entire bee."
+        },
+        {
+          "severity": "info",
+          "category": "scale",
+          "message": "The one-block adjustment targets the hive slot shown in the reference. Bee geometry is unchanged."
+        }
+      ],
+      "sha256": "6a14ca8b03b1c512e40a094802dec4ed8f40fc7f84c60de9f2d7e11e15d1d3d0",
+      "stats": {
+        "bones": 19,
+        "cubes": 34,
+        "empty_bones": [
+          "Body",
+          "Head"
+        ],
+        "zero_thickness_planes": 0,
+        "texture_size": [
+          512,
+          512
+        ],
+        "switched_textures": 43,
+        "bounds": {
+          "min": [
+            -8.03167075074767,
+            1.075254393876625,
+            -8.676484736611446
+          ],
+          "max": [
+            8.05313202728902,
+            15.758851873518537,
+            9.745860330760184
+          ],
+          "size": [
+            16.08480277803669,
+            14.683597479641913,
+            18.42234506737163
+          ]
+        }
+      },
+      "native_viewer": "5.2.1",
+      "client_tested": false
+    },
+    {
+      "file": "hive_slot.model",
+      "valid": true,
+      "issues": [
+        {
+          "severity": "info",
+          "category": "cube",
+          "message": "Three original texture planes are deliberately zero thickness; preserved and visually checked."
+        }
+      ],
+      "sha256": "6cc75acf587c7b6bd1030c61afac2acc884e00715e6983fc1a325f23b8cde134",
+      "stats": {
+        "bones": 2,
+        "cubes": 9,
+        "empty_bones": [],
+        "zero_thickness_planes": 3,
+        "texture_size": [
+          128,
+          128
+        ],
+        "switched_textures": 43,
+        "bounds": {
+          "min": [
+            -7.989997714720529,
+            0.5721016309938087,
+            -7.146570024013521
+          ],
+          "max": [
+            7.989997714720528,
+            15.427898369006192,
+            7.146570327758788
+          ],
+          "size": [
+            15.979995429441058,
+            14.855796738012383,
+            14.293140351772308
+          ]
+        }
+      },
+      "native_viewer": "5.2.1",
+      "client_tested": false
+    }
+  ]
+}
