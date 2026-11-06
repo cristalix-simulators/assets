@@ -666,13 +666,13 @@
       "fps": 16,
       "layout": "vertical",
       "cycleSeconds": 2.0,
-      "effect": "Волна по парным петлям ледяного узора",
-      "sha256": "a5d291083661da656c215ca6e37cb12f4b6b867b3dc018dc96563f3ea9694639",
+      "effect": "Расколотый ледяной кристалл раскрывается, морозный импульс проходит по шести ветвям",
+      "sha256": "132b3e2e56c77e6fcd53d14fe57fb8efa147fdc3b940391f2d1c0e1da890b722",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?alienMotion=757066a108a0",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?redesign=20ad6c76fe33",
         "frames": 64,
         "fps": 16,
-        "hash": "757066a108a0940f8592b8af57a04c25e115c8d1"
+        "hash": "20ad6c76fe33a9a7ea9ee48fc5d781c92f1c8583"
       }
     },
     {
