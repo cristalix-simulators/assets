@@ -75,7 +75,9 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 Правила инструментов находятся в `resourcepacks/beeswarm/pack_config.json`.
 
 Готовая модель: `minecraft:bedrock/beeswarm/hive_slot.model`.
-В модели находятся 43 текстуры 128×128; отдельные PNG лежат в `storage/beeswarm/hive_slot/`.
+В модели находятся 43 исходные текстуры 128×128 и дополнительная `texture_empty` —
+сота без пчелы. Для пустого варианта укажите `texturePath: texture_empty`.
+Отдельные PNG лежат в `storage/beeswarm/hive_slot/`; чистая сота — `empty.png`.
 Каталог с номерами текстур: `storage/beeswarm/hive_slot/catalog.json`.
 Слот пропорционально уменьшен и отцентрирован в пределах одного блока:
 габариты с учётом поворотов деталей — 0,999 × 0,928 × 0,893 блока при масштабе 1.

@@ -305,5 +305,14 @@
       "storage_path": "beeswarm/hive_slot/vicious_icon.png",
       "sha256": "996ae2ff019a08169dcf77ec530ef76cf0b4051abc3ffba0a6635dd4dae8a24c"
     }
+  ],
+  "extras": [
+    {
+      "id": "empty",
+      "archive_texture": "texture_empty.png",
+      "storage_path": "beeswarm/hive_slot/empty.png",
+      "sha256": "fd0dc0f73626cbaea7b88494a45ed2890b40a2a3f37ac2f8c41f2945c9553b32",
+      "description": "Сота без пчелы; исходный пустой слот AnolXD."
+    }
   ]
 }
