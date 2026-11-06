@@ -660,19 +660,19 @@
       "group": "Праздничная магия",
       "file": "storage/new-year/aura/animated/winter-heart.png",
       "preview": "storage/new-year/aura/previews/winter-heart.png",
-      "width": 64,
-      "height": 64,
+      "width": 256,
+      "height": 256,
       "frames": 64,
       "fps": 16,
       "layout": "vertical",
       "cycleSeconds": 2.0,
-      "effect": "Расколотый ледяной кристалл раскрывается, морозный импульс проходит по шести ветвям",
-      "sha256": "132b3e2e56c77e6fcd53d14fe57fb8efa147fdc3b940391f2d1c0e1da890b722",
+      "effect": "Светлые ледяные ленты плавно раскрываются с постоянной яркостью",
+      "sha256": "879b5075483ac2a07c620ee4a9fec695e3aaf44eb727b4a324d3040262a9f6ce",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?redesign=20ad6c76fe33",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?smooth=ee9f2c063cf8",
         "frames": 64,
         "fps": 16,
-        "hash": "20ad6c76fe33a9a7ea9ee48fc5d781c92f1c8583"
+        "hash": "ee9f2c063cf8ddb092a9141dcc52b6f529ae7fe0"
       }
     },
     {
