@@ -51,12 +51,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ледяные ветви раскрываются волной от центра к краям",
-      "sha256": "2a993ebbae2740607cb213bdf99d3a37006ec080f78550802e251a94956fd525",
+      "sha256": "1009bd06e52c665e5c4acc87a450a4c2db27ce0a609920d7aded4ff499f46de8",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frost-rosette.png?move=544e8072646e",
+        "path": "${simulator.storage}/new-year/aura/animated/frost-rosette.png?move=64594e4ffb5b",
         "frames": 64,
         "fps": 16,
-        "hash": "544e8072646e6b459a83db2257d167f3bb61b0dc"
+        "hash": "64594e4ffb5baffc860ac985b9f7c78dd8c17607"
       }
     },
     {
@@ -73,12 +73,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Лучи звезды дышат, спутники обходят внешний круг",
-      "sha256": "f99bd95a40ed8b9e5305033e33bca4c326d51fc4b234d5e3a155ee88c631f270",
+      "sha256": "08f2205fea3a1057ad043dd7eb1efbbcea79d011308aca1eeb65c076cce864b5",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/polar-star.png?move=ed9f0fda8237",
+        "path": "${simulator.storage}/new-year/aura/animated/polar-star.png?move=0293fe75295f",
         "frames": 64,
         "fps": 16,
-        "hash": "ed9f0fda82375c1fbc1c4f362963f7b8dfb8bb4e"
+        "hash": "0293fe75295f9fecfb667cce66bf52234ef3e1f3"
       }
     },
     {
@@ -95,12 +95,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Кристаллы поочерёдно растут и ловят блики",
-      "sha256": "21988c5d7589f7aa594d6aef1d99b15e97e66772e4ed0d3c0af2a099abdb3766",
+      "sha256": "4b35cc021b6f0c0c484453bbbc41050533dc06b4bf63f81eb33032e7a633c910",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/ice-crown.png?move=0c55fad063b9",
+        "path": "${simulator.storage}/new-year/aura/animated/ice-crown.png?move=17139feb86cc",
         "frames": 64,
         "fps": 16,
-        "hash": "0c55fad063b96c80d5109238a82162bf4ddd82b9"
+        "hash": "17139feb86ccb52165193e4321dd16296965a0a4"
       }
     },
     {
@@ -117,12 +117,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Кольцевые волны расходятся под узором ледяных трещин",
-      "sha256": "a3c24b8aab8da2a3c15dbbe4590830921fe2a33c64c566aa30af0df89fec9754",
+      "sha256": "5f2d4cc2843b918a31e5ed072dfbbd9a17c400b67d3b1f29925d4d087f344abb",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frozen-lake.png?move=512aba6b6609",
+        "path": "${simulator.storage}/new-year/aura/animated/frozen-lake.png?move=229dddc29d47",
         "frames": 64,
         "fps": 16,
-        "hash": "512aba6b6609c1d6150f68119009c7465b2e4e16"
+        "hash": "229dddc29d472af898adee5e962b1bd7948cac9b"
       }
     },
     {
@@ -139,12 +139,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Два ряда ледяных осколков движутся навстречу друг другу",
-      "sha256": "836896d8db26a74926ec117b3581ec7d1996565d61c00e2166a3742ee48e4c3e",
+      "sha256": "4623163f617e2a52c776897c109ae01b2e69efff5366140e31a2a26bc5171289",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/icicle-wheel.png?move=e3a676e6e32c",
+        "path": "${simulator.storage}/new-year/aura/animated/icicle-wheel.png?move=e9a71065d06d",
         "frames": 64,
         "fps": 16,
-        "hash": "e3a676e6e32ce27f8d02b34c5377e326c1606ed6"
+        "hash": "e9a71065d06d952c24773a1f0beadcbae4ddb1c3"
       }
     },
     {
@@ -161,12 +161,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Две яркие звезды обходят круг, оставляя длинные хвосты",
-      "sha256": "2c7d19175a8da121889970be8451de6f0ce7cb52c1298d4201682977d6c6f16c",
+      "sha256": "a04c054a528646357a41c1690ea0e58f6d84167936a23ef1db1c71013366aaab",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/comet-wishes.png?move=c46f5b9997d8",
+        "path": "${simulator.storage}/new-year/aura/animated/comet-wishes.png?move=22d27d1e18b9",
         "frames": 64,
         "fps": 16,
-        "hash": "c46f5b9997d85686ca5f1ece709691fc5157ea80"
+        "hash": "22d27d1e18b939a0cb65ea000402ba45a078b417"
       }
     },
     {
@@ -183,12 +183,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Восемь ледяных шпилей раскрываются вокруг снежной печати",
-      "sha256": "0316488b670143af8e2b28e17b346370a6ded768303abfb4f855c8dbf080747f",
+      "sha256": "bec24ecab593f2bc144f367c1a6a87193c0b320ceee0f77aca3a8974be74f557",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/ice-palace.png?move=11c47e0771cf",
+        "path": "${simulator.storage}/new-year/aura/animated/ice-palace.png?move=a3e1c4179a51",
         "frames": 64,
         "fps": 16,
-        "hash": "11c47e0771cf285d902d13e26257328997a305b0"
+        "hash": "a3e1c4179a51085a32a5a35ba76a82c0d9b544f3"
       }
     },
     {
@@ -205,12 +205,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Конфетти и серпантин разлетаются из праздничной звезды",
-      "sha256": "98fe10c9397e3a931d44a9a8a6225f1a5612850d4fb5018cbd9a871b85d38491",
+      "sha256": "07eb46223ff0af246c23279196f6a7675b7126e719c20ba94a668528a5516319",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/festive-confetti.png?move=5564559cad39",
+        "path": "${simulator.storage}/new-year/aura/animated/festive-confetti.png?move=85aa303d0bd9",
         "frames": 64,
         "fps": 16,
-        "hash": "5564559cad39f4bbc9688bf5313bccd14ff66a5a"
+        "hash": "85aa303d0bd92adf14430416e5b9f290146964d2"
       }
     },
     {
@@ -227,12 +227,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Прозрачные лепестки раскрываются в двух встречных рядах",
-      "sha256": "43a794b8563d376d0e2fa031f7a48c2442bf6d18f069e7432ea2b8f28c6ddef8",
+      "sha256": "7c9e5d1dd11cca81cf429639af88418b00a24b69e7e257c4a6306e3fde1b42f8",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/glacier-lotus.png?move=3ab8f0412a65",
+        "path": "${simulator.storage}/new-year/aura/animated/glacier-lotus.png?move=87f2f151da42",
         "frames": 64,
         "fps": 16,
-        "hash": "3ab8f0412a6525908a71cf9af6068a1e86ff05d5"
+        "hash": "87f2f151da4231e2c32141d10a81acf86f1aa478"
       }
     },
     {
@@ -249,12 +249,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ступени из снега поднимаются по расширяющейся спирали",
-      "sha256": "846f3fb60060547240ce0518660758c4bc88ee3b8b7864a6f10bf71c7282e518",
+      "sha256": "5dd92d46c6415f5f8cd1573fddf6cb7607a2e84d53c391d65da60beb18a18f03",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/snow-spiral-stair.png?move=ca186a16663b",
+        "path": "${simulator.storage}/new-year/aura/animated/snow-spiral-stair.png?move=ca8a1cb83feb",
         "frames": 64,
         "fps": 16,
-        "hash": "ca186a16663ba7b204bf09d24aae0c047857ff50"
+        "hash": "ca8a1cb83feb943f93992d678a0f5cae0e221bb8"
       }
     },
     {
@@ -271,12 +271,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Четыре узорчатых крыла раскрываются, оставляя ледяную пыль",
-      "sha256": "7d1e9bd461e39fe97fac8fffbfea456577d4d88f0825a152bbf31f38c414797d",
+      "sha256": "2e466a1ffcd0f814ed68159a4239988395d37ba009ec4a02fa9d9d7a5bfeafc6",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frost-butterfly.png?move=2030dc798d2d",
+        "path": "${simulator.storage}/new-year/aura/animated/frost-butterfly.png?move=a78b94994d64",
         "frames": 64,
         "fps": 16,
-        "hash": "2030dc798d2d0757788b998b63c361f6df9fac2a"
+        "hash": "a78b94994d644b628d1b0fd7c4dc8c0110769963"
       }
     },
     {
@@ -293,12 +293,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Шесть крупных льдин покачиваются вокруг треснувшего ледяного ядра",
-      "sha256": "836bb19f42a881798442253c072aa191a5da12f33f51033b8b1e605000b1f63b",
+      "sha256": "4cc4f50168f1be0f63a1a9a805597334d9a21ef46201a333643e5e0818221d35",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/iceberg-cluster.png?move=182a0cc57f44",
+        "path": "${simulator.storage}/new-year/aura/animated/iceberg-cluster.png?move=cef5882c6f80",
         "frames": 64,
         "fps": 16,
-        "hash": "182a0cc57f44ea0381faa95bbc80eee8255952f8"
+        "hash": "cef5882c6f805295def06b6b6926e77115b6f6ab"
       }
     },
     {
@@ -315,12 +315,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Свет струится по разветвлённым корням под снежной печатью",
-      "sha256": "4fe51bd10db38b72336179e9ea01f0141183ae3def593898df0ef26a60c360d5",
+      "sha256": "b1c5369d5c84915b0d3e50f109e81967bb35a9ae77ae6619797211e5835c4634",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frozen-roots.png?move=8e6cfa3e450d",
+        "path": "${simulator.storage}/new-year/aura/animated/frozen-roots.png?move=c3efe9e63541",
         "frames": 64,
         "fps": 16,
-        "hash": "8e6cfa3e450d5f0112cdc9116cdeb119ff544ca7"
+        "hash": "c3efe9e63541f5a5fe2e4138d21cd82b7beddefb"
       }
     },
     {
@@ -337,12 +337,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Четыре волны перекатываются к центру с гребнями из инея",
-      "sha256": "54276a8c8ed64e5b3cf4055771ee44812430f49ba663ca004841094affb5e118",
+      "sha256": "6dde09acca196491995e5969b25f9daaa0246a13d0a4c0d3c601eede51a6f0dd",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frozen-tide.png?move=871d3928dec9",
+        "path": "${simulator.storage}/new-year/aura/animated/frozen-tide.png?move=b97cecd84822",
         "frames": 64,
         "fps": 16,
-        "hash": "871d3928dec9ca0b6f278396ba89709f6b7acb87"
+        "hash": "b97cecd84822b836333fc4637da05d5e900cd275"
       }
     },
     {
@@ -359,12 +359,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Тёплый солнечный круг светится сквозь ледяные лучи",
-      "sha256": "5255f5cf98c6da9edd4bf35ed5ca9044b5e430b0bc84c637beffc6da8301be97",
+      "sha256": "bd1c4938cb5ec180a2543586c5092bab3bf561605dda21fa75c42c8447ce2f15",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-sun.png?move=1624faedaccf",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-sun.png?move=285aac44344c",
         "frames": 64,
         "fps": 16,
-        "hash": "1624faedaccf45b75fa783c132fd28e6652fb241"
+        "hash": "285aac44344c747c3ab26a0c51afc64f1aa3c519"
       }
     },
     {
@@ -381,12 +381,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ленты переплетаются в четыре ромба с бегущими бликами",
-      "sha256": "17ac95bf00fd9612ea7e50988f0947ceacba6f2ef4a420a564b93b0a2628bd4d",
+      "sha256": "9f56a2cb6ab883f45cbbf4f9e3c372230b109015f2ca3aefbce1b12f47621fa1",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/ribbon-diamonds.png?move=b7211e5bd7d2",
+        "path": "${simulator.storage}/new-year/aura/animated/ribbon-diamonds.png?move=63c7e0551004",
         "frames": 64,
         "fps": 16,
-        "hash": "b7211e5bd7d2606200d07136b9e272672f27ef2a"
+        "hash": "63c7e055100457d300450fd32009cf52eea525b5"
       }
     },
     {
@@ -403,12 +403,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Каплевидные подвески раскачиваются и ловят холодные блики",
-      "sha256": "b7fc84dbfe39eecbccf801d697b152e06fe0ee92d4e926c7a7c4de754480e45f",
+      "sha256": "7fca03aec6ead0d7b7c2237f14c55fcd8e7831906d41f2df9db5cd41acba1842",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/glass-teardrops.png?move=347b9a8e870b",
+        "path": "${simulator.storage}/new-year/aura/animated/glass-teardrops.png?move=04efa4d70d28",
         "frames": 64,
         "fps": 16,
-        "hash": "347b9a8e870bbcbd0f875e1ed7420c7264df9f7e"
+        "hash": "04efa4d70d287e67981eac6fc11ed7fcdb87cdbf"
       }
     },
     {
@@ -425,12 +425,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Кружевные петли расходятся вокруг вышитой снежинки",
-      "sha256": "bb1cd08003ca43dbc3ab67664ef4e65d0626489fc75f90e29cc5adaa1963b8f2",
+      "sha256": "2ac6d233acb553aa1a44aaac45087193d78c0999d4b656968bb145160306b440",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/frost-lace.png?move=9015f9bed0ea",
+        "path": "${simulator.storage}/new-year/aura/animated/frost-lace.png?move=638faa746d68",
         "frames": 64,
         "fps": 16,
-        "hash": "9015f9bed0eaafeab9273e15a45ce16c46968049"
+        "hash": "638faa746d6814dbb9c3983a40b69d8c5b45f552"
       }
     },
     {
@@ -447,12 +447,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Звезда мерцает над расходящимися ярусами еловой розетки",
-      "sha256": "f8625568fa6dc9e70b1705d0755193475fa5594e6040df513f259845f04b596b",
+      "sha256": "7f79b9cd7047cd4a07fd7b5027648caf775499c3f367bc9e6ed94dbaa570f7ae",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/tree-topper.png?move=eb934c42e780",
+        "path": "${simulator.storage}/new-year/aura/animated/tree-topper.png?move=444e6e2fe440",
         "frames": 64,
         "fps": 16,
-        "hash": "eb934c42e7800c13563f371c2593122a9f33fca4"
+        "hash": "444e6e2fe440ee4a96d510b70f29e0fa1b140e95"
       }
     },
     {
@@ -469,12 +469,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Нити сматываются с четырёх катушек и складываются в звезду",
-      "sha256": "156c964718a6441559113040f6574a95570a9e46846e05a327c724b684c723d1",
+      "sha256": "f4b154def5f8491b2ab5ee5ed1c15dc5424f97db3973f9bd9e1fae5e1ababd4e",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/spool-of-wishes.png?move=92431248908d",
+        "path": "${simulator.storage}/new-year/aura/animated/spool-of-wishes.png?move=34603a216dca",
         "frames": 64,
         "fps": 16,
-        "hash": "92431248908df597a1c777c80c817704f04c838d"
+        "hash": "34603a216dcaa685ec9ea73ac8dc2ea3708cd8e1"
       }
     },
     {
@@ -491,12 +491,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ноты кружатся вокруг золотого ключа и дрожащих музыкальных линий",
-      "sha256": "ccb3e5b23d8ff6e63cd5931aa9fa13c540a951bf4d1ffb986980a36d798b074c",
+      "sha256": "df0777d30a80bdfbba2acb3838e909f18a49e9e2ac44aedac68ff75144ae0438",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/music-box.png?move=163785a431bc",
+        "path": "${simulator.storage}/new-year/aura/animated/music-box.png?move=1fe19b36659e",
         "frames": 64,
         "fps": 16,
-        "hash": "163785a431bc03902cbae77c39daa0067f98076b"
+        "hash": "1fe19b36659ea6ddf1198b181d914b9b89b9f938"
       }
     },
     {
@@ -513,12 +513,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Звёзды падают по диагонали и исчезают в снежном полумесяце",
-      "sha256": "af6ddae2bb4e3569e6a4b6fc58c7273d005d90f2d89c42bd4e09041605f155fc",
+      "sha256": "a921a59e809ffcb08c5f12ed6b5c6b44ffb6ad6c9a624b5d3c2b9b387284a4d2",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-starfall.png?move=4623fe63752d",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-starfall.png?move=bd5bc534e555",
         "frames": 64,
         "fps": 16,
-        "hash": "4623fe63752d7e162db6bf80ecea0d38700f235b"
+        "hash": "bd5bc534e555df0cddd7c4634eb8f7ae4856d18a"
       }
     },
     {
@@ -535,12 +535,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Семь звёзд соединяются световыми нитями и поочерёдно вспыхивают",
-      "sha256": "6131588c1300e357d2034ae62d5afd9c2f5fa5468b7b0c01926589c7595e3d80",
+      "sha256": "319d23a9974e38a1c060685b73519c23683f0b9d865a82b6eb1723c429026255",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/seven-wishes.png?move=253502d72079",
+        "path": "${simulator.storage}/new-year/aura/animated/seven-wishes.png?move=4c5daa495a34",
         "frames": 64,
         "fps": 16,
-        "hash": "253502d72079beeca027a3c5cd126b1613c2699b"
+        "hash": "4c5daa495a340a52694862dad1c25f7b1431bd23"
       }
     },
     {
@@ -557,12 +557,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Петли туманности пульсируют вокруг россыпи ледяных звёзд",
-      "sha256": "6eb8ca8b7423771d07408539a77dbc9da6a7b88b5c4143e9e1caebaf98e84cdf",
+      "sha256": "ef0c6b7113c7e62fb6a25ec8e87e964eacbe12d75b14e63a945838a2ce9b8d4a",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-nebula.png?move=7e1dabba819f",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-nebula.png?move=b94e98e51b37",
         "frames": 64,
         "fps": 16,
-        "hash": "7e1dabba819f3a9e77655855a7873a579646fa2c"
+        "hash": "b94e98e51b373befae6bad6daca391b37d180ef0"
       }
     },
     {
@@ -579,12 +579,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Три шестигранника вращаются внутри кольца полярных звёзд",
-      "sha256": "87151126ea9e03d9876ea648e4eaea88862c661c21781ad5d94f9be1186e73e3",
+      "sha256": "2b97b7f452f151749370b4c7d16bf7aea090227d61c5c21fdd12ed9d359577af",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/north-portal.png?move=3b3f7d6d1aa6",
+        "path": "${simulator.storage}/new-year/aura/animated/north-portal.png?move=25c0c6891bea",
         "frames": 64,
         "fps": 16,
-        "hash": "3b3f7d6d1aa6bc136c0b90ea96254a496a701820"
+        "hash": "25c0c6891bea9e6f7bf01bfad1c8de0ec25c05c6"
       }
     },
     {
@@ -601,12 +601,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Три ленты серпантина завиваются вокруг россыпи конфетти",
-      "sha256": "0cd470beb1e0687dd791fc3a52abeb219e8802c2d4d518fc4aa942f2350c449c",
+      "sha256": "1e47b45460fc17f92a4f72288c2af9bf7b20f315946e3d10881c7574e9ca5673",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/confetti-vortex.png?move=e43e26952605",
+        "path": "${simulator.storage}/new-year/aura/animated/confetti-vortex.png?move=f0b0ea2c0615",
         "frames": 64,
         "fps": 16,
-        "hash": "e43e269526051eee190e8ba504e1b4c2445112ff"
+        "hash": "f0b0ea2c0615ded8dc65403755195833108d7389"
       }
     },
     {
@@ -623,12 +623,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Золотые песчинки вращаются между двумя раскрывающимися чашами",
-      "sha256": "df796e7de3d12e029a04826326c578c7297d60e3aa128088fe2a3034d5a98be7",
+      "sha256": "729763d8bbc142ebfdc51738390aa5f50196093eae50ea14a4ba647d227728be",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/golden-hourglass.png?move=927a471469a1",
+        "path": "${simulator.storage}/new-year/aura/animated/golden-hourglass.png?move=284466665b62",
         "frames": 64,
         "fps": 16,
-        "hash": "927a471469a1c91224d667e4fc66e4153cefc7d4"
+        "hash": "284466665b624534199bc2ee1c37b4960028a325"
       }
     },
     {
@@ -645,12 +645,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Восемь красно-золотых лепестков раскрываются между еловыми узорами",
-      "sha256": "d15f065fd57265e0f8277ff03c951420142e9ed360d222a5f2c1483d5bd689a4",
+      "sha256": "388eea7e5c30f4c85afd50e68001e903da89d884518484c12f1102fb3cf3c051",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/festive-mandala.png?move=c9fc680ac836",
+        "path": "${simulator.storage}/new-year/aura/animated/festive-mandala.png?move=a75918df91a0",
         "frames": 64,
         "fps": 16,
-        "hash": "c9fc680ac8366a63e135797b23b55a6241b9fae8"
+        "hash": "a75918df91a00d90e005481667dd933db43b4f3e"
       }
     },
     {
@@ -667,12 +667,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ледяное сердце пульсирует среди розовых искр и снежинок",
-      "sha256": "c2a00a0786bb6d5dc6207fc0a9169fd5b0ceb72eeecac7cb69999182c69817ce",
+      "sha256": "f7e00303882b534ed397830b4bd3c0b31a6da83bfabf873d13e8279d02929188",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?move=38ab2d3d396c",
+        "path": "${simulator.storage}/new-year/aura/animated/winter-heart.png?move=15a3c4d02662",
         "frames": 64,
         "fps": 16,
-        "hash": "38ab2d3d396cbdf461d171aaca042a19cb19f35f"
+        "hash": "15a3c4d02662e46d93f28a78d5f1aab3fcd0839e"
       }
     },
     {
@@ -689,12 +689,12 @@
       "layout": "vertical",
       "cycleSeconds": 4.0,
       "effect": "Ёлочка сияет в золотой арке, огни и падающие звёзды сменяют друг друга",
-      "sha256": "8ef97f37668eaf3e54387bf8d69ba9af0310706f291a5c963d98c695dd8f4871",
+      "sha256": "6b9dc6699c93fd35d91b991761c47a5820fa494f1c31606cd6ccf23d2c276a85",
       "textureDisplay": {
-        "path": "${simulator.storage}/new-year/aura/animated/hundred-wishes-tree.png?move=b38d884ee215",
+        "path": "${simulator.storage}/new-year/aura/animated/hundred-wishes-tree.png?move=9edddbda5a4f",
         "frames": 64,
         "fps": 16,
-        "hash": "b38d884ee2154943b065f0d51e3616eaabe29b5f"
+        "hash": "9edddbda5a4f5da6e322c665f033b64ca71ddf00"
       }
     }
   ]
