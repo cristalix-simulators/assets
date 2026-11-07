@@ -1,0 +1,11 @@
+{
+  "id": "boots_04",
+  "source": {
+    "name": "mekanism-source",
+    "sourceEntry": "assets/mekanism/models/item/left_free_runner.json"
+  },
+  "intendedBodyPart": "left_leg + right_leg",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

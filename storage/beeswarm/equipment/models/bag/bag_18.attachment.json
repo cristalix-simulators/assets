@@ -1,0 +1,17 @@
+{
+  "id": "bag_18",
+  "source": {
+    "name": "Backpack Club",
+    "url": "https://modrinth.com/mod/backpack-club",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "author": "Wteviuqo"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

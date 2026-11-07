@@ -1,0 +1,11 @@
+{
+  "id": "belt_01",
+  "source": {
+    "name": "utility-belt-source",
+    "sourceEntry": null
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

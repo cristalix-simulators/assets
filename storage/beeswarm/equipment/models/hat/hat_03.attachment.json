@@ -1,0 +1,11 @@
+{
+  "id": "hat_03",
+  "source": {
+    "name": "simple-hats",
+    "sourceEntry": "assets/simplehats/models/item/sombrero.json"
+  },
+  "intendedBodyPart": "head",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}
