@@ -1,0 +1,17 @@
+{
+  "id": "bag_20",
+  "source": {
+    "name": "Backpacked: Mind Palace",
+    "url": "https://modrinth.com/mod/backpacked-mind-palace",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "author": "TiFG8Psc"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

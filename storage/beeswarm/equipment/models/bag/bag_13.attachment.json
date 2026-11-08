@@ -1,0 +1,17 @@
+{
+  "id": "bag_13",
+  "source": {
+    "name": "Wet Backapacks",
+    "url": "https://modrinth.com/mod/wet-backapacks",
+    "license": {
+      "id": "LGPL-2.1-or-later",
+      "name": "GNU Lesser General Public License v2.1 or later",
+      "url": " https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+    },
+    "author": "tvRchWDU"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bag_16",
+  "source": {
+    "name": "guita's Backpacks",
+    "url": "https://modrinth.com/mod/guitas-backpacks",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "author": "SaapNZcO"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

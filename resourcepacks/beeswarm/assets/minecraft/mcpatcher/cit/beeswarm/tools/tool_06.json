@@ -1,250 +1,87 @@
 {
-  "credit": "Tactical 3D Tools PvP X Simply Swords by BishopMCNuggets; CC-BY-4.0",
   "texture_size": [
     32,
-    128
-  ],
-  "textures": {
-    "0": "./tool_06",
-    "particle": "./tool_06"
-  },
-  "elements": [
-    {
-      "from": [
-        0,
-        -1,
-        7
-      ],
-      "to": [
-        2,
-        21,
-        8
-      ],
-      "rotation": {
-        "angle": -45,
-        "axis": "z",
-        "origin": [
-          0,
-          0,
-          0
-        ]
-      },
-      "faces": {
-        "north": {
-          "uv": [
-            7.5,
-            5,
-            8.5,
-            16
-          ],
-          "texture": "#0"
-        },
-        "east": {
-          "uv": [
-            7,
-            5,
-            7.5,
-            16
-          ],
-          "texture": "#0"
-        },
-        "south": {
-          "uv": [
-            9,
-            5,
-            10,
-            16
-          ],
-          "texture": "#0"
-        },
-        "west": {
-          "uv": [
-            8.5,
-            5,
-            9,
-            16
-          ],
-          "texture": "#0"
-        },
-        "up": {
-          "uv": [
-            8.5,
-            5,
-            7.5,
-            4.5
-          ],
-          "texture": "#0"
-        },
-        "down": {
-          "uv": [
-            9.5,
-            4.5,
-            8.5,
-            5
-          ],
-          "texture": "#0"
-        }
-      }
-    },
-    {
-      "from": [
-        0.995,
-        18.995,
-        3.995
-      ],
-      "to": [
-        1.005,
-        28.005,
-        11.005
-      ],
-      "rotation": {
-        "angle": -45,
-        "axis": "z",
-        "origin": [
-          0,
-          0,
-          0.5
-        ]
-      },
-      "faces": {
-        "north": {
-          "uv": [
-            7.5,
-            5.5,
-            8.5,
-            16
-          ],
-          "texture": "#0"
-        },
-        "east": {
-          "uv": [
-            9,
-            0,
-            12.5,
-            4.5
-          ],
-          "texture": "#0"
-        },
-        "south": {
-          "uv": [
-            16,
-            0,
-            16,
-            4.5
-          ],
-          "texture": "#0"
-        },
-        "west": {
-          "uv": [
-            12.5,
-            0,
-            16,
-            4.5
-          ],
-          "texture": "#0"
-        },
-        "up": {
-          "uv": [
-            12.5,
-            0,
-            12.5,
-            -3.5
-          ],
-          "texture": "#0"
-        },
-        "down": {
-          "uv": [
-            12.5,
-            -3.5,
-            12.5,
-            0
-          ],
-          "texture": "#0"
-        }
-      }
-    }
+    32
   ],
   "display": {
     "thirdperson_righthand": {
       "rotation": [
-        -45,
-        -90,
+        65,
+        90,
         0
       ],
       "translation": [
-        -1,
-        3.32,
-        1
+        -0.0,
+        0.507142,
+        1.087569
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
       ]
     },
     "thirdperson_lefthand": {
       "rotation": [
-        -45,
+        65,
         90,
         0
       ],
       "translation": [
-        0,
-        3.32,
-        1
+        -0.0,
+        0.507142,
+        1.087569
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
       ]
     },
     "firstperson_righthand": {
       "rotation": [
-        -50,
-        -90,
-        25
+        -5,
+        90,
+        0
       ],
       "translation": [
-        0.5,
-        4,
-        1.13
+        -1.0,
+        2.896575,
+        0.92156
       ],
       "scale": [
-        0.4,
-        0.4,
-        0.4
+        0.8999999999999999,
+        0.8999999999999999,
+        0.8999999999999999
       ]
     },
     "firstperson_lefthand": {
       "rotation": [
-        -50,
+        -5,
         90,
-        -25
+        0
       ],
       "translation": [
-        0.5,
-        4,
-        1.13
+        -1.0,
+        2.896575,
+        0.92156
       ],
       "scale": [
-        0.4,
-        0.4,
-        0.4
+        0.8999999999999999,
+        0.8999999999999999,
+        0.8999999999999999
       ]
     },
     "ground": {
       "rotation": [
-        0,
-        0,
-        90
+        45,
+        45,
+        0
       ],
       "translation": [
         0,
-        9.75,
-        0
-      ]
-    },
-    "gui": {
-      "rotation": [
-        -116.62,
-        -31.88,
-        -74.8
-      ],
-      "translation": [
-        -1,
-        -0.75,
-        0
+        0,
+        -1
       ],
       "scale": [
         0.6,
@@ -252,16 +89,50 @@
         0.6
       ]
     },
-    "fixed": {
+    "gui": {
+      "scale": [
+        1.163021,
+        1.163021,
+        1.163021
+      ],
+      "translation": [
+        -3.844379,
+        -3.896756,
+        0
+      ],
       "rotation": [
-        90,
+        22.5,
+        -170,
+        40
+      ]
+    },
+    "head": {
+      "rotation": [
         -45,
-        135
+        90,
+        0
       ],
       "translation": [
         0,
+        4,
+        -4
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
         0,
-        -2.25
+        0,
+        45
+      ],
+      "translation": [
+        4,
+        -4,
+        -1
       ],
       "scale": [
         2,
@@ -269,5 +140,132 @@
         2
       ]
     }
-  }
+  },
+  "credit": "Fractures 3D; https://modrinth.com/resourcepack/fractures-3d",
+  "textures": {
+    "sickle": "minecraft:beeswarm/equipment/external/fractures/iron_sickle_model",
+    "particle": "minecraft:beeswarm/equipment/external/fractures/iron_sickle_model"
+  },
+  "elements": [
+    {
+      "name": "blade",
+      "from": [
+        4.5,
+        10,
+        7.98
+      ],
+      "to": [
+        11.5,
+        18,
+        8.02
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            5.5,
+            4
+          ],
+          "texture": "#sickle"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            0,
+            2,
+            4
+          ],
+          "texture": "#sickle"
+        }
+      }
+    },
+    {
+      "name": "handle",
+      "from": [
+        7.5,
+        5,
+        7.5
+      ],
+      "to": [
+        8.5,
+        11,
+        8.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            0.5,
+            1,
+            3.5
+          ],
+          "texture": "#sickle"
+        },
+        "east": {
+          "uv": [
+            0,
+            0.5,
+            0.5,
+            3.5
+          ],
+          "texture": "#sickle"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            0.5,
+            2,
+            3.5
+          ],
+          "texture": "#sickle"
+        },
+        "west": {
+          "uv": [
+            1,
+            0.5,
+            1.5,
+            3.5
+          ],
+          "texture": "#sickle"
+        },
+        "up": {
+          "uv": [
+            1,
+            0.5,
+            0.5,
+            0
+          ],
+          "texture": "#sickle"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            0,
+            1,
+            0.5
+          ],
+          "texture": "#sickle"
+        }
+      }
+    }
+  ]
 }
