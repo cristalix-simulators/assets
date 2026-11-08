@@ -78,6 +78,10 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 В модели находятся 43 исходные текстуры 128×128 и дополнительная `texture_empty` —
 сота без пчелы. Для пустого варианта укажите `texturePath: texture_empty`.
 Отдельные PNG лежат в `storage/beeswarm/hive_slot/`; чистая сота — `empty.png`.
+
+Метки способностей: `minecraft:bedrock/beeswarm/mark.model` — табличка на столбе,
+перенесённая из старых Java-моделей `pollen-mark-model.json` и `honey-mark-model.json`.
+Текстуры: `pollen-mark` (по умолчанию, также `texture`) и `honey-mark`.
 Каталог с номерами текстур: `storage/beeswarm/hive_slot/catalog.json`.
 Слот пропорционально уменьшен и отцентрирован в пределах одного блока:
 габариты с учётом поворотов деталей — 0,999 × 0,928 × 0,893 блока при масштабе 1.
