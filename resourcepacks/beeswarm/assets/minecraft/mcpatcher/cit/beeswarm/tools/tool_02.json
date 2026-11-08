@@ -429,70 +429,70 @@
   "display": {
     "thirdperson_righthand": {
       "rotation": [
-        -10,
-        -90,
+        70,
+        90,
         0
       ],
       "translation": [
-        0,
-        3,
-        0.25
+        -0.0,
+        2.7088,
+        7.442366
       ],
       "scale": [
-        0.6,
-        0.6,
-        0.6
+        0.72,
+        0.72,
+        0.72
       ]
     },
     "thirdperson_lefthand": {
       "rotation": [
-        -10,
+        70,
         90,
         0
       ],
       "translation": [
-        0,
-        3,
-        0.25
+        -0.0,
+        2.7088,
+        7.442366
       ],
       "scale": [
-        0.6,
-        0.6,
-        0.6
+        0.72,
+        0.72,
+        0.72
       ]
     },
     "firstperson_righthand": {
       "rotation": [
-        20,
-        -90,
-        0
-      ],
-      "translation": [
-        2,
-        3.25,
-        0
-      ],
-      "scale": [
-        0.6,
-        0.6,
-        0.6
-      ]
-    },
-    "firstperson_lefthand": {
-      "rotation": [
-        20,
+        0,
         90,
         0
       ],
       "translation": [
-        2,
-        3.25,
-        0
+        -1.0,
+        7.94,
+        1.0
       ],
       "scale": [
-        0.6,
-        0.6,
-        0.6
+        0.54,
+        0.54,
+        0.54
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -1.0,
+        7.94,
+        1.0
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
       ]
     },
     "ground": {
