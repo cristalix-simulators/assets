@@ -51,5 +51,47 @@
     "sounds": [
       "alien_mining_hit"
     ]
+  },
+  "alien_ether_sell": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_ether_sell"
+    ]
+  },
+  "alien_slot_place": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_slot_place"
+    ]
+  },
+  "alien_slot_remove": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_slot_remove"
+    ]
+  },
+  "alien_ore_load": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_ore_load"
+    ]
+  },
+  "alien_recycler_success": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_recycler_success"
+    ]
+  },
+  "alien_recycler_idle": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_recycler_idle"
+    ]
   }
 }
