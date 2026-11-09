@@ -244,5 +244,53 @@
     "sounds": [
       "nye/ui_click"
     ]
+  },
+  "nye.npc_click": {
+    "category": "master",
+    "sounds": [
+      "nye/npc_click"
+    ]
+  },
+  "nye.notification": {
+    "category": "master",
+    "sounds": [
+      "nye/notification"
+    ]
+  },
+  "nye.interface_button_click": {
+    "category": "master",
+    "sounds": [
+      "nye/interface_button_click"
+    ]
+  },
+  "nye.santa_gift_fall": {
+    "category": "master",
+    "sounds": [
+      "nye/santa_gift_fall"
+    ]
+  },
+  "nye.santa_flight": {
+    "category": "master",
+    "sounds": [
+      "nye/santa_flight"
+    ]
+  },
+  "nye.gift_roll_reward": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_roll_reward"
+    ]
+  },
+  "nye.gift_roll_spin": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_roll_spin"
+    ]
+  },
+  "nye.gift_confetti_burst": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_confetti_burst"
+    ]
   }
 }

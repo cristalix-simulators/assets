@@ -1,0 +1,74 @@
+[
+  {
+    "id": "minecraft:nye.npc_click",
+    "file": "nye/npc_click.ogg",
+    "purpose": "Нажатие на NPC",
+    "selection": "Клики · 003",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "license_note": "Kenney Interface · CC0 · click_003",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+  },
+  {
+    "id": "minecraft:nye.notification",
+    "file": "nye/notification.ogg",
+    "purpose": "Уведомление (первый Notify в подборке)",
+    "selection": "Notify",
+    "source": "https://freesound.org/people/heyheytheree/sounds/871924/",
+    "license_note": "heyheytheree · CC BY 4.0 · синтезированный звук · превью",
+    "sha256": "587eb91c10567dbf14defc7f36d82f640ea57dc9294ab629cb85ea79f7baa172"
+  },
+  {
+    "id": "minecraft:nye.interface_button_click",
+    "file": "nye/interface_button_click.ogg",
+    "purpose": "Нажатие кнопки интерфейса",
+    "selection": "Pop",
+    "source": "https://freesound.org/people/heyheytheree/sounds/871926/",
+    "license_note": "heyheytheree · CC BY 4.0 · синтезированный звук · превью",
+    "sha256": "d709e3d4925e84127722e911a4250e5963b564bb64d4cf655740737df5f84fd8"
+  },
+  {
+    "id": "minecraft:nye.santa_gift_fall",
+    "file": "nye/santa_gift_fall.ogg",
+    "purpose": "Падение подарка Санты",
+    "selection": "Воздушный бросок",
+    "source": "Новый вариант · DJT4NN3R · CC0 · превью Freesound",
+    "license_note": "Новый вариант · DJT4NN3R · CC0 · превью Freesound",
+    "sha256": "7419b4838551bcb655d33caa6aec87ab6b1206210abf140792be04818e2b7a75"
+  },
+  {
+    "id": "minecraft:nye.santa_flight",
+    "file": "nye/santa_flight.ogg",
+    "purpose": "Полёт Санты",
+    "selection": "Бубенцы из storage",
+    "source": "Уже есть в storage · для сравнения",
+    "license_note": "Уже есть в storage · для сравнения",
+    "sha256": "60c77651378178999607857f056b1be9d97abd0b06576e727a834e58748764b9"
+  },
+  {
+    "id": "minecraft:nye.gift_roll_reward",
+    "file": "nye/gift_roll_reward.ogg",
+    "purpose": "Выпадение подарка из ролла",
+    "selection": "Стекло · 004",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "license_note": "Kenney Interface · CC0 · glass_004",
+    "sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766"
+  },
+  {
+    "id": "minecraft:nye.gift_roll_spin",
+    "file": "nye/gift_roll_spin.ogg",
+    "purpose": "Кручение ролла подарка",
+    "selection": "1. Только кручение",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "license_note": "Kenney · CC0 · монтаж tick_001 + confirmation_001 · пример тайминга с замедлением",
+    "sha256": "eaabbb26a9d514a5770289a84363ef88e26bf266c4a2d8f68859358dd0432fe9"
+  },
+  {
+    "id": "minecraft:nye.gift_confetti_burst",
+    "file": "nye/gift_confetti_burst.ogg",
+    "purpose": "Хлопушка подарка / окончание ивента с мешком",
+    "selection": "БАМ — пушка с конфетти",
+    "source": "https://sfxmint.com/sounds/party-popper-01",
+    "license_note": "Новый вариант · SFXMint · CC0 · AI-сгенерированный эффект",
+    "sha256": "ee181100bf1651754316dab45e6de1e4a1dac4c82f1bee88d468ef5f2e8faa25"
+  }
+]
