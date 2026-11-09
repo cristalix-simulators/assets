@@ -30,5 +30,26 @@
     "sounds": [
       "am6_laser_beam_wind_sfx_1"
     ]
+  },
+  "alien_notification": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_notification"
+    ]
+  },
+  "alien_merge_success": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_merge_success"
+    ]
+  },
+  "alien_mining_hit": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_mining_hit"
+    ]
   }
 }
