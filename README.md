@@ -140,6 +140,13 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 Полный каталог и PNG — в `storage/beeswarm/token/`.
 Анимации: `idle` — 5 секунд, зациклена; `collect` — 1,5 секунды, однократно.
 
+### Иконки баффов способностей
+
+Плоские иконки 32×32 для HUD баффов: `resourcepacks/beeswarm/assets/simulator/textures/buff/ability/`,
+перенесены из старого `textures/effect/ability/` (без `template.png`). Подкаталоги `bean`,
+`easter`, `morph` и `vicious` сохранены. В конфиге способности указываются в
+`buffTextureDisplay.path`, например `simulator:textures/buff/ability/focus.png`.
+
 Исходник Blockbench, превью и проверки хранятся локально в
 `designs/beeswarm-tokens-2026-11-05/` (каталог не публикуется в Git).
 Переключение текстур и анимации проверены
