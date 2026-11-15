@@ -304,6 +304,22 @@
       "archive_texture": "texture_43.png",
       "storage_path": "beeswarm/hive_slot/vicious_icon.png",
       "sha256": "996ae2ff019a08169dcf77ec530ef76cf0b4051abc3ffba0a6635dd4dae8a24c"
+    },
+    {
+      "id": "windy",
+      "texture_id": 44,
+      "archive_texture": "texture_44.png",
+      "storage_path": "beeswarm/hive_slot/windy_icon.png",
+      "sha256": "bc81f847fb0c3784557bc511b55c9abda3add82f653dfeecb21b35917bdc7d74",
+      "source": "basic_icon.png frame + new face drawn via Codex image_gen"
+    },
+    {
+      "id": "electro",
+      "texture_id": 45,
+      "archive_texture": "texture_45.png",
+      "storage_path": "beeswarm/hive_slot/electro_icon.png",
+      "sha256": "57355d5068ca2dd8d250ccd016a449c85c8e704c6c3293a16707500c6ae5519f",
+      "source": "basic_icon.png frame + new face drawn via Codex image_gen"
     }
   ],
   "extras": [

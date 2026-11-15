@@ -892,6 +892,46 @@
       ],
       "sha256": "d89fabdcc4e8dae3ec4d7702120ef86dbbf4d356bd906703f6d7b18195173ed5",
       "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "windy",
+      "texture_id": 44,
+      "texture_key": "texture_44",
+      "archive_texture": "texture_44.png",
+      "storage_path": "beeswarm/bee/texture_44.png",
+      "source": "storage/beeswarm/hive_slot/windy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "palette": [
+        "#dfe8ef",
+        "#768aa0"
+      ],
+      "sha256": "7048d4c93fd9d43259ad44cb584e2d047e62a913e0aff0eaf36f35fcfeb96c44",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "electro",
+      "texture_id": 45,
+      "texture_key": "texture_45",
+      "archive_texture": "texture_45.png",
+      "storage_path": "beeswarm/bee/texture_45.png",
+      "source": "storage/beeswarm/hive_slot/electro_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "palette": [
+        "#1a3fa8",
+        "#f2cc3a"
+      ],
+      "sha256": "908472481dd04b3984143edc579d0b5ded6c49a4b968284d0d589224770b6200",
+      "face_remap": "Torso north face, native UV island"
     }
   ],
   "excluded": [
