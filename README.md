@@ -133,7 +133,8 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 ### Токены BeeSwarm
 
 Одна общая модель: `minecraft:bedrock/beeswarm/token.model`.
-Внутри 54 текстуры токенов из `resource-pack-5.0.0-1.zip`, а также исходный шаблон
+Внутри 54 текстуры токенов из `resource-pack-5.0.0-1.zip`, новые `tornado`, `electro-field`,
+`lightning-strike` и `blue-pulse` (синий вариант `red-pulse`), а также исходный шаблон
 и резервный дубль. Геометрия всех исходных токенов одинакова: 17 кубов; PNG 32×32
 и анимации перенесены без изменений.
 
@@ -146,8 +147,14 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 
 Плоские иконки 32×32 для HUD баффов: `resourcepacks/beeswarm/assets/simulator/textures/buff/ability/`,
 перенесены из старого `textures/effect/ability/` (без `template.png`). Подкаталоги `bean`,
-`easter`, `morph` и `vicious` сохранены. В конфиге способности указываются в
+`easter`, `morph` и `vicious` сохранены. Добавлены `tornado`, `electro-field`,
+`lightning-strike` и `blue-pulse` — те же PNG, что и в токенах.
+В конфиге способности указываются в
 `buffTextureDisplay.path`, например `simulator:textures/buff/ability/focus.png`.
+
+Иконки разделов инвентаря 32×32: `simulator:textures/menu/menu_bee.png` (пчелиные
+предметы: угощения, royal jelly, яйца) и `simulator:textures/menu/menu_equipment.png`
+(инструменты, одежда, спринклер).
 
 Исходник Blockbench, превью и проверки хранятся локально в
 `designs/beeswarm-tokens-2026-11-05/` (каталог не публикуется в Git).

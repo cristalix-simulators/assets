@@ -8,7 +8,7 @@
     32,
     32
   ],
-  "variant_count": 54,
+  "variant_count": 58,
   "extra_texture_count": 2,
   "animations": {
     "idle": {
@@ -560,6 +560,42 @@
       "source_texture_entry": "yellow-bean.png",
       "sha256": "a12d74fc6cb5d5fd3d56955d6d84ca4e3e6eaffbb33fc72c2d9a462c7c25d1e2",
       "rgba_sha256": "212aa574bcec84a91163b731d0296466812e3757cfd9c1a77902b7bb40c82ba0"
+    },
+    {
+      "id": "tornado",
+      "texture_key": "tornado",
+      "archive_texture": "tornado.png",
+      "storage_path": "beeswarm/token/tornado.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen (tornado symbol hand-placed)",
+      "sha256": "5f7d557c1d3c80690b857ac83a77d9b38f9a35e282382cb333fff19b00675781",
+      "rgba_sha256": "25cb8a7e842f8134a3cdff41c15371eb29fc332de84325c79bad63e121d5bd58"
+    },
+    {
+      "id": "electro-field",
+      "texture_key": "electro-field",
+      "archive_texture": "electro-field.png",
+      "storage_path": "beeswarm/token/electro-field.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen",
+      "sha256": "4e8f82b20a0e39808bbc06724855c4a77b805cdb1812fa3277343069cfa91056",
+      "rgba_sha256": "b96f441533ce0d90d0052df48dfd1e291fbb181db5bbfbaacaa00d074c4a049b"
+    },
+    {
+      "id": "lightning-strike",
+      "texture_key": "lightning-strike",
+      "archive_texture": "lightning-strike.png",
+      "storage_path": "beeswarm/token/lightning-strike.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen",
+      "sha256": "c53ca277ae9fc2faafcaa1424b233538deee079f1864173cc4bdb0324c49c8ad",
+      "rgba_sha256": "e2f2d0377a6af68eda140494504aa878cb53ee38c48c86f96a3cefc95906195f"
+    },
+    {
+      "id": "blue-pulse",
+      "texture_key": "blue-pulse",
+      "archive_texture": "blue-pulse.png",
+      "storage_path": "beeswarm/token/blue-pulse.png",
+      "source": "blue-pulse: hue-shifted red-pulse",
+      "sha256": "59f91bd0ce480b10a2e62f97cdd0f2d8527e21f5cc03fa2bb0ec4cf169382b1b",
+      "rgba_sha256": "eb7c31748c25ea41d92da4c75adbb9eec50fcff0dd3afc6bf147ac4f194920ce"
     }
   ],
   "extras": [
