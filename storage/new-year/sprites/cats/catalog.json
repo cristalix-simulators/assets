@@ -1,0 +1,966 @@
+{
+  "count": 20,
+  "generator": "built-in image_gen",
+  "entries": [
+    {
+      "id": "ninja",
+      "name": "Ниндзя",
+      "image": "ninja.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/ninja.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "raincoat",
+      "name": "Дождевик",
+      "image": "raincoat.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/raincoat.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "red-panda",
+      "name": "Красная панда",
+      "image": "red-panda.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/red-panda.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "samurai",
+      "name": "Самурай",
+      "image": "samurai.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/samurai.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "wizard",
+      "name": "Волшебник",
+      "image": "wizard.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/wizard.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "pirate",
+      "name": "Пират",
+      "image": "pirate.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/pirate.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "astronaut",
+      "name": "Космонавт",
+      "image": "astronaut.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/astronaut.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "frog",
+      "name": "Лягушонок",
+      "image": "frog.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/frog.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "bee",
+      "name": "Пчёлка",
+      "image": "bee.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/bee.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "name": "Сакура",
+      "image": "sakura.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/sakura.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Ледяной",
+      "image": "ice.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/ice.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "santa",
+      "name": "Санта",
+      "image": "santa.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/santa.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "elf",
+      "name": "Эльф",
+      "image": "elf.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/elf.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "pumpkin",
+      "name": "Тыква",
+      "image": "pumpkin.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/pumpkin.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": "Дракончик",
+      "image": "dragon.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/dragon.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "angel",
+      "name": "Ангел",
+      "image": "angel.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/angel.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "devil",
+      "name": "Чертёнок",
+      "image": "devil.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/devil.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "chef",
+      "name": "Повар",
+      "image": "chef.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/chef.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "king",
+      "name": "Король",
+      "image": "king.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/king.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "sleepy",
+      "name": "Соня",
+      "image": "sleepy.png",
+      "url": "${simulator.storage}/new-year/sprites/cats/sleepy.png",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 6.25,
+      "loop": true,
+      "order": "row-major",
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 1,
+          "x": 256,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 2,
+          "x": 512,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        },
+        {
+          "index": 3,
+          "x": 768,
+          "y": 0,
+          "width": 256,
+          "height": 256,
+          "durationMs": 160
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "minecraft:nye.paper": [
+    "${simulator.storage}/new-year/sounds/nye/paper.ogg"
+  ],
+  "minecraft:nye.success": [
+    "${simulator.storage}/new-year/sounds/nye/success.ogg"
+  ],
+  "minecraft:nye.toy": [
+    "${simulator.storage}/new-year/sounds/nye/toy.ogg"
+  ],
+  "minecraft:nye.wood_hit": [
+    "${simulator.storage}/new-year/sounds/nye/wood_hit.ogg"
+  ],
+  "minecraft:nye.music.through_the_snow": [
+    "${simulator.storage}/new-year/sounds/music/through_the_snow.ogg"
+  ],
+  "minecraft:nye.music.remember_winter": [
+    "${simulator.storage}/new-year/sounds/music/remember_winter.ogg"
+  ],
+  "minecraft:nye.music.snow_fest": [
+    "${simulator.storage}/new-year/sounds/music/snow_fest.ogg"
+  ],
+  "minecraft:nye.music.snow_stage": [
+    "${simulator.storage}/new-year/sounds/music/snow_stage.ogg"
+  ],
+  "minecraft:nye.music.land_of_snow": [
+    "${simulator.storage}/new-year/sounds/music/land_of_snow.ogg"
+  ],
+  "minecraft:nye.music.ice_shine_bells": [
+    "${simulator.storage}/new-year/sounds/music/ice_shine_bells.ogg"
+  ],
+  "minecraft:nye.music.black_diamond": [
+    "${simulator.storage}/new-year/sounds/music/black_diamond.ogg"
+  ],
+  "minecraft:nye.music.wintery_loop": [
+    "${simulator.storage}/new-year/sounds/music/wintery_loop.ogg"
+  ],
+  "minecraft:nye.music.christmas_synths": [
+    "${simulator.storage}/new-year/sounds/music/christmas_synths.ogg"
+  ],
+  "minecraft:nye.music.merry_early_christmas": [
+    "${simulator.storage}/new-year/sounds/music/merry_early_christmas.ogg"
+  ],
+  "minecraft:nye.music.cheerful_christmas_time": [
+    "${simulator.storage}/new-year/sounds/music/cheerful_christmas_time.ogg"
+  ],
+  "minecraft:nye.music.morning_frost": [
+    "${simulator.storage}/new-year/sounds/music/morning_frost.ogg"
+  ],
+  "minecraft:nye.day_start": [
+    "${simulator.storage}/new-year/sounds/nye/day_start.ogg"
+  ],
+  "minecraft:nye.night_start": [
+    "${simulator.storage}/new-year/sounds/nye/night_start.ogg"
+  ],
+  "minecraft:nye.gift_ribbon_tie": [
+    "${simulator.storage}/new-year/sounds/nye/gift_ribbon_tie.ogg"
+  ],
+  "minecraft:nye.gift_delivery_success": [
+    "${simulator.storage}/new-year/sounds/nye/gift_delivery_success.ogg"
+  ],
+  "minecraft:nye.flower_collect": [
+    "${simulator.storage}/new-year/sounds/nye/flower_collect.ogg"
+  ],
+  "minecraft:nye.bells": [
+    "${simulator.storage}/new-year/sounds/nye/bells.ogg"
+  ],
+  "minecraft:nye.opencase_common": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_common.ogg"
+  ],
+  "minecraft:nye.opencase_rare": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_rare.ogg"
+  ],
+  "minecraft:nye.opencase_epic": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_epic.ogg"
+  ],
+  "minecraft:nye.opencase_legendary": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_legendary.ogg"
+  ],
+  "minecraft:nye.opencase_mythic": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_mythic.ogg"
+  ],
+  "minecraft:nye.opencase_secret": [
+    "${simulator.storage}/new-year/sounds/nye/opencase_secret.ogg"
+  ],
+  "minecraft:nye.conveyor": [
+    "${simulator.storage}/new-year/sounds/nye/conveyor.ogg"
+  ],
+  "minecraft:nye.bag_fill": [
+    "${simulator.storage}/new-year/sounds/nye/bag_fill.ogg"
+  ],
+  "minecraft:nye.rebirth": [
+    "${simulator.storage}/new-year/sounds/nye/rebirth.ogg"
+  ],
+  "minecraft:nye.upgrader_success": [
+    "${simulator.storage}/new-year/sounds/nye/upgrader_success.ogg"
+  ],
+  "minecraft:nye.upgrader_failure": [
+    "${simulator.storage}/new-year/sounds/nye/upgrader_failure.ogg"
+  ],
+  "minecraft:nye.upgrader_tick": [
+    "${simulator.storage}/new-year/sounds/nye/upgrader_tick.ogg"
+  ],
+  "minecraft:nye.ui_click": [
+    "${simulator.storage}/new-year/sounds/nye/ui_click.ogg"
+  ]
+}

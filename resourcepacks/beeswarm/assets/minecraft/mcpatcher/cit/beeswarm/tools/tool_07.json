@@ -1,0 +1,509 @@
+{
+  "textures": {
+    "0": "minecraft:beeswarm/equipment/external/conquest-reforged/de5ae9be_wooden_rake",
+    "particle": "minecraft:beeswarm/equipment/external/conquest-reforged/de5ae9be_wooden_rake"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        -7.0,
+        8.5
+      ],
+      "to": [
+        16.0,
+        -4.5,
+        10.0
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            8,
+            0,
+            9.5,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            9.5,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        },
+        "north": {
+          "uv": [
+            4,
+            0,
+            6.5,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            9.5,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            9.5,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        -6.0195,
+        6.0
+      ],
+      "to": [
+        16.0,
+        -5.9795,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            13.5,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            11,
+            0,
+            13.5,
+            16
+          ],
+          "texture": "#0",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        -4.5,
+        8.75
+      ],
+      "to": [
+        8.5,
+        9.0,
+        9.75
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          2.25,
+          9.25
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            13.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            13.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1,
+            0,
+            2,
+            13.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2,
+            13.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        9.0,
+        8.75
+      ],
+      "to": [
+        8.5,
+        23.0,
+        9.75
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          16.0,
+          9.25
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            2,
+            0,
+            3,
+            14
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            3,
+            14
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            0,
+            4,
+            14
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3,
+            0,
+            4,
+            14
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        14.0,
+        -4.5,
+        8.75
+      ],
+      "to": [
+        15.0,
+        5.0,
+        9.75
+      ],
+      "rotation": {
+        "origin": [
+          15.0,
+          -4.5,
+          9.25
+        ],
+        "axis": "z",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            1,
+            0,
+            0,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1,
+            0,
+            2,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2,
+            9.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        -4.5,
+        8.75
+      ],
+      "to": [
+        2.0,
+        5.0,
+        9.75
+      ],
+      "rotation": {
+        "origin": [
+          1.0,
+          -4.5,
+          9.25
+        ],
+        "axis": "z",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "uv": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            0,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            1,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            1,
+            9.5
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        40,
+        0,
+        180
+      ],
+      "translation": [
+        0.0,
+        4.852288,
+        2.929322
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        40,
+        0,
+        180
+      ],
+      "translation": [
+        0.0,
+        4.852288,
+        2.929322
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "translation": [
+        -1.0,
+        6.2,
+        0.34375
+      ],
+      "scale": [
+        0.5249999999999999,
+        0.5249999999999999,
+        0.5249999999999999
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "translation": [
+        -1.0,
+        6.2,
+        0.34375
+      ],
+      "scale": [
+        0.5249999999999999,
+        0.5249999999999999,
+        0.5249999999999999
+      ]
+    },
+    "gui": {
+      "scale": [
+        0.467376,
+        0.467376,
+        0.467376
+      ],
+      "translation": [
+        -0.0,
+        -0.205879,
+        0
+      ],
+      "rotation": [
+        20,
+        -35,
+        180
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        15,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        -23
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "credit": "conquest-reforged"
+}

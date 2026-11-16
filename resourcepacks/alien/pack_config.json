@@ -1,0 +1,311 @@
+{
+  "general": {
+    "project_name": "AlienSimulator",
+    "project_version": "1.0.0",
+    "nbt_key": "aliensimulator",
+    "normalize_pet_alpha": true
+  },
+  "cit_entries": {
+    "money": {
+      "match_names": [
+        "money"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "profit-booster": {
+      "match_names": [
+        "profit-booster",
+        "global-profit-booster",
+        "local-profit-booster"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "production-booster": {
+      "match_names": [
+        "production-booster",
+        "global-production-booster",
+        "local-production-booster"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "luck-booster": {
+      "match_names": [
+        "luck-booster",
+        "global-luck-booster",
+        "local-luck-booster"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "mineral-booster": {
+      "match_names": [
+        "mineral-booster",
+        "global-mineral-booster",
+        "local-mineral-booster"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "ore-respawn-booster": {
+      "match_names": [
+        "ore-respawn-booster",
+        "global-ore-respawn-booster",
+        "local-ore-respawn-booster"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "booster_bundle": {
+      "match_names": [
+        "booster_bundle"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "blackberry_seeds": {
+      "match_names": [
+        "blackberry_seeds"
+      ],
+      "items": "SEEDS"
+    },
+    "carrot_seeds": {
+      "match_names": [
+        "carrot_seeds"
+      ],
+      "items": "SEEDS"
+    },
+    "corn_seeds": {
+      "match_names": [
+        "corn_seeds"
+      ],
+      "items": "SEEDS"
+    },
+    "donate_pickaxe": {
+      "match_names": [
+        "donate_pickaxe"
+      ],
+      "items": [
+        "IRON_PICKAXE",
+        "WOODEN_PICKAXE",
+        "STONE_PICKAXE",
+        "DIAMOND_PICKAXE",
+        "GOLDEN_PICKAXE",
+        "CLAY_BALL"
+      ],
+      "nbt_key": "sim_pickaxe"
+    },
+    "bad_pickaxe": {
+      "match_names": [
+        "bad_pickaxe"
+      ],
+      "items": "IRON_PICKAXE",
+      "nbt_key": "sim_pickaxe"
+    },
+    "pickaxe": {
+      "match_names": [
+        "pickaxe"
+      ],
+      "items": [
+        "IRON_PICKAXE",
+        "WOODEN_PICKAXE",
+        "STONE_PICKAXE",
+        "DIAMOND_PICKAXE",
+        "GOLDEN_PICKAXE",
+        "CLAY_BALL"
+      ],
+      "nbt_key": "sim_pickaxe"
+    },
+    "laser_pistol": {
+      "match_names": [
+        "laser_pistol"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_pistol": {
+      "match_names": [
+        "ntk_laser_pistol"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_rifle": {
+      "match_names": [
+        "ntk_laser_rifle"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_blinker_gun": {
+      "match_names": [
+        "ntk_blinker_gun"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_anti_gravity_gun": {
+      "match_names": [
+        "ntk_anti_gravity_gun"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_block_identifier": {
+      "match_names": [
+        "ntk_block_identifier"
+      ],
+      "items": "CLAY_BALL",
+      "nbt_key": "sim_weapon"
+    },
+    "ntk_laser_blade": {
+      "match_names": [
+        "ntk_laser_blade"
+      ],
+      "items": "DIAMOND_SWORD",
+      "nbt_key": "sim_weapon"
+    },
+    "chest_aura": {
+      "match_names": [
+        "chest_aura"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "chest_dpet": {
+      "match_names": [
+        "chest_dpet"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "chest_pet": {
+      "match_names": [
+        "chest_pet"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "event-egg-rescue": {
+      "match_names": [
+        "event-egg-rescue"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "event-galactic-boss": {
+      "match_names": [
+        "event-galactic-boss"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "event-meteor-shower": {
+      "match_names": [
+        "event-meteor-shower"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "event-star-expedition": {
+      "match_names": [
+        "event-star-expedition"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "event-start": {
+      "match_names": [
+        "event-start"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_common": {
+      "match_names": [
+        "egg_common"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_rare": {
+      "match_names": [
+        "egg_rare"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_epic": {
+      "match_names": [
+        "egg_epic"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_legendary": {
+      "match_names": [
+        "egg_legendary"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "egg_mythic": {
+      "match_names": [
+        "egg_mythic"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "legendary-evolite": {
+      "match_names": [
+        "legendary-evolite"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "mythic-evolite": {
+      "match_names": [
+        "mythic-evolite"
+      ],
+      "items": "CLAY_BALL"
+    }
+  },
+  "exact_types": {
+    "wood": "CLAY_BALL",
+    "wood2": "CLAY_BALL",
+    "carrot_seeds": "SEEDS",
+    "corn_seeds": "SEEDS",
+    "blackberry_seeds": "SEEDS",
+    "beef": "COOKED_BEEF",
+    "carrot": "COOKIE",
+    "corn": "COOKIE",
+    "apple": "COOKIE",
+    "currant": "COOKIE",
+    "red_currant": "COOKIE"
+  },
+  "keyword_types": {
+    "axe": "STONE_AXE",
+    "hatchet": "STONE_AXE",
+    "cleaver": "STONE_AXE",
+    "chopper": "STONE_AXE",
+    "sword": "DIAMOND_SWORD",
+    "trident": "DIAMOND_SWORD",
+    "spear": "DIAMOND_SWORD",
+    "mace": "DIAMOND_SWORD",
+    "dagger": "DIAMOND_SWORD",
+    "blade": "DIAMOND_SWORD",
+    "saber": "DIAMOND_SWORD",
+    "knife": "DIAMOND_SWORD",
+    "club": "DIAMOND_SWORD",
+    "hammer": "DIAMOND_SWORD",
+    "scythe": "DIAMOND_SWORD",
+    "lance": "DIAMOND_SWORD",
+    "bow": "DIAMOND_SWORD",
+    "crossbow": "DIAMOND_SWORD",
+    "gun": "DIAMOND_SWORD",
+    "pistol": "DIAMOND_SWORD",
+    "revolver": "DIAMOND_SWORD",
+    "rifle": "DIAMOND_SWORD",
+    "musket": "DIAMOND_SWORD",
+    "seeds": "SEEDS",
+    "bread": "COOKIE",
+    "meat": "COOKIE",
+    "fish": "COOKIE",
+    "berry": "COOKIE",
+    "currant": "COOKIE",
+    "mushroom": "COOKIE",
+    "stew": "COOKIE",
+    "soup": "COOKIE",
+    "pie": "COOKIE",
+    "fruit": "COOKIE",
+    "pepper": "COOKIE",
+    "food": "COOKIE",
+    "meal": "COOKIE",
+    "snack": "COOKIE",
+    "ration": "COOKIE",
+    "flower": "RED_ROSE",
+    "potion": "POTION",
+    "pruner": "shears"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "model": "minecraft:bedrock/beeswarm/token.model",
+  "source_archive": "resource-pack-5.0.0-1.zip",
+  "source_sha256": "b94e4b85402adfa93504cc66a2b4b0e3c280d22477cf6012938c975e8543fd1d",
+  "default_texture_key": "red-boost",
+  "default_texture_alias": "texture",
+  "texture_size": [
+    32,
+    32
+  ],
+  "variant_count": 58,
+  "extra_texture_count": 2,
+  "animations": {
+    "idle": {
+      "length": 5,
+      "loop": true
+    },
+    "collect": {
+      "length": 1.5,
+      "loop": false
+    }
+  },
+  "variants": [
+    {
+      "id": "baby-love",
+      "texture_key": "baby-love",
+      "archive_texture": "baby-love.png",
+      "storage_path": "beeswarm/token/baby-love.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/baby-love.zip",
+      "source_texture_entry": "baby-love.png",
+      "sha256": "c4fc4f9f86ab48b0df1581d37e4fb36caf66881c19ce73c6b353ab566ff03af8",
+      "rgba_sha256": "dad7d2baf8b341aefa02bde19a76d5831766ebd5b0d41503c6df3419d1f3e9a4"
+    },
+    {
+      "id": "beam-storm",
+      "texture_key": "beam-storm",
+      "archive_texture": "beam-storm.png",
+      "storage_path": "beeswarm/token/beam-storm.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/beam-storm.zip",
+      "source_texture_entry": "beam-storm.png",
+      "sha256": "955debeb979b580ea8d81e2d9f1e2cda22dd95acd237576a03abe1026b0d20c6",
+      "rgba_sha256": "94ab9700912cd3019ccc048249ddb1b50026e72ab927e3324632a030ea387875"
+    },
+    {
+      "id": "black-bean",
+      "texture_key": "black-bean",
+      "archive_texture": "black-bean.png",
+      "storage_path": "beeswarm/token/black-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/black-bean.zip",
+      "source_texture_entry": "black-bean.png",
+      "sha256": "ef92192e7ce1893f37590e3c8a0ef2cd70ccf81873762c9c182e4d46c29d0862",
+      "rgba_sha256": "a50537866f03c17f51fa231c47dd53dbf7a74d6cbf32a32eb73527d2b0c28cd1"
+    },
+    {
+      "id": "black-bear-morph",
+      "texture_key": "black-bear-morph",
+      "archive_texture": "black-bear-morph.png",
+      "storage_path": "beeswarm/token/black-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/black-bear-morph.zip",
+      "source_texture_entry": "black-bear-morph.png",
+      "sha256": "5adea5662fc65555c77d182a6ade9ad594b4662b82ab590305830b4a8fcbc0f3",
+      "rgba_sha256": "406e95369acf21923a818c7a83d9883d54741868461c1788562e0b0665c96878"
+    },
+    {
+      "id": "blue-bean",
+      "texture_key": "blue-bean",
+      "archive_texture": "blue-bean.png",
+      "storage_path": "beeswarm/token/blue-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/blue-bean.zip",
+      "source_texture_entry": "blue-bean.png",
+      "sha256": "d31382f4dc3e8d1597777d599b0991654d6ca98ea52e6879d3216e4ce05a42e3",
+      "rgba_sha256": "814ff9215484b51f163584d88629438c695a2fd592f02959188aee58d1ae57ea"
+    },
+    {
+      "id": "blue-bomb-plus",
+      "texture_key": "blue-bomb-plus",
+      "archive_texture": "blue-bomb-plus.png",
+      "storage_path": "beeswarm/token/blue-bomb-plus.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/blue-bomb-plus.zip",
+      "source_texture_entry": "blue-bomb-plus.png",
+      "sha256": "e173bb9a443e97fc35af19d6326fe8102111e3cb23e946a25e488076f5fb6748",
+      "rgba_sha256": "abb97683b8cdc4d5f88fdb1e59da05259e91c6f77fe9efa2375976299ea491c3"
+    },
+    {
+      "id": "blue-bomb",
+      "texture_key": "blue-bomb",
+      "archive_texture": "blue-bomb.png",
+      "storage_path": "beeswarm/token/blue-bomb.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/blue-bomb.zip",
+      "source_texture_entry": "blue-bomb.png",
+      "sha256": "762e569a26ec26ca842b9cd0f4e8873193051b4e54b524fa6c87c777b32a0c42",
+      "rgba_sha256": "342ff200e7e0dcd4d1ea62a9a2e12fe3aeaf2226251e7d152bf9e702ea8d24b0"
+    },
+    {
+      "id": "blue-boost",
+      "texture_key": "blue-boost",
+      "archive_texture": "blue-boost.png",
+      "storage_path": "beeswarm/token/blue-boost.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/blue-boost.zip",
+      "source_texture_entry": "blue-boost.png",
+      "sha256": "8c4e9da50f8da2be4a0d65efd55d13f85e96347a969027699ab2719e6c6b6933",
+      "rgba_sha256": "9d9f1cfa2246276c16a474a8f2d0cc9585951740f52e9ce0a86e1c3004758663"
+    },
+    {
+      "id": "brown-bear-morph",
+      "texture_key": "brown-bear-morph",
+      "archive_texture": "brown-bear-morph.png",
+      "storage_path": "beeswarm/token/brown-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/brown-bear-morph.zip",
+      "source_texture_entry": "brown-bear-morph.png",
+      "sha256": "351cccd4896ed90ae872b1c305578b9224f54cfd06af13910fb894e3af24fd0c",
+      "rgba_sha256": "39b85fbefd0a5ca79d2a1d54693526cba43b5ea53ed90794f6f36234c5a9e3e8"
+    },
+    {
+      "id": "buzz-bomb-plus",
+      "texture_key": "buzz-bomb-plus",
+      "archive_texture": "buzz-bomb-plus.png",
+      "storage_path": "beeswarm/token/buzz-bomb-plus.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/buzz-bomb-plus.zip",
+      "source_texture_entry": "buzz-bomb-plus.png",
+      "sha256": "01fc62e25707bf953aa5bb1796b3ebba083b9ee44a9c5bbfc18d3b589196c0b4",
+      "rgba_sha256": "66278ac9833d9285e0e55b0f133eb47941bff23a46f7743f7b09c46bccda0eed"
+    },
+    {
+      "id": "buzz-bomb",
+      "texture_key": "buzz-bomb",
+      "archive_texture": "buzz-bomb.png",
+      "storage_path": "beeswarm/token/buzz-bomb.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/buzz-bomb.zip",
+      "source_texture_entry": "buzz-bomb.png",
+      "sha256": "cfa702859b6bbbab93a04018d848ccfd80d2b16757b7522bf1b72e239d5f7c50",
+      "rgba_sha256": "f7dce3adb2f3a0f130adf9555b3786e26f988b761503c8e5ac8c0cda4e83e0c0"
+    },
+    {
+      "id": "easter-bunny-black",
+      "texture_key": "easter-bunny-black",
+      "archive_texture": "easter-bunny-black.png",
+      "storage_path": "beeswarm/token/easter-bunny-black.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/easter-bunny-black.zip",
+      "source_texture_entry": "easter-bunny-black.png",
+      "sha256": "14e2fd247be2d080092713cc2086e8589e3c92251a0ba5ca1913a43aedd8719f",
+      "rgba_sha256": "9f8869215c8341733baf1affa58690cf2dd9ec65fc11794175bea868679a04f3"
+    },
+    {
+      "id": "easter-bunny-brown",
+      "texture_key": "easter-bunny-brown",
+      "archive_texture": "easter-bunny-brown.png",
+      "storage_path": "beeswarm/token/easter-bunny-brown.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/easter-bunny-brown.zip",
+      "source_texture_entry": "easter-bunny-brown.png",
+      "sha256": "f7c4b4e978cedc06a2e5c4646792066d1ac86c8f76a03f40cfa93d95229f25c1",
+      "rgba_sha256": "8cd3e20af074c75baffbdafff70b2fcc692897aea4b4f47ca9d968440a47f8ce"
+    },
+    {
+      "id": "easter-bunny-gold",
+      "texture_key": "easter-bunny-gold",
+      "archive_texture": "easter-bunny-gold.png",
+      "storage_path": "beeswarm/token/easter-bunny-gold.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/easter-bunny-gold.zip",
+      "source_texture_entry": "easter-bunny-gold.png",
+      "sha256": "48d83e3a212f5e00a6a4e9e8081f97a90ed85544d61facb0f83287ad3881be28",
+      "rgba_sha256": "f27e5354c77363faa8672f9b82a72c9dc9be0facd25ea01c0d89921ce5286c5f"
+    },
+    {
+      "id": "easter-bunny",
+      "texture_key": "easter-bunny",
+      "archive_texture": "easter-bunny.png",
+      "storage_path": "beeswarm/token/easter-bunny.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/easter-bunny.zip",
+      "source_texture_entry": "easter-bunny.png",
+      "sha256": "083a09e663ac212e4c7e3f4a419962bca80e84d8e8005bbbacb0bc16829d5cac",
+      "rgba_sha256": "57fa67bb9d244b6b21c5ef0a4dc4268f2e09434a613745c197427b1591f00f69"
+    },
+    {
+      "id": "festive-gift",
+      "texture_key": "festive-gift",
+      "archive_texture": "festive-gift.png",
+      "storage_path": "beeswarm/token/festive-gift.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/festive-gift.zip",
+      "source_texture_entry": "festive-gift.png",
+      "sha256": "135ba065cb3185dde07cc7386d6ea765a9818dd78c960b5bb0d4a4ce0f1b7ae9",
+      "rgba_sha256": "efdad40f6b3af495d71659813a6187089a5aaea3ae1dfaecc0df57d51d5d6e71"
+    },
+    {
+      "id": "flower-tsunami",
+      "texture_key": "flower-tsunami",
+      "archive_texture": "flower-tsunami.png",
+      "storage_path": "beeswarm/token/flower-tsunami.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/flower-tsunami.zip",
+      "source_texture_entry": "flower-tsunami.png",
+      "sha256": "1aae9c7ed52eb78dd9eb08f518e5a7dc8c5b42d56578c25d9476b099a5f4b236",
+      "rgba_sha256": "d3de85232e8e5df9d24cda1bbca12a8116a6e39ae80eb00c9eb9566444ae3523"
+    },
+    {
+      "id": "focus",
+      "texture_key": "focus",
+      "archive_texture": "focus.png",
+      "storage_path": "beeswarm/token/focus.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/focus.zip",
+      "source_texture_entry": "focus.png",
+      "sha256": "c614631df49c0a01b6e05bbdecbe4338e741e1199114ba9ac0ca4ad28c9089ed",
+      "rgba_sha256": "05029ac66d73102fa0def1609dea9669d8ad8f01dfcc799946c35eba8130f17a"
+    },
+    {
+      "id": "glob",
+      "texture_key": "glob",
+      "archive_texture": "glob.png",
+      "storage_path": "beeswarm/token/glob.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/glob.zip",
+      "source_texture_entry": "glob.png",
+      "sha256": "12ff99c2e9ed65a3f799bd9c926e2f3f73d881e40ea6e7d73cafd619f90620dc",
+      "rgba_sha256": "5279badb8976a95905812894dee5f4c36cdc76e372f6144af710f06576d70ab3"
+    },
+    {
+      "id": "green-bean",
+      "texture_key": "green-bean",
+      "archive_texture": "green-bean.png",
+      "storage_path": "beeswarm/token/green-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/green-bean.zip",
+      "source_texture_entry": "green-bean.png",
+      "sha256": "414d5a7feecb8e91ee89cdc89bbf163150cb7f3dd0cf8a2cbbecefe85de28ec7",
+      "rgba_sha256": "25ca818821f4dca7e86e787b5e1641281154e50328e859315a23e7e57b4ee2ae"
+    },
+    {
+      "id": "gumdrop-barrage",
+      "texture_key": "gumdrop-barrage",
+      "archive_texture": "gumdrop-barrage.png",
+      "storage_path": "beeswarm/token/gumdrop-barrage.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/gumdrop-barrage.zip",
+      "source_texture_entry": "gumdrop-barrage.png",
+      "sha256": "99d27497b5171a12a222ca638736ef72dde34fa5db21cca19e0387fcb8f778a8",
+      "rgba_sha256": "4974b2bcae476ca5dcd51c382b5cd96c430d8b722c4af9cb2a49064a3e2d577e"
+    },
+    {
+      "id": "haste",
+      "texture_key": "haste",
+      "archive_texture": "haste.png",
+      "storage_path": "beeswarm/token/haste.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/haste.zip",
+      "source_texture_entry": "haste.png",
+      "sha256": "2c13fb19a6d17da60eddf7d0b21aad3b665d715443d5658f393bef3ae3e80634",
+      "rgba_sha256": "8f832dd758acf872eb1ddbd6ac0db55217d34061554dba166649defb17aab807"
+    },
+    {
+      "id": "heart-wave",
+      "texture_key": "heart-wave",
+      "archive_texture": "heart-wave.png",
+      "storage_path": "beeswarm/token/heart-wave.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/heart-wave.zip",
+      "source_texture_entry": "heart-wave.png",
+      "sha256": "e5ba484ea89b2dddd9d155420cd2a78de9f89f667b7ea20bab6fa27aaaaab0e9",
+      "rgba_sha256": "3e7b6d76288af093741f424c8a2756f1b8307c219de8e0fd5d78478b468083a7"
+    },
+    {
+      "id": "honey-mark",
+      "texture_key": "honey-mark",
+      "archive_texture": "honey-mark.png",
+      "storage_path": "beeswarm/token/honey-mark.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/honey-mark.zip",
+      "source_texture_entry": "honey-mark.png",
+      "sha256": "443afa515c8721938c8e1f08c19e52d0d1f7d3ac1f0f159ca8de0b509bc9ae44",
+      "rgba_sha256": "a5149a909cb9cb51cc194bb2cf812fe1489a21a189691d252939af4c9efc27f0"
+    },
+    {
+      "id": "impale",
+      "texture_key": "impale",
+      "archive_texture": "impale.png",
+      "storage_path": "beeswarm/token/impale.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/impale.zip",
+      "source_texture_entry": "impale.png",
+      "sha256": "b014e62bc8ac99630a3f8bb43816405a9c0a373cc6051abe7455d0edaefd3dcd",
+      "rgba_sha256": "c1b72643b5e1234798e3d112c2b73e6e85f4cca8c2112b076992d7c9b0ed1379"
+    },
+    {
+      "id": "inspire",
+      "texture_key": "inspire",
+      "archive_texture": "inspire.png",
+      "storage_path": "beeswarm/token/inspire.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/inspire.zip",
+      "source_texture_entry": "inspire.png",
+      "sha256": "20914e3a4b565cffc7624792f91a1dea8f5adfce1bf18785e109fe44a283f647",
+      "rgba_sha256": "f3f7f73d36e0d41194a711890101293a2b5070e3a227a45d42949122b299cbf4"
+    },
+    {
+      "id": "maroon-bean",
+      "texture_key": "maroon-bean",
+      "archive_texture": "maroon-bean.png",
+      "storage_path": "beeswarm/token/maroon-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/maroon-bean.zip",
+      "source_texture_entry": "maroon-bean.png",
+      "sha256": "cac8aca860b60ba39262966c58fb06df8fd9b460369300d35c141d265270ca19",
+      "rgba_sha256": "c84bd773fc2f1df478e68cd83453aad6a1adf5201a4332b089fa4d96e590516e"
+    },
+    {
+      "id": "melody",
+      "texture_key": "melody",
+      "archive_texture": "melody.png",
+      "storage_path": "beeswarm/token/melody.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/melody.zip",
+      "source_texture_entry": "melody.png",
+      "sha256": "712031b66e195fa11e57705a832c8d0515d002aed8997d70c35959661b51b44c",
+      "rgba_sha256": "8684d926219ac593ae75f1c94544f570bce9e16238a5e286346a9be236b2cb96"
+    },
+    {
+      "id": "merigold-bean",
+      "texture_key": "merigold-bean",
+      "archive_texture": "merigold-bean.png",
+      "storage_path": "beeswarm/token/merigold-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/merigold-bean.zip",
+      "source_texture_entry": "merigold-bean.png",
+      "sha256": "c38f538fbe8205b85c6fde63388e3256fc61f11f90e1b109d0ba52c109a20725",
+      "rgba_sha256": "60ad39429626404f427a3db3d54fc351cc0fbba45066cff26b02080337099b55"
+    },
+    {
+      "id": "mother-bear-morph",
+      "texture_key": "mother-bear-morph",
+      "archive_texture": "mother-bear-morph.png",
+      "storage_path": "beeswarm/token/mother-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/mother-bear-morph.zip",
+      "source_texture_entry": "mother-bear-morph.png",
+      "sha256": "836bd2b7f4478d56773cc603d0224cc1272c47bee92ea929260d1c580938fb2c",
+      "rgba_sha256": "71b08447718bee472be17032feb474ac7c8cd7192d5aa4743ec71e10f781648d"
+    },
+    {
+      "id": "navy-bean",
+      "texture_key": "navy-bean",
+      "archive_texture": "navy-bean.png",
+      "storage_path": "beeswarm/token/navy-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/navy-bean.zip",
+      "source_texture_entry": "navy-bean.png",
+      "sha256": "65550d3230474ea3c9f37f27f9d18b04fb85acf17c5f6c52a3c378a6be6be950",
+      "rgba_sha256": "dddd7dd64b7f54ae55bf2b35f9554badef3b90565adc85ce79d0f0384daf6dfd"
+    },
+    {
+      "id": "panda-bear-morph",
+      "texture_key": "panda-bear-morph",
+      "archive_texture": "panda-bear-morph.png",
+      "storage_path": "beeswarm/token/panda-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/panda-bear-morph.zip",
+      "source_texture_entry": "panda-bear-morph.png",
+      "sha256": "33cbba29d21ebcf23e249f5c8bf396cbb298e69181a0e3bc70352e58a69bc236",
+      "rgba_sha256": "42051a45f2c020a686520ec635875990efaaddbfa936626e5e13e22c06b96f00"
+    },
+    {
+      "id": "periwinkle-bean",
+      "texture_key": "periwinkle-bean",
+      "archive_texture": "periwinkle-bean.png",
+      "storage_path": "beeswarm/token/periwinkle-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/periwinkle-bean.zip",
+      "source_texture_entry": "periwinkle-bean.png",
+      "sha256": "9d843daee8932ad6726907cc2421ce7809ef9f2668603a055208685ec11205ed",
+      "rgba_sha256": "8c070e0dae3edf71605cde073ed724ffc5f3a929d35b0694a8ae0f5ab1d69a16"
+    },
+    {
+      "id": "pink-bean",
+      "texture_key": "pink-bean",
+      "archive_texture": "pink-bean.png",
+      "storage_path": "beeswarm/token/pink-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/pink-bean.zip",
+      "source_texture_entry": "pink-bean.png",
+      "sha256": "e4072f2f6ea795fedb29f340cf431542d651b535a68865b0cd5f3c36645d9dbf",
+      "rgba_sha256": "0cf29c85155a77d9ae20069b6e6e7891713b701d49ea42e97f07cb863715d96b"
+    },
+    {
+      "id": "polar-bear-morph",
+      "texture_key": "polar-bear-morph",
+      "archive_texture": "polar-bear-morph.png",
+      "storage_path": "beeswarm/token/polar-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/polar-bear-morph.zip",
+      "source_texture_entry": "polar-bear-morph.png",
+      "sha256": "ee682f75c206724a2dc6f93f2c96853d15a10e1ca98c206dc31acd5cbe07af19",
+      "rgba_sha256": "0b78b6bfb5c4e59050b2fea84a23c9873c70e22917822e8e4395344fbcfd6b59"
+    },
+    {
+      "id": "pollen-mark",
+      "texture_key": "pollen-mark",
+      "archive_texture": "pollen-mark.png",
+      "storage_path": "beeswarm/token/pollen-mark.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/pollen-mark.zip",
+      "source_texture_entry": "pollen-mark.png",
+      "sha256": "e54d709a767d65dcc302ff6ec49a36c2e1d561125fc408c45159e951914a193e",
+      "rgba_sha256": "261cb1bfc08d1a19b3903f3ee12ec6fb2a7e9a061ce0e2edbd8aaca94039033c"
+    },
+    {
+      "id": "rage",
+      "texture_key": "rage",
+      "archive_texture": "rage.png",
+      "storage_path": "beeswarm/token/rage.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/rage.zip",
+      "source_texture_entry": "rage.png",
+      "sha256": "710efc474876d8317050a23da61b37e07f7c015ae692d639faf9845b0655a28a",
+      "rgba_sha256": "e140256071b9ca675d78110f9c0039b8a79d872e2dc700e1e98521733a660280"
+    },
+    {
+      "id": "red-bean",
+      "texture_key": "red-bean",
+      "archive_texture": "red-bean.png",
+      "storage_path": "beeswarm/token/red-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/red-bean.zip",
+      "source_texture_entry": "red-bean.png",
+      "sha256": "126bd9e04d23a97f51dcfb7e366cab7000988958b55f434694201b1822972233",
+      "rgba_sha256": "72c59ca32ea56e95b8007c8cb772af67387137062da2163578cd198bc99e4973"
+    },
+    {
+      "id": "red-bomb-plus",
+      "texture_key": "red-bomb-plus",
+      "archive_texture": "red-bomb-plus.png",
+      "storage_path": "beeswarm/token/red-bomb-plus.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/red-bomb-plus.zip",
+      "source_texture_entry": "red-bomb-plus.png",
+      "sha256": "370f0039ee422cd83e9dae2595491f98792a0e1419d1baceb00f10b33a077e9b",
+      "rgba_sha256": "1d6e19ae96ee364259a99fe7f2013f02e5c811e74bce4203744efbd773eaac84"
+    },
+    {
+      "id": "red-bomb",
+      "texture_key": "red-bomb",
+      "archive_texture": "red-bomb.png",
+      "storage_path": "beeswarm/token/red-bomb.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/red-bomb.zip",
+      "source_texture_entry": "red-bomb.png",
+      "sha256": "4e314d18780e6ae09f4889d1d100bbb8e63bfc324459eaba87412fc96a6c3a0f",
+      "rgba_sha256": "d3208bba87960e0c3c8772906f97d975e65079fdf0e5f306dd436f5b3a2a2ce7"
+    },
+    {
+      "id": "red-boost",
+      "texture_key": "red-boost",
+      "archive_texture": "red-boost.png",
+      "storage_path": "beeswarm/token/red-boost.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/red-boost.zip",
+      "source_texture_entry": "red-boost.png",
+      "sha256": "23403bc8414a11de4cffc38a8458e488e315bacc50261a0b12f57a04764b0cbe",
+      "rgba_sha256": "fc93b033c1af552643d02a9256d8f4e4c6f9bfae8f753717d05234de0e3fc04d"
+    },
+    {
+      "id": "red-pulse",
+      "texture_key": "red-pulse",
+      "archive_texture": "red-pulse.png",
+      "storage_path": "beeswarm/token/red-pulse.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/red-pulse.zip",
+      "source_texture_entry": "red-pulse.png",
+      "sha256": "8d5b40ab9f9db5a6a9c80ad3f995344b0b43e978e41bbcb62cb1337ed7d383cf",
+      "rgba_sha256": "89fc0e402f8244204f56dfa69fbc9350475d9ae791fc11190f3f7fc0ebc9e0e9"
+    },
+    {
+      "id": "science-bear-morph",
+      "texture_key": "science-bear-morph",
+      "archive_texture": "science-bear-morph.png",
+      "storage_path": "beeswarm/token/science-bear-morph.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/science-bear-morph.zip",
+      "source_texture_entry": "science-bear-morph.png",
+      "sha256": "2b8f0c09e74b1ce648247439003167805e824c4cffa1b77e4ccd05ad9fc758d7",
+      "rgba_sha256": "832992c8ab907cc161543a12bcdeb1ddb8bec920dcd6a12fd06b10a757c628ad"
+    },
+    {
+      "id": "scratch",
+      "texture_key": "scratch",
+      "archive_texture": "scratch.png",
+      "storage_path": "beeswarm/token/scratch.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/scratch.zip",
+      "source_texture_entry": "scratch.png",
+      "sha256": "09c54f56207bb0843c23a5311cd177f08e535605ff0f8a8de8e5f109b970aecf",
+      "rgba_sha256": "22ff5b64c5879c3ab403c41298061e7fd9de1067e1775156e996b9ce8b5bf574"
+    },
+    {
+      "id": "sharing-bonus-bean",
+      "texture_key": "sharing-bonus-bean",
+      "archive_texture": "sharing-bonus-bean.png",
+      "storage_path": "beeswarm/token/sharing-bonus-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/sharing-bonus-bean.zip",
+      "source_texture_entry": "sharing-bonus-bean.png",
+      "sha256": "71ed8743354b159783804782e91d3dfeb9e8dab1649e7497e76646285d805294",
+      "rgba_sha256": "d43e03d430f7ebfb3a8d6e5bb285b94756b37e71d243d6fc647b44b3d749ae8a"
+    },
+    {
+      "id": "shooting-spike",
+      "texture_key": "shooting-spike",
+      "archive_texture": "shooting-spike.png",
+      "storage_path": "beeswarm/token/shooting-spike.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/shooting-spike.zip",
+      "source_texture_entry": "shooting-spike.png",
+      "sha256": "0c871c3913c93d6a65cd67ab1d4b3be967e0a08a4cbaf4823dd4611cb0ee23df",
+      "rgba_sha256": "61b977cc4d2edb14c933bf0ac94d100a6216fb1de03ebea9f4448ff7e7c26a84"
+    },
+    {
+      "id": "slate-bean",
+      "texture_key": "slate-bean",
+      "archive_texture": "slate-bean.png",
+      "storage_path": "beeswarm/token/slate-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/slate-bean.zip",
+      "source_texture_entry": "slate-bean.png",
+      "sha256": "b8e68d3ea0cb1054aff9749a2a66e620abcaaa7a8734ea9b4c90e8193965fd30",
+      "rgba_sha256": "dbbea2290657a7d72c4d9c78273beeb6978bc3f7933d07c9326452521d81e1ad"
+    },
+    {
+      "id": "spoiled-bean",
+      "texture_key": "spoiled-bean",
+      "archive_texture": "spoiled-bean.png",
+      "storage_path": "beeswarm/token/spoiled-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/spoiled-bean.zip",
+      "source_texture_entry": "spoiled-bean.png",
+      "sha256": "c44dc06f9f396233a6db3f789b94da5b3cd36b970fbbcbc136aec9772e2371d1",
+      "rgba_sha256": "4194de3b15cb0ab3d81cc1e7f4846a48576f1fe5f6ba58d8feecaed68e0105d2"
+    },
+    {
+      "id": "teal-bean",
+      "texture_key": "teal-bean",
+      "archive_texture": "teal-bean.png",
+      "storage_path": "beeswarm/token/teal-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/teal-bean.zip",
+      "source_texture_entry": "teal-bean.png",
+      "sha256": "0031df8b7a8a4001dfa9b5d0299a199ce68ca705cdac23270614d563a3124dea",
+      "rgba_sha256": "ca84aee061fc5282480e1aec87f84711e3b968487acc2fcd0d24db34aef5f475"
+    },
+    {
+      "id": "token-link",
+      "texture_key": "token-link",
+      "archive_texture": "token-link.png",
+      "storage_path": "beeswarm/token/token-link.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/token-link.zip",
+      "source_texture_entry": "token-link.png",
+      "sha256": "5a30f9119fbddfd6f9a0b7dbb24ac2e35ad5a53dc9da71bc56e7aea1b291d816",
+      "rgba_sha256": "f13f606b096aac658f193447ab8c4c645c1f1727bebc656fba9c9e6e56eeba97"
+    },
+    {
+      "id": "triangulation",
+      "texture_key": "triangulation",
+      "archive_texture": "triangulation.png",
+      "storage_path": "beeswarm/token/triangulation.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/triangulation.zip",
+      "source_texture_entry": "triangulation.png",
+      "sha256": "a76e8642297d5fd0c660cca7a70a7aaf2172d35fb3e2c7e150038330860e8b5a",
+      "rgba_sha256": "e45eb45c9acfcfe41f5f96dd626b50eb461f4092a93235d83b6f76ca47462a41"
+    },
+    {
+      "id": "white-bean",
+      "texture_key": "white-bean",
+      "archive_texture": "white-bean.png",
+      "storage_path": "beeswarm/token/white-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/white-bean.zip",
+      "source_texture_entry": "white-bean.png",
+      "sha256": "e41480a363e1911107a4a35afb6dd036dd39ba183459e5502f7ee37f9b81453f",
+      "rgba_sha256": "bcb54964fbdf74664fa7b114d5103eccb42aa46be39142300c6398340e216d73"
+    },
+    {
+      "id": "white-boost",
+      "texture_key": "white-boost",
+      "archive_texture": "white-boost.png",
+      "storage_path": "beeswarm/token/white-boost.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/white-boost.zip",
+      "source_texture_entry": "white-boost.png",
+      "sha256": "1b51bfda4c2fc67a1bfa683167e4d24835ad1d47dc5d4b518a8f73bb629622a5",
+      "rgba_sha256": "c046d9e10ddca8cf38ad04dc2b40cff06f211d2410fd0d8e113bed79ffbef96e"
+    },
+    {
+      "id": "yellow-bean",
+      "texture_key": "yellow-bean",
+      "archive_texture": "yellow-bean.png",
+      "storage_path": "beeswarm/token/yellow-bean.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/yellow-bean.zip",
+      "source_texture_entry": "yellow-bean.png",
+      "sha256": "a12d74fc6cb5d5fd3d56955d6d84ca4e3e6eaffbb33fc72c2d9a462c7c25d1e2",
+      "rgba_sha256": "212aa574bcec84a91163b731d0296466812e3757cfd9c1a77902b7bb40c82ba0"
+    },
+    {
+      "id": "tornado",
+      "texture_key": "tornado",
+      "archive_texture": "tornado.png",
+      "storage_path": "beeswarm/token/tornado.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen (tornado symbol hand-placed)",
+      "sha256": "5f7d557c1d3c80690b857ac83a77d9b38f9a35e282382cb333fff19b00675781",
+      "rgba_sha256": "25cb8a7e842f8134a3cdff41c15371eb29fc332de84325c79bad63e121d5bd58"
+    },
+    {
+      "id": "electro-field",
+      "texture_key": "electro-field",
+      "archive_texture": "electro-field.png",
+      "storage_path": "beeswarm/token/electro-field.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen",
+      "sha256": "4e8f82b20a0e39808bbc06724855c4a77b805cdb1812fa3277343069cfa91056",
+      "rgba_sha256": "b96f441533ce0d90d0052df48dfd1e291fbb181db5bbfbaacaa00d074c4a049b"
+    },
+    {
+      "id": "lightning-strike",
+      "texture_key": "lightning-strike",
+      "archive_texture": "lightning-strike.png",
+      "storage_path": "beeswarm/token/lightning-strike.png",
+      "source": "template.png rim recolored + symbol drawn via Codex image_gen",
+      "sha256": "c53ca277ae9fc2faafcaa1424b233538deee079f1864173cc4bdb0324c49c8ad",
+      "rgba_sha256": "e2f2d0377a6af68eda140494504aa878cb53ee38c48c86f96a3cefc95906195f"
+    },
+    {
+      "id": "blue-pulse",
+      "texture_key": "blue-pulse",
+      "archive_texture": "blue-pulse.png",
+      "storage_path": "beeswarm/token/blue-pulse.png",
+      "source": "blue-pulse: hue-shifted red-pulse",
+      "sha256": "59f91bd0ce480b10a2e62f97cdd0f2d8527e21f5cc03fa2bb0ec4cf169382b1b",
+      "rgba_sha256": "eb7c31748c25ea41d92da4c75adbb9eec50fcff0dd3afc6bf147ac4f194920ce"
+    }
+  ],
+  "extras": [
+    {
+      "id": "template",
+      "texture_key": "template",
+      "archive_texture": "template.png",
+      "storage_path": "beeswarm/token/template.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/template.zip",
+      "source_texture_entry": "template.png",
+      "sha256": "11d132bd6fa30dba8f15412c6740b6ee78dc965158de6a1fbca3e76e23a21d0e",
+      "rgba_sha256": "ae7387279b49fc1d058c70de68687d55466e7fd92d8bb5f28bf75293af452066",
+      "role": "template"
+    },
+    {
+      "id": "triangulate~",
+      "texture_key": "triangulate-backup",
+      "archive_texture": "triangulate-backup.png",
+      "storage_path": "beeswarm/token/triangulate-backup.png",
+      "source_archive_entry": "assets/minecraft/bedrock/token/triangulate~.zip",
+      "source_texture_entry": "triangulate.png~",
+      "sha256": "11d132bd6fa30dba8f15412c6740b6ee78dc965158de6a1fbca3e76e23a21d0e",
+      "rgba_sha256": "ae7387279b49fc1d058c70de68687d55466e7fd92d8bb5f28bf75293af452066",
+      "role": "backup",
+      "same_pixels_as": "template"
+    }
+  ]
+}

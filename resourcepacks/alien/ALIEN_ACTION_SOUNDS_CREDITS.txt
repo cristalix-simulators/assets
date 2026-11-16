@@ -1,0 +1,41 @@
+Selected Alien action sounds
+Author: heyheytheree
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Unmodified Freesound OGG previews from Soft UI SFX Free.
+
+alien_ether_sell — Продажа эфира
+Selection: 4. Мягкое уведомление о продаже
+Source: https://freesound.org/people/heyheytheree/sounds/871924/
+SHA-256: 587eb91c10567dbf14defc7f36d82f640ea57dc9294ab629cb85ea79f7baa172
+
+alien_slot_place — Установка яйца / пришельца
+Selection: 4. Запуск слота
+Source: https://freesound.org/people/heyheytheree/sounds/871929/
+SHA-256: bfe163de890610d1dd953db215994bd26cccb98eefe5c3f321b067f8e6695479
+
+alien_slot_remove — Снятие яйца / пришельца
+Selection: 1. Освобождение слота
+Source: https://freesound.org/people/heyheytheree/sounds/871928/
+SHA-256: 31e47a5e6a62aafb876b886d08a64d4c633891eba18462bb31f02ea63183a608
+
+Recycler sounds
+Author: Kenney
+License: CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Unmodified OGG files.
+
+alien_ore_load
+Selection: 3. Защёлка приёмника
+Source: https://kenney.nl/assets/rpg-audio
+SHA-256: ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708
+
+alien_recycler_success
+Selection: 3. Энергетический сигнал 3
+Source: https://kenney.nl/assets/digital-audio
+SHA-256: 9048d651b51f528099c384566b0d4c6c597bee8b56c48f3adab7a901feba0fa5
+
+alien_recycler_idle
+Selection: 3. Маленький двигатель
+Source: https://kenney.nl/assets/sci-fi-sounds
+SHA-256: 2bec8ff75d81f0c37a6b78bd63beea6c70375e49ee30b0bbe7f38d654d576831

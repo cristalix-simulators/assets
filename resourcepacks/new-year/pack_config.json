@@ -1,0 +1,91 @@
+{
+  "general": {
+    "project_name": "NYE",
+    "project_version": "1.0.0",
+    "nbt_key": "nye",
+    "default_type": "CLAY_BALL"
+  },
+  "exact_types": {
+    "paper": "PAPER",
+    "wood": "LOG",
+    "wrapping_paper_common": "PAPER",
+    "wrapping_paper_rare": "PAPER",
+    "wrapping_paper_epic": "PAPER",
+    "wrapping_paper_legendary": "PAPER",
+    "wrapping_paper_mythic": "PAPER",
+    "paint_jar_common": "CLAY_BALL",
+    "paint_jar_rare": "CLAY_BALL",
+    "paint_jar_epic": "CLAY_BALL",
+    "paint_jar_legendary": "CLAY_BALL",
+    "paint_jar_mythic": "CLAY_BALL",
+    "gift_sack": "CLAY_BALL",
+    "past_shards": "CLAY_BALL",
+    "candy_cane_axe": "DIAMOND_AXE",
+    "christmas_animated_axe": "DIAMOND_AXE",
+    "festive_shears": "SHEARS",
+    "festivized_shears": "SHEARS",
+    "peppermint_shears": "SHEARS"
+  },
+  "keyword_types": {},
+  "cit_entries": {
+    "gift_common": {
+      "match_names": [
+        "gift_common",
+        "gift_gray"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "gift_rare": {
+      "match_names": [
+        "gift_rare",
+        "gift_blue"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "gift_epic": {
+      "match_names": [
+        "gift_epic",
+        "gift_purple"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "gift_legendary": {
+      "match_names": [
+        "gift_legendary",
+        "gift_gold"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "gift_mythic": {
+      "match_names": [
+        "gift_mythic",
+        "gift_red"
+      ],
+      "items": "CLAY_BALL"
+    },
+    "candy_cane_axe": {
+      "match_names": [
+        "axe"
+      ],
+      "items": "DIAMOND_AXE"
+    },
+    "christmas_animated_axe": {
+      "match_names": [
+        "axe_donate"
+      ],
+      "items": "DIAMOND_AXE"
+    },
+    "festive_shears": {
+      "match_names": [
+        "shears"
+      ],
+      "items": "SHEARS"
+    },
+    "peppermint_shears": {
+      "match_names": [
+        "shears_donate"
+      ],
+      "items": "SHEARS"
+    }
+  }
+}

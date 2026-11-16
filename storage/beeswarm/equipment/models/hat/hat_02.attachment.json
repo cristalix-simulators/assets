@@ -1,0 +1,11 @@
+{
+  "id": "hat_02",
+  "source": {
+    "name": "simple-hats",
+    "sourceEntry": "assets/simplehats/models/item/redshroomcap.json"
+  },
+  "intendedBodyPart": "head",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

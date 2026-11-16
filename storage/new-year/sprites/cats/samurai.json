@@ -1,0 +1,48 @@
+{
+  "id": "samurai",
+  "name": "Самурай",
+  "image": "samurai.png",
+  "url": "${simulator.storage}/new-year/sprites/cats/samurai.png",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "frameCount": 4,
+  "columns": 4,
+  "rows": 1,
+  "fps": 6.25,
+  "loop": true,
+  "order": "row-major",
+  "frames": [
+    {
+      "index": 0,
+      "x": 0,
+      "y": 0,
+      "width": 256,
+      "height": 256,
+      "durationMs": 160
+    },
+    {
+      "index": 1,
+      "x": 256,
+      "y": 0,
+      "width": 256,
+      "height": 256,
+      "durationMs": 160
+    },
+    {
+      "index": 2,
+      "x": 512,
+      "y": 0,
+      "width": 256,
+      "height": 256,
+      "durationMs": 160
+    },
+    {
+      "index": 3,
+      "x": 768,
+      "y": 0,
+      "width": 256,
+      "height": 256,
+      "durationMs": 160
+    }
+  ]
+}

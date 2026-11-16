@@ -1,111 +1,162 @@
-# AlienSimulator Assets
+# Simulator Assets
 
-Resource pack asset builder for AlienSimulator.
+Общий репозиторий ресурс-паков и файлов storage. Каждый режим получает `shared`
+и свой слой: `alien`, `new-year` или `beeswarm`.
 
-## Documentation
+## Структура
 
-- [Alien Simulator (Дом Юрины): ТЗ](docs/tz/alien-simulator-tz.md)
+- `resourcepacks/shared/` — общие UI-текстуры, звуки и символы из коры.
+- `resourcepacks/alien/` — Alien Simulator, его модели и правила предметов.
+- `resourcepacks/new-year/` — весь ресурс-пак New Year's Eve из `nye-dev`.
+- `resourcepacks/beeswarm/` — 30 инструментов, модель слота с вариантами текстур и анимированная пчела.
+- `resourcepacks/<simulator>/pack_config.json` — настройки конкретного режима.
+- `storage/` — файлы для загрузки по URL; `storage/new-year/` сохранён целиком.
 
-## Structure
+Файлы режима перекрывают одноимённые файлы `shared`. `sounds.json` объединяется
+по ключам. Правила предметов Alien находятся в его собственном конфиге.
+Текстуры НГ-сима, отличающиеся от общих, остаются в `new-year` и имеют приоритет.
+Нормализация альфа-канала питомцев включена только для Alien; модели НГ-сима
+сохраняют исходные байты.
 
-- `builder.py` - builds the resource pack zip from `resourcepack/`.
-- `rp_config.json` - project name, version, NBT key, output paths, and CIT item mapping.
-- `resourcepack/` - source resource pack files.
-- `storage/` - extra source assets kept outside the final resource pack layout.
-- `storage/pets/` - pet skin sources, metadata, and the reusable model template.
+## Сборка
 
-## Deployment
+Python 3.11+; для сборки Alien нужен Pillow.
 
-Branch push pipelines detect added, modified, renamed, and deleted files:
+```powershell
+py -3 -m pip install Pillow
+py -3 builder.py --list
+py -3 builder.py --output-dir "build/resourcepack/{pack}"
+py -3 builder.py beeswarm --output-dir build/resourcepack/beeswarm
+```
 
-- Changes in `storage/` run the storage deployment and a Telegram notification
-  without a resource pack hash or copy button.
-- Changes in `resourcepack/`, `builder.py`, or `rp_config.json` run the resource
-  pack build and deployment, followed by the Telegram notification with its hash.
-- Changes affecting both groups run both deployments and send one combined
-  notification with the resource pack hash.
-- Other changes, such as documentation, run neither deployment.
+Без указания режима собираются все три пака. Локальный путь по умолчанию задан
+в `rp_config.json`. `{pack}` подставляет имя каталога режима.
 
-Changes to `.gitlab-ci.yml` run both deployments to validate the updated pipeline.
-New branches and manually started or scheduled branch pipelines run both groups,
-so they can initialize a deployment or force a full redeploy. Storage deployment
-still uploads the whole storage directory whenever its job runs.
+## Публикация
 
-## Build
+CI собирает паки командой:
 
 ```bash
-python builder.py
+python builder.py --output-dir "build/resourcepack/{pack}" --output-name "$CI_COMMIT_SHA"
 ```
 
-The default output is written to `build/resourcepack/AlienSimulator-rp-1.0.0.zip`.
+Путь SFTP: `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/rp/<simulator>/<commit>.zip`.
+Для ветки `dev` публичный адрес имеет вид:
 
-If Minecraft has the configured output ZIP open, the builder keeps a verified
-backup, updates the existing file in place, and validates the finished archive.
-Reload the resource pack in Minecraft after such a build.
-
-For CI/cache-friendly output names:
-
-```bash
-python builder.py --output-dir build/resourcepack --output-name sha1hex
+```text
+https://storage.c7x.dev/matswuuu/simulators/dev/rp/alien/<commit>.zip
+https://storage.c7x.dev/matswuuu/simulators/dev/rp/new-year/<commit>.zip
+https://storage.c7x.dev/matswuuu/simulators/dev/rp/beeswarm/<commit>.zip
 ```
 
-To rebuild the shared pet model with 108 dynamic 64x64 skin variants:
+`<commit>` — полный SHA коммита с успешной сборкой. Это имя версии, а не SHA-1
+содержимого ZIP; контрольная сумма архива отдельно выводится сборщиком.
 
-```bash
-python tools/build_pet_models.py
-```
+Storage публикуется в `${DEPLOY_PATH}/${CI_COMMIT_BRANCH}/` с сохранением
+внутренних путей. Например, `storage/new-year/sounds/nye/ui_click.ogg` доступен
+по адресу `.../dev/new-year/sounds/nye/ui_click.ogg`. Обновление только storage
+не создаёт новую версию ресурс-пака. Перед использованием НГ-сима из общего
+`dev` задайте потребителю новый путь `rp/new-year/` и базовый адрес storage `dev/`.
 
-The generated `bedrock/pets/pet.model` stores the common geometry once and
-exposes pet skins as `texture`, `texture_2`, ..., `texture_108`.
+## Артефакты НГ-сима
 
-To bake the chest hop-and-lean animation into OptiFine CIT models:
+40 моделей: по 10 кубков, корон, цветов и часов. Модели находятся в
+`resourcepacks/new-year/assets/minecraft/bedrock/artifacts/`, иконки предметов —
+в `mcpatcher/cit/artifacts/` того же слоя. Базовый предмет — `CLAY_BALL`,
+NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 
-```powershell
-py -3 tools/bake_chest_cit_walk_animation.py
-```
+Путь модели: `minecraft:bedrock/artifacts/<id>.model`; анимация — `idle`.
+Текстуры моделей встроены в `.model`, иконки 64×64 включены в ресурс-пак.
 
-The baker keeps the eight-frame glow sheets in `mcpatcher/cit/chest/` as its
-source and writes eight synchronized visibility textures to
-`textures/cit_chest_animation/`. This is the Java item-model workaround for
-CIT's lack of animated element transforms. Each phase texture uses two physical
-256x256 frames (hidden/visible); frame interpolation keeps the 0.8-second loop
-smooth without creating additional texture files.
+## Beeswarm
 
-To put the same eight-pose `walk` animation into the original Bedrock archives:
+Инструменты используют NBT `sim_tool=tool_01`–`tool_30`.
+Базовый предмет — `IRON_SHOVEL`; для `tool_04`, `tool_16` и `tool_22` — `SHEARS`.
+Правила инструментов находятся в `resourcepacks/beeswarm/pack_config.json`.
 
-```powershell
-py -3 tools/add_chest_bedrock_animations.py
-```
+Готовая модель: `minecraft:bedrock/beeswarm/hive_slot.model`.
+В модели находятся 43 исходные текстуры 128×128, новые `texture_44` (windy) и `texture_45` (electro)
+и дополнительная `texture_empty` —
+сота без пчелы. Для пустого варианта укажите `texturePath: texture_empty`.
+Отдельные PNG лежат в `storage/beeswarm/hive_slot/`; чистая сота — `empty.png`.
 
-This updates `chest_aura.model`, `chest_dpet.model`, and `chest_pet.model` in
-place. Their filenames, textures, and other archive payloads are preserved.
+Метки способностей: `minecraft:bedrock/beeswarm/mark.model` — табличка на столбе,
+перенесённая из старых Java-моделей `pollen-mark-model.json` и `honey-mark-model.json`.
+Текстуры: `pollen-mark` (по умолчанию, также `texture`) и `honey-mark`.
+Каталог с номерами текстур: `storage/beeswarm/hive_slot/catalog.json`.
+Слот пропорционально уменьшен и отцентрирован в пределах одного блока:
+габариты с учётом поворотов деталей — 0,999 × 0,928 × 0,893 блока при масштабе 1.
+Исходные gifted-слоты используют те же текстуры, но другую геометрию звезды;
+здесь выбрана одна обычная основа по заданию.
 
-To rebuild all four MCPatcher event skyboxes as 512x512 faces
-(1536x1024 RGB atlas, within Cristalix's custom-sky texture limit):
+Пчела: `minecraft:bedrock/beeswarm/bee.model`, для загрузчика `bedrockModel2`.
+Основа — [Minecraft Bee](https://sketchfab.com/3d-models/minecraft-bee-c9937e06e98c463c9a645b299b24cd2f)
+автора Marina Vildanova (kittenpuff), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Из предоставленного `minecraft_bee.glb` перенесена пчела с цельным кубическим
+телом, короткими лапками и ступенчатыми крыльями. Цветок из сцены исключён.
+В модели 34 куба и 19 костей: 30 исходных деталей и 4 дополнительных для мёда
+и пыльцы. Исходное жало сохранено.
 
-```powershell
-py -3 tools/build_direct_event_skyboxes.py
-```
+Внутри 45 сменных текстур 512×512: исходная `texture.png`, 42 скина пчёл
+с лицами из ресурс-пака AnolXD, перенесёнными на новую развёртку,
+и новые `texture_44` — windy, `texture_45` — electro. Исходный
+материал GLB запечён на грани; тело, лапки и основания крыльев перекрашены
+под каждый тип пчелы. PNG и соответствие типов
+ключам текстур лежат в `storage/beeswarm/bee/`, в том числе `catalog.json`.
 
-Each event uses its own original remotely painted 2:1 spherical panorama from
-`storage/sky/original_event_sources/`. The converter projects the complete
-painting, including its lower hemisphere, onto one continuous sphere. No source
-cubemap pixels are reused. The build conditions the longitude seam and poles,
-adds native-resolution direction-space detail, makes all 12 MCPatcher edges and
-eight corners bit-identical, and checks edge derivatives and texture coverage.
+Выбор текстуры: `texture` — исходная; `texture_1` — basic, `texture_2` — baby,
+`texture_24` — gummy, `texture_41` — tabby, `texture_43` — vicious.
+Номера совпадают с каталогом слотов; номер 18 относится к пустому слоту и пропущен.
+Имя без `.png` передаётся в `ModelDisplay.texturePath`, `bedrockTexture` или
+`WorldBedrockModel.setTexture(...)`. В исходнике Blockbench все 43 PNG встроены;
+выбор текстуры в панели меняет внешний вид всей модели.
 
-The server selects an event sky by freezing the map time:
+| Анимация | Длительность | Повтор | Действие |
+|---|---|---|---|
+| `fly` | 2 с | да | Полёт, взмахи крыльев и покачивание |
+| `gather` | 2 с | да | Наклон мордочкой вниз на 45°, небольшие повороты вправо-влево и возврат |
+| `convert` | 0,8 с | нет | Два быстрых оборота вокруг вертикальной оси на месте |
+| `attack` | 1 с | нет | Разворот хвостом вперёд, выпад жалом и возврат |
+| `idle` | 2 с | да | Копия `fly` для загрузчиков с анимацией по умолчанию |
 
-- Meteor Shower: `/time set 18000`
-- Galactic Boss: `/time set 0`
-- Egg Rescue: `/time set 6000`
-- Star Expedition: `/time set 12000`
+Геометрия и внешний вид сверены с GLB; ориентация и масштаб приведены к модели
+питомца, UV перенесены выборкой ближайшего пикселя. Смена всех 43 скинов и
+анимации проверены после повторного открытия `.model` и исходника в Blockbench
+5.2.1. Крылья восстановлены кубами по исходному ступенчатому контуру.
+Запуск действий из игровой логики и проверка в клиенте выполняются отдельно.
 
-Keep `doDaylightCycle` disabled on event maps so the selected sky does not change.
+Обновлённые исходники Blockbench, GIF анимаций, сравнение размеров слота и отчёты
+хранятся локально в `designs/beeswarm-bee-actions-2026-11-05/` (каталог не публикуется
+в Git). Геометрия пчелы, текстуры и анимации
+`fly`, `idle`, `attack` сохранены; новые `convert` и `gather` скрывают мёд и пыльцу.
 
-To rebuild the black sky and fog colormaps for dimensions 0 and 1, used by the
-vanilla lower sky plane and below-horizon fog:
+### Токены BeeSwarm
 
-```powershell
-powershell -ExecutionPolicy Bypass -File tools/build_event_void_colormaps.ps1
-```
+Одна общая модель: `minecraft:bedrock/beeswarm/token.model`.
+Внутри 54 текстуры токенов из `resource-pack-5.0.0-1.zip`, новые `tornado`, `electro-field`,
+`lightning-strike` и `blue-pulse` (синий вариант `red-pulse`), а также исходный шаблон
+и резервный дубль. Геометрия всех исходных токенов одинакова: 17 кубов; PNG 32×32
+и анимации перенесены без изменений.
+
+Текстура выбирается по имени без `.png`: `red-boost`, `blue-boost`, `haste`,
+`token-link` и так далее. По умолчанию используется `red-boost` (также `texture`).
+Полный каталог и PNG — в `storage/beeswarm/token/`.
+Анимации: `idle` — 5 секунд, зациклена; `collect` — 1,5 секунды, однократно.
+
+### Иконки баффов способностей
+
+Плоские иконки 32×32 для HUD баффов: `resourcepacks/beeswarm/assets/simulator/textures/buff/ability/`,
+перенесены из старого `textures/effect/ability/` (без `template.png`). Подкаталоги `bean`,
+`easter`, `morph` и `vicious` сохранены. Добавлены `tornado`, `electro-field`,
+`lightning-strike` и `blue-pulse` — те же PNG, что и в токенах.
+В конфиге способности указываются в
+`buffTextureDisplay.path`, например `simulator:textures/buff/ability/focus.png`.
+
+Иконки разделов инвентаря 32×32: `simulator:textures/menu/menu_bee.png` (пчелиные
+предметы: угощения, royal jelly, яйца) и `simulator:textures/menu/menu_equipment.png`
+(инструменты, одежда, спринклер).
+
+Исходник Blockbench, превью и проверки хранятся локально в
+`designs/beeswarm-tokens-2026-11-05/` (каталог не публикуется в Git).
+Переключение текстур и анимации проверены
+в Blockbench 5.2.1; проверка в клиенте выполняется отдельно.

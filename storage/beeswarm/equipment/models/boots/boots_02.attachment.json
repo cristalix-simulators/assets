@@ -1,0 +1,11 @@
+{
+  "id": "boots_02",
+  "source": {
+    "name": "artifacts-source",
+    "sourceEntry": null
+  },
+  "intendedBodyPart": "left_leg + right_leg",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

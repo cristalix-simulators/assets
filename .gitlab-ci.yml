@@ -4,10 +4,19 @@ stages:
   - build
   - deploy_dirs
   - deploy
-  - notify
+  - purge_cdn
 
 variables:
   STORAGE_SOURCE_DIR: "storage"
+
+  # CDN folder (trailing '/') that deploy jobs upload "$DEPLOY_PATH/$CI_COMMIT_BRANCH" into.
+  # Mirrors such as rustorage.c7x.dev are purged together with storage.c7x.dev.
+  CDN_PURGE_URL: "https://storage.c7x.dev/matswuuu/simulators/$CI_COMMIT_BRANCH/"
+  STORAGE_SERVICE_IMAGE: "registry.gitlab.com/matswuuu_cristalix/simulators/core/storage-service:latest"
+  TOWER_IP: "tower.c7x.dev"
+  TOWER_PORT: "8587"
+  REALM_TYPE: "WWWW"
+  REALM_ID: 123
 
 .ssh_setup:
   before_script:
@@ -33,18 +42,19 @@ build_resourcepack:
   rules: &resourcepack_rules
     - if: '$CI_COMMIT_BRANCH'
       changes:
-        - resourcepack/**/*
+        - resourcepacks/**/*
         - builder.py
         - rp_config.json
         - .gitlab-ci.yml
   before_script:
     - python -m pip install --no-cache-dir Pillow
   script:
-    - python builder.py --output-dir build/resourcepack --output-name sha1hex
+    # Builds every simulator pack (each layered on resourcepacks/shared).
+    - python builder.py --output-dir "build/resourcepack/{pack}" --output-name "$CI_COMMIT_SHA"
   artifacts:
     name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
     paths:
-      - build/resourcepack/*.zip
+      - build/resourcepack/*/*.zip
     expire_in: 7 days
 
 deploy_directories:
@@ -54,7 +64,7 @@ deploy_directories:
     - if: '$CI_COMMIT_BRANCH'
       changes:
         - storage/**/*
-        - resourcepack/**/*
+        - resourcepacks/**/*
         - builder.py
         - rp_config.json
         - .gitlab-ci.yml
@@ -107,31 +117,41 @@ deploy_resourcepack:
     - |
       set -eu
       
-      PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
-      test -n "$PACK_SOURCE"
-      
-      PACK_NAME="$(basename "$PACK_SOURCE")"
-      
       REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
-      REMOTE_PATH="$REMOTE_BASE/rp"
+      REMOTE_RP="$REMOTE_BASE/rp"
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
       
       # Create rp directory.
-      printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
-      printf 'chmod 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      printf -- '-mkdir "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
+      printf 'chmod 755 "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
       
-      # Upload resource pack.
-      printf 'put "%s" "%s/%s"\n' \
-        "$PACK_SOURCE" \
-        "$REMOTE_PATH" \
-        "$PACK_NAME" >> "$SFTP_COMMANDS"
+      # Each simulator pack is built into build/resourcepack/<simulator>/<commit>.zip
+      # and uploaded to rp/<simulator>/<commit>.zip.
+      PACK_COUNT=0
+      for PACK_SOURCE in build/resourcepack/*/*.zip; do
+        test -f "$PACK_SOURCE" || continue
       
-      # Set file permissions.
-      printf 'chmod 644 "%s/%s"\n' \
-        "$REMOTE_PATH" \
-        "$PACK_NAME" >> "$SFTP_COMMANDS"
+        SIMULATOR="$(basename "$(dirname "$PACK_SOURCE")")"
+        PACK_NAME="$(basename "$PACK_SOURCE")"
+        REMOTE_PATH="$REMOTE_RP/$SIMULATOR"
+      
+        printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+        printf 'chmod 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      
+        printf 'put "%s" "%s/%s"\n' \
+          "$PACK_SOURCE" \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        printf 'chmod 644 "%s/%s"\n' \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        PACK_COUNT=$((PACK_COUNT + 1))
+      done
+      test "$PACK_COUNT" -gt 0
       
       sftp \
         -o BatchMode=yes \
@@ -161,7 +181,7 @@ deploy_storage:
       
       SFTP_COMMANDS="$(mktemp)"
       trap 'rm -f "$SFTP_COMMANDS"' EXIT
-      
+
       #
       # Create storage/ itself.
       #
@@ -213,140 +233,57 @@ deploy_storage:
       - build/deployment/storage-success
     expire_in: 7 days
 
-notify_telegram:
-  stage: notify
+purge_cdn_cache:
+  stage: purge_cdn
+  extends: .ssh_setup
+  timeout: 10 minutes
   rules: *deployment_rules
   needs:
-    - job: build_resourcepack
-      artifacts: true
-      optional: true
     - job: deploy_resourcepack
       optional: true
     - job: deploy_storage
-      artifacts: true
       optional: true
+  variables:
+    GIT_STRATEGY: none
   script:
     - |
       set -eu
 
-      export RESOURCEPACK_HASH=""
-      if [ -d build/resourcepack ]; then
-        PACK_SOURCE="$(find build/resourcepack -maxdepth 1 -type f -name '*.zip' -print -quit)"
-        test -n "$PACK_SOURCE"
-        export RESOURCEPACK_HASH="$(basename "$PACK_SOURCE" .zip)"
-      fi
-      export STORAGE_DEPLOYED="0"
-      if [ -f build/deployment/storage-success ]; then
-        export STORAGE_DEPLOYED="1"
-      fi
+      # TOWER_LOGIN, TOWER_PASSWORD, REALM_TYPE and REALM_ID come from CI/CD settings.
+      TOWER_ENV="TOWER_IP TOWER_PORT TOWER_LOGIN TOWER_PASSWORD REALM_TYPE REALM_ID"
 
-      python - <<'PY'
-      import html
-      import json
-      import os
-      import urllib.request
-      from datetime import datetime, timezone
+      for NAME in CDN_PURGE_URL CDN_PURGE_HOST CDN_PURGE_USER STORAGE_SERVICE_IMAGE $TOWER_ENV; do
+        if [ -z "${!NAME:-}" ]; then
+          echo "Missing CI variable: $NAME" >&2
+          exit 1
+        fi
+      done
 
-      required_variables = (
-          "BOT_TOKEN",
-          "CI_PROJECT_URL",
-          "CI_PROJECT_PATH",
-          "CI_COMMIT_SHA",
-          "CI_COMMIT_SHORT_SHA",
-          "CI_COMMIT_REF_NAME",
-          "CI_PIPELINE_URL",
-          "CI_PIPELINE_CREATED_AT",
-      )
-      missing = [name for name in required_variables if not os.environ.get(name)]
-      if missing:
-          raise RuntimeError(f"Missing CI variables: {', '.join(missing)}")
+      # Single-quote a value for the remote login shell.
+      quote() {
+        printf "'%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"
+      }
 
-      env = os.environ
-      project_url = env["CI_PROJECT_URL"].rstrip("/")
-      commit_url = f"{project_url}/-/commit/{env['CI_COMMIT_SHA']}"
-      branch_url = f"{project_url}/-/commits/{env['CI_COMMIT_REF_NAME']}"
-      author = env.get("GITLAB_USER_NAME") or env.get("CI_COMMIT_AUTHOR", "Unknown author")
-      commit_title = env.get("CI_COMMIT_TITLE", "")
-      pipeline_id = env.get("CI_PIPELINE_ID") or env.get("CI_PIPELINE_IID", "")
-      pipeline_label = f"Pipeline #{pipeline_id}" if pipeline_id else "Pipeline"
-      login = env.get("GITLAB_USER_LOGIN", "")
-      pipeline_author = f"{author} ({login})" if login else author
-      commit_author = env.get("CI_COMMIT_AUTHOR", author).split(" <", 1)[0]
-      project_label = " / ".join(env["CI_PROJECT_PATH"].split("/"))
-      before_sha = env.get("CI_COMMIT_BEFORE_SHA", "")
-      compare_url = (
-          f"{project_url}/-/compare/{before_sha}...{env['CI_COMMIT_SHA']}"
-          if before_sha and any(char != "0" for char in before_sha)
-          else commit_url
-      )
-      pipeline_started_at = datetime.fromisoformat(
-          env["CI_PIPELINE_CREATED_AT"].replace("Z", "+00:00")
-      )
-      elapsed_seconds = max(
-          0, int((datetime.now(timezone.utc) - pipeline_started_at).total_seconds())
-      )
-      hours, remainder = divmod(elapsed_seconds, 3600)
-      minutes, seconds = divmod(remainder, 60)
-      pipeline_duration = (
-          f"{hours:02d}:{minutes:02d}:{seconds:02d}"
-          if hours else f"{minutes:02d}:{seconds:02d}"
-      )
-      resourcepack_hash = env.get("RESOURCEPACK_HASH", "")
-      storage_deployed = env.get("STORAGE_DEPLOYED") == "1"
-      if not resourcepack_hash and not storage_deployed:
-          raise RuntimeError("No successful deployment artifacts found")
-      recipients = (1807960951, 1803436418)
+      # Tower settings arrive on stdin and are exported remotely, so `docker run -e NAME`
+      # forwards them without the values ever appearing in a command line.
+      # Rootless Docker keeps its CLI in ~/bin, which non-interactive SSH sessions leave off PATH.
+      REMOTE_COMMAND='PATH="$HOME/bin:$PATH"; while IFS= read -r line; do export "$line"; done; exec docker run --rm --pull always'
+      for NAME in $TOWER_ENV; do
+        REMOTE_COMMAND="$REMOTE_COMMAND -e $NAME"
+      done
+      REMOTE_COMMAND="$REMOTE_COMMAND $(quote "$STORAGE_SERVICE_IMAGE") $(quote "$CDN_PURGE_URL")"
 
-      message_lines = [
-          f"{html.escape(author)} pushed to branch "
-          f'<a href="{html.escape(branch_url, quote=True)}">'
-          f"{html.escape(env['CI_COMMIT_REF_NAME'])}</a> of "
-          f'<a href="{html.escape(project_url, quote=True)}">'
-          f"{html.escape(project_label)}</a> "
-          f'(<a href="{html.escape(compare_url, quote=True)}">Compare changes</a>)',
-          f'<a href="{html.escape(commit_url, quote=True)}">'
-          f"{html.escape(env['CI_COMMIT_SHORT_SHA'])}</a>: "
-          f"{html.escape(commit_title)} - {html.escape(commit_author)}",
-          "",
-          f"{html.escape(env.get('CI_PROJECT_NAME') or env['CI_PROJECT_PATH'].split('/')[-1])}: "
-          f'<a href="{html.escape(env["CI_PIPELINE_URL"], quote=True)}">'
-          f"{html.escape(pipeline_label)}</a> of branch "
-          f"{html.escape(env['CI_COMMIT_REF_NAME'])} by "
-          f"{html.escape(pipeline_author)} has passed in {pipeline_duration}",
-      ]
-      if resourcepack_hash:
-          message_lines.append(f"Resource pack: <code>{html.escape(resourcepack_hash)}</code>")
-      if storage_deployed:
-          message_lines.append("Storage deployed")
-      message = "\n".join(message_lines)
+      echo "Purging CDN cache: $CDN_PURGE_URL"
 
-      for recipient_id in recipients:
-          payload = {
-              "chat_id": recipient_id,
-              "text": message,
-              "parse_mode": "HTML",
-              "disable_web_page_preview": True,
-          }
-          if resourcepack_hash:
-              payload["reply_markup"] = {
-                  "inline_keyboard": [[
-                      {
-                          "text": "Copy hash",
-                          "copy_text": {"text": resourcepack_hash},
-                      }
-                  ]]
-              }
-          request = urllib.request.Request(
-              f"https://api.telegram.org/bot{env['BOT_TOKEN']}/sendMessage",
-              data=json.dumps(payload).encode(),
-              headers={"Content-Type": "application/json"},
-              method="POST",
-          )
-          with urllib.request.urlopen(request, timeout=20) as response:
-              result = json.load(response)
-          if not result.get("ok"):
-              raise RuntimeError(
-                  f"Telegram API rejected notification for {recipient_id}: {result}"
-              )
-          print(f"Telegram notification sent to {recipient_id}")
-      PY
+      # The container exits after the purge; its exit code is the job result.
+      for NAME in $TOWER_ENV; do
+        printf '%s=%s\n' "$NAME" "${!NAME}"
+      done |
+      ssh \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        "$CDN_PURGE_USER@$CDN_PURGE_HOST" \
+        "$REMOTE_COMMAND"
+

@@ -1,0 +1,14 @@
+{
+  "path": "honey-animated.png",
+  "frames": 30,
+  "fps": 10,
+  "frameSize": [
+    910,
+    512
+  ],
+  "layout": "vertical",
+  "durationSeconds": 3,
+  "static": "background.png",
+  "preview": "honey-preview.mp4",
+  "note": "Asset metadata, not automatic menu integration. Legacy parallax layers are separate."
+}

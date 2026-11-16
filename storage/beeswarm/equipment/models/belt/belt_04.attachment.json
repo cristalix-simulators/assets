@@ -1,0 +1,11 @@
+{
+  "id": "belt_04",
+  "source": {
+    "name": "artifacts",
+    "sourceEntry": "createChorusTotem; CharmPose.CHORUS_TOTEM slot 0"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "boots_05",
+  "source": {
+    "name": "glowing-3d-armor",
+    "sourceEntry": "assets/minecraft/models/item/armor/iron/boots.json"
+  },
+  "intendedBodyPart": "left_leg + right_leg",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

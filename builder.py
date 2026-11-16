@@ -54,12 +54,18 @@ IMAGE_FILE_WARNING_KB = 100
 IMAGE_FILE_WARNING_BYTES = IMAGE_FILE_WARNING_KB * 1024
 OTHER_FILE_WARNING_MB = 1
 OTHER_FILE_WARNING_BYTES = OTHER_FILE_WARNING_MB * 1024 * 1024
+PACK_CONFIG_NAME = "pack_config.json"
+PACK_NAME_PLACEHOLDER = "{pack}"
+# JSON files whose top-level keys are merged across layers instead of replaced.
+MERGED_JSON_FILES = {"assets/minecraft/sounds.json"}
 DONATE_ICONS_DIR = ROOT_DIR / "storage" / "alien" / "donate"
 DONATE_ICON_EXCLUDED_PREFIXES = ("alien_banner_",)
 DONATE_ICON_EXCLUDED_KEYWORDS = ("booster",)
+EVENT_ICON_PREFIX = "event-"
 EVENT_CIT_DIR = (
     ROOT_DIR
-    / "resourcepack"
+    / "resourcepacks"
+    / "alien"
     / "assets"
     / "minecraft"
     / "mcpatcher"
@@ -75,9 +81,10 @@ CIT_ITEM_ALIASES = {
 
 @dataclass
 class Config:
+    pack_name: str
     project_name: str
     project_version: str
-    input_dir: Path
+    layer_dirs: List[Path]
     output_dir: Path
     output_name: Optional[str]
     nbt_key: str
@@ -85,104 +92,194 @@ class Config:
     exact_types: Dict[str, str]
     keyword_types: Dict[str, str]
     cit_entries: Dict[str, Dict[str, Any]]
+    normalize_pet_alpha: bool = False
 
     @property
     def output_zip(self) -> Path:
         output_name = self.output_name or f"{self.project_name}-rp-{self.project_version}.zip"
+        output_name = output_name.replace(PACK_NAME_PLACEHOLDER, self.pack_name)
         if output_name.lower() in SHA1_OUTPUT_NAMES:
             output_name = f"{self.project_name}-rp-{self.project_version}.zip"
         if not output_name.endswith(".zip"):
             output_name = f"{output_name}.zip"
-        return self.output_dir / output_name
+        return self.resolved_output_dir / output_name
+
+    @property
+    def resolved_output_dir(self) -> Path:
+        return Path(str(self.output_dir).replace(PACK_NAME_PLACEHOLDER, self.pack_name))
 
     @property
     def should_hash_output_name(self) -> bool:
         return bool(self.output_name and self.output_name.lower() in SHA1_OUTPUT_NAMES)
 
     @classmethod
-    def load(cls, path: Path) -> "Config":
-        path = path.resolve()
-        if not path.exists():
-            raise FileNotFoundError(f"Config file was not found: {path}")
-
-        with path.open("r", encoding="utf-8") as f:
-            raw = json.load(f)
+    def load(
+        cls,
+        pack_name: str,
+        root: "RootConfig",
+        output_dir: Optional[Path] = None,
+        output_name: Optional[str] = None,
+        project_name: Optional[str] = None,
+        project_version: Optional[str] = None,
+    ) -> "Config":
+        layer_dirs = [root.shared_dir, root.pack_dir(pack_name)]
+        raw: Dict[str, Any] = {}
+        for layer_dir in layer_dirs:
+            raw = deep_merge(raw, read_json(layer_dir / PACK_CONFIG_NAME))
 
         general = raw.get("general", {})
-        paths = raw.get("paths", {})
         exact_types = raw.get("exact_types", {})
         keyword_types = raw.get("keyword_types", {})
         cit_entries = raw.get("cit_entries", {})
 
-        project_name = str(
-            os.environ.get("RP_PROJECT_NAME", general.get("project_name", "ResourcePack"))
-        )
-        project_version = str(
-            os.environ.get("RP_PROJECT_VERSION", general.get("project_version", "1.0.0"))
-        )
-        nbt_key = str(os.environ.get("RP_NBT_KEY", general.get("nbt_key", "custom")))
         default_type = str(
             os.environ.get("RP_DEFAULT_TYPE", general.get("default_type", "CLAY_BALL"))
         ).upper()
 
-        config_dir = path.parent
-        input_dir = resolve_path(
-            os.environ.get("RP_INPUT_DIR", paths.get("input_dir", "resourcepack")),
-            config_dir,
-        )
-        output_dir = resolve_path(
-            os.environ.get("RP_OUTPUT_DIR", paths.get("output_dir", "build/resourcepack")),
-            config_dir,
-        )
-        output_name = os.environ.get("RP_OUTPUT_NAME", paths.get("output_name"))
-        if output_name is not None:
-            output_name = str(output_name)
-
-        normalized_exact = {
-            str(name).lower(): str(item_type).upper()
-            for name, item_type in exact_types.items()
-        }
-        normalized_keywords = {
-            str(keyword).lower(): str(item_type).upper()
-            for keyword, item_type in keyword_types.items()
-        }
-        normalized_cit_entries = {
-            str(name).lower(): value
-            for name, value in cit_entries.items()
-            if isinstance(value, dict)
-        }
-
         return cls(
-            project_name=project_name,
-            project_version=project_version,
-            input_dir=input_dir,
-            output_dir=output_dir,
-            output_name=output_name,
-            nbt_key=nbt_key,
+            normalize_pet_alpha=bool(general.get("normalize_pet_alpha", False)),
+            pack_name=pack_name,
+            project_name=project_name
+            or str(os.environ.get("RP_PROJECT_NAME", general.get("project_name", pack_name))),
+            project_version=project_version
+            or str(os.environ.get("RP_PROJECT_VERSION", general.get("project_version", "1.0.0"))),
+            layer_dirs=layer_dirs,
+            output_dir=output_dir or root.output_dir,
+            output_name=output_name or root.output_name,
+            nbt_key=str(os.environ.get("RP_NBT_KEY", general.get("nbt_key", "custom"))),
             default_type=default_type,
-            exact_types=normalized_exact,
-            keyword_types=normalized_keywords,
-            cit_entries=normalized_cit_entries,
+            exact_types={
+                str(name).lower(): str(item_type).upper()
+                for name, item_type in exact_types.items()
+            },
+            keyword_types={
+                str(keyword).lower(): str(item_type).upper()
+                for keyword, item_type in keyword_types.items()
+            },
+            cit_entries={
+                str(name).lower(): value
+                for name, value in cit_entries.items()
+                if isinstance(value, dict)
+            },
         )
 
-    def apply_overrides(
-        self,
-        project_name: Optional[str] = None,
-        project_version: Optional[str] = None,
-        input_dir: Optional[Path] = None,
-        output_dir: Optional[Path] = None,
-        output_name: Optional[str] = None,
-    ) -> None:
-        if project_name:
-            self.project_name = project_name
-        if project_version:
-            self.project_version = project_version
-        if input_dir:
-            self.input_dir = input_dir
-        if output_dir:
-            self.output_dir = output_dir
-        if output_name:
-            self.output_name = output_name
+
+@dataclass
+class RootConfig:
+    packs_dir: Path
+    shared_pack: str
+    output_dir: Path
+    output_name: Optional[str]
+
+    @property
+    def shared_dir(self) -> Path:
+        return self.packs_dir / self.shared_pack
+
+    def pack_dir(self, pack_name: str) -> Path:
+        return self.packs_dir / pack_name
+
+    def available_packs(self) -> List[str]:
+        if not self.packs_dir.is_dir():
+            return []
+        return sorted(
+            path.name
+            for path in self.packs_dir.iterdir()
+            if path.is_dir()
+            and path.name != self.shared_pack
+            and (path / PACK_CONFIG_NAME).is_file()
+        )
+
+    @classmethod
+    def load(cls, path: Path, packs_dir: Optional[Path] = None) -> "RootConfig":
+        path = path.resolve()
+        if not path.exists():
+            raise FileNotFoundError(f"Config file was not found: {path}")
+
+        paths = read_json(path).get("paths", {})
+        config_dir = path.parent
+        output_name = os.environ.get("RP_OUTPUT_NAME", paths.get("output_name"))
+        root = cls(
+            packs_dir=packs_dir
+            or resolve_path(
+                os.environ.get("RP_PACKS_DIR", paths.get("packs_dir", "resourcepacks")),
+                config_dir,
+            ),
+            shared_pack=str(paths.get("shared_pack", "shared")),
+            output_dir=resolve_path(
+                os.environ.get("RP_OUTPUT_DIR", paths.get("output_dir", "build/resourcepack")),
+                config_dir,
+            ),
+            output_name=str(output_name) if output_name is not None else None,
+        )
+        if not root.shared_dir.is_dir():
+            raise FileNotFoundError(f"Shared resource pack was not found: {root.shared_dir}")
+        return root
+
+
+def read_json(path: Path) -> Dict[str, Any]:
+    if not path.is_file():
+        return {}
+    with path.open("r", encoding="utf-8") as f:
+        data = json.load(f)
+    if not isinstance(data, dict):
+        raise ValueError(f"Expected a JSON object in {path}")
+    return data
+
+
+def deep_merge(base: Dict[str, Any], override: Dict[str, Any]) -> Dict[str, Any]:
+    merged = dict(base)
+    for key, value in override.items():
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            merged[key] = deep_merge(merged[key], value)
+        else:
+            merged[key] = value
+    return merged
+
+
+def merge_pack_layers(layer_dirs: List[Path], staging_dir: Path) -> None:
+    """Overlay pack layers in order; later layers override earlier files."""
+    owners: Dict[str, Path] = {}
+    merged_json: Dict[str, Dict[str, Any]] = {}
+
+    for layer_dir in layer_dirs:
+        if not layer_dir.is_dir():
+            raise FileNotFoundError(f"Resource pack layer was not found: {layer_dir}")
+        for src in sorted(layer_dir.rglob("*")):
+            if not src.is_file() or src.name == ".gitkeep":
+                continue
+            rel_path = src.relative_to(layer_dir).as_posix()
+            if rel_path == PACK_CONFIG_NAME:
+                continue
+
+            if rel_path in MERGED_JSON_FILES:
+                layer_data = read_json(src)
+                existing = merged_json.setdefault(rel_path, {})
+                for key in sorted(set(existing) & set(layer_data)):
+                    print(
+                        f'Layer "{layer_dir.name}" overrides key "{key}" in "{rel_path}"'
+                    )
+                existing.update(layer_data)
+                continue
+
+            previous_owner = owners.get(rel_path)
+            if previous_owner is not None:
+                print(
+                    f'Layer "{layer_dir.name}" overrides "{rel_path}" '
+                    f'from "{previous_owner.name}"'
+                )
+            owners[rel_path] = layer_dir
+
+            dst = staging_dir / rel_path
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+
+    for rel_path, data in merged_json.items():
+        dst = staging_dir / rel_path
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(
+            json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
 
 
 def resolve_path(value: Any, base_dir: Path) -> Path:
@@ -289,21 +386,31 @@ def bundle_donate_icons(
 class PackBuilder:
     def __init__(self, config: Config) -> None:
         self.config = config
+        self.input_dir = Path()
 
     def build(self) -> None:
-        in_minecraft_dir = self.config.input_dir / "assets" / "minecraft"
-        if not in_minecraft_dir.exists():
-            raise FileNotFoundError(
-                f"assets/minecraft directory was not found: {in_minecraft_dir}. "
-                "Make sure resourcepack/assets is committed and the configured input_dir "
-                "points to the resource pack root."
-            )
-
+        print(
+            f'\nBuilding pack "{self.config.pack_name}" from layers: '
+            + ", ".join(layer.name for layer in self.config.layer_dirs)
+        )
         self.config.output_zip.parent.mkdir(parents=True, exist_ok=True)
 
         with tempfile.TemporaryDirectory(
+            prefix=f"{self.config.project_name}-rp-staging-"
+        ) as staging, tempfile.TemporaryDirectory(
             prefix=f"{self.config.project_name}-rp-bundler-"
         ) as tmp:
+            self.input_dir = Path(staging)
+            merge_pack_layers(self.config.layer_dirs, self.input_dir)
+
+            in_minecraft_dir = self.input_dir / "assets" / "minecraft"
+            if not in_minecraft_dir.exists():
+                raise FileNotFoundError(
+                    "assets/minecraft directory was not found in any layer of pack "
+                    f'"{self.config.pack_name}": '
+                    + ", ".join(str(layer) for layer in self.config.layer_dirs)
+                )
+
             temp_dir = Path(tmp)
             out_minecraft_dir = temp_dir / "assets" / "minecraft"
 
@@ -314,6 +421,7 @@ class PackBuilder:
             self._write_cit_properties_index(out_minecraft_dir)
             self._copy_extra_asset_namespaces(temp_dir)
             self._copy_root_pack_files(temp_dir)
+            self._validate_chest_cit_textures(out_minecraft_dir)
             self._write_zip(temp_dir)
 
         if self.config.should_hash_output_name:
@@ -322,6 +430,50 @@ class PackBuilder:
         resourcepack_sha1 = self.sha1_file(self.config.output_zip)
         print(f"\nResource pack SHA-1: {resourcepack_sha1}")
         print(f"\nResource pack saved to: {self.config.output_zip}")
+
+    @staticmethod
+    def _validate_chest_cit_textures(minecraft_dir: Path) -> None:
+        """Reject incomplete chest models instead of shipping missing texture references."""
+        chest_dir = minecraft_dir / "mcpatcher" / "cit" / "chests"
+        assets_dir = minecraft_dir.parent.resolve()
+        missing = []
+        for model_path in sorted(chest_dir.glob("*.json")):
+            model = json.loads(model_path.read_text(encoding="utf-8"))
+            textures = model.get("textures", {})
+            for key, reference in textures.items():
+                visited = set()
+                while reference.startswith("#"):
+                    alias = reference[1:]
+                    if alias in visited or alias not in textures:
+                        raise ValueError(f"Invalid texture alias {reference} in {model_path.name}")
+                    visited.add(alias)
+                    reference = textures[alias]
+                suffix = reference if reference.endswith(".png") else reference + ".png"
+                if reference.startswith("./"):
+                    texture_path = model_path.parent / suffix[2:]
+                else:
+                    namespace, separator, relative = suffix.partition(":")
+                    if not separator:
+                        namespace, relative = "minecraft", namespace
+                    texture_path = assets_dir / namespace / "textures" / relative
+                texture_path = texture_path.resolve()
+                if not texture_path.is_relative_to(assets_dir):
+                    raise ValueError(f"Texture outside resource pack: {reference}")
+                if not texture_path.is_file():
+                    missing.append(f"{model_path.name} #{key}: {reference}")
+                elif texture_path.suffix == ".png":
+                    header = texture_path.read_bytes()[:24]
+                    if header[:8] != b"\x89PNG\r\n\x1a\n":
+                        raise ValueError(f"Invalid chest PNG: {texture_path}")
+                    width = int.from_bytes(header[16:20], "big")
+                    height = int.from_bytes(header[20:24], "big")
+                    if width > 0 and height > width and height % width == 0:
+                        metadata = texture_path.with_suffix(".png.mcmeta")
+                        if not metadata.is_file():
+                            missing.append(f"{model_path.name} #{key}: {reference}.mcmeta")
+        if missing:
+            raise FileNotFoundError("Missing CIT chest textures; include their files in the repository:\n" + "\n".join(missing))
+
 
     def resolve_item_type(self, name: str) -> str:
         normalized_name = name.lower()
@@ -519,8 +671,8 @@ class PackBuilder:
             token = unsupported_molang.group(0).decode("ascii", errors="replace")
             raise ValueError(
                 f'Model "{model_file}" contains unsupported Cristalix Molang '
-                f'token "{token}". Run tools/fix_cristalix_model_molang.py '
-                "for this model before building."
+                f'token "{token}". Replace unsupported expressions in '
+                "model.animation before building."
             )
 
         sound_names: List[str] = []
@@ -681,7 +833,7 @@ class PackBuilder:
                 shutil.copy2(src, dst)
 
     def _copy_extra_asset_namespaces(self, temp_dir: Path) -> None:
-        assets_dir = self.config.input_dir / "assets"
+        assets_dir = self.input_dir / "assets"
         if not assets_dir.exists():
             return
 
@@ -698,14 +850,9 @@ class PackBuilder:
                 shutil.copy2(src, dst)
 
     def _copy_root_pack_files(self, temp_dir: Path) -> None:
-        for extra in (
-            "pack.mcmeta",
-            "pack.png",
-            "aliensimulator_simpleblocks_manifest.json",
-        ):
-            src = self.config.input_dir / extra
-            if src.exists():
-                shutil.copy2(src, temp_dir / extra)
+        for src in self.input_dir.iterdir():
+            if src.is_file():
+                shutil.copy2(src, temp_dir / src.name)
 
     def _write_zip(self, temp_dir: Path) -> None:
         output_zip = self.config.output_zip
@@ -724,9 +871,12 @@ class PackBuilder:
                 compression=zipfile.ZIP_DEFLATED,
                 compresslevel=REPRODUCIBLE_ZIP_COMPRESSION_LEVEL,
             ) as zf:
-                self.add_folder_to_zip(zf, temp_dir, arcname_base=temp_dir)
+                self.add_folder_to_zip(
+                    zf, temp_dir, arcname_base=temp_dir,
+                    normalize_pet_alpha=self.config.normalize_pet_alpha,
+                )
 
-            self._validate_zip(temporary_zip)
+            self._validate_zip(temporary_zip, normalize_pet_alpha=self.config.normalize_pet_alpha)
 
             try:
                 os.replace(temporary_zip, output_zip)
@@ -825,7 +975,7 @@ class PackBuilder:
             os.fsync(output_file.fileno())
 
     @classmethod
-    def _validate_zip(cls, path: Path) -> None:
+    def _validate_zip(cls, path: Path, *, normalize_pet_alpha: bool = False) -> None:
         with zipfile.ZipFile(path, "r") as zf:
             broken_entry = zf.testzip()
             if broken_entry is not None:
@@ -856,7 +1006,7 @@ class PackBuilder:
                         "Generated cit_properties index does not exactly match packed CIT rules"
                     )
             for name in zf.namelist():
-                if cls._is_pet_model_path(name):
+                if normalize_pet_alpha and cls._is_pet_model_path(name):
                     _, fixed_pixels = cls._normalize_pet_model_alpha(
                         zf.read(name),
                         name,
@@ -870,7 +1020,7 @@ class PackBuilder:
     def _rename_output_to_sha1(self) -> None:
         current_zip = self.config.output_zip
         sha1_hex = self.sha1_file(current_zip)
-        hashed_zip = self.config.output_dir / f"{sha1_hex}.zip"
+        hashed_zip = self.config.resolved_output_dir / f"{sha1_hex}.zip"
         current_zip.replace(hashed_zip)
         self.config.output_name = hashed_zip.name
 
@@ -910,6 +1060,8 @@ class PackBuilder:
         zf: zipfile.ZipFile,
         folder: Path,
         arcname_base: Optional[Path] = None,
+        *,
+        normalize_pet_alpha: bool = False,
     ) -> None:
         base = arcname_base or folder.parent
         for file in sorted(folder.rglob("*")):
@@ -919,7 +1071,7 @@ class PackBuilder:
                 cls._warn_if_oversized(archive_path, file_size)
                 if file.suffix.lower() == ".model":
                     cls._warn_about_model_contents(file, archive_path)
-                if cls._is_pet_model_path(archive_path):
+                if normalize_pet_alpha and cls._is_pet_model_path(archive_path):
                     payload, fixed_pixels = cls._normalize_pet_model_alpha(
                         file.read_bytes(),
                         archive_path,
@@ -1068,16 +1220,34 @@ class PackBuilder:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Build the AlienSimulator resource pack.")
+    parser = argparse.ArgumentParser(
+        description="Build simulator resource packs layered on top of the shared pack."
+    )
+    parser.add_argument(
+        "packs",
+        nargs="*",
+        help="Simulator packs to build (directory names in packs_dir). Default: all.",
+    )
     parser.add_argument("--config", default=str(CONFIG_PATH), help="Path to rp_config.json.")
-    parser.add_argument("--input-dir", help="Resource pack source directory.")
-    parser.add_argument("--output-dir", help="Directory where the zip should be written.")
+    parser.add_argument("--packs-dir", help="Directory that contains shared/ and simulator packs.")
+    parser.add_argument(
+        "--output-dir",
+        help=f'Directory where the zip should be written. "{PACK_NAME_PLACEHOLDER}" '
+        "is replaced with the pack name.",
+    )
     parser.add_argument(
         "--output-name",
-        help='Output zip filename. Use "sha1hex" to name it after the file SHA-1 hex.',
+        help="Custom ZIP filename or commit ID (optional .zip suffix). "
+        f'"{PACK_NAME_PLACEHOLDER}" is replaced with the pack name. '
+        'Use "sha1hex" for the file SHA-1.',
     )
-    parser.add_argument("--name", help="Override project name.")
+    parser.add_argument("--name", help="Override project name (single pack only).")
     parser.add_argument("--version", help="Override project version.")
+    parser.add_argument(
+        "--list",
+        action="store_true",
+        help="List available simulator packs and exit.",
+    )
     parser.add_argument(
         "--bundle-donate-icons",
         action="store_true",
@@ -1102,7 +1272,6 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-
 def main() -> None:
     args = parse_args()
     if args.icons_only and not args.bundle_donate_icons:
@@ -1117,17 +1286,52 @@ def main() -> None:
             return
 
     config_path = Path(args.config)
-    config = Config.load(config_path)
     config_dir = config_path.resolve().parent
-    config.apply_overrides(
-        project_name=args.name,
-        project_version=args.version,
-        input_dir=resolve_path(args.input_dir, config_dir) if args.input_dir else None,
-        output_dir=resolve_path(args.output_dir, config_dir) if args.output_dir else None,
-        output_name=args.output_name,
+    root = RootConfig.load(
+        config_path,
+        packs_dir=resolve_path(args.packs_dir, config_dir) if args.packs_dir else None,
     )
-    builder = PackBuilder(config)
-    builder.build()
+    available = root.available_packs()
+    if args.list:
+        print("\n".join(available))
+        return
+
+    pack_names = args.packs or available
+    if not pack_names:
+        raise RuntimeError(f"No simulator packs with {PACK_CONFIG_NAME} found in {root.packs_dir}")
+    unknown = [name for name in pack_names if name not in available]
+    if unknown:
+        raise ValueError(
+            f"Unknown pack(s): {', '.join(unknown)}. Available: {', '.join(available)}"
+        )
+    if args.name and len(pack_names) > 1:
+        raise ValueError("--name can only be used when building a single pack")
+
+    configs = [
+        Config.load(
+            name,
+            root,
+            output_dir=resolve_path(args.output_dir, config_dir) if args.output_dir else None,
+            output_name=args.output_name,
+            project_name=args.name,
+            project_version=args.version,
+        )
+        for name in pack_names
+    ]
+    outputs: Dict[Path, str] = {}
+    for config in configs:
+        if config.should_hash_output_name:
+            continue
+        other = outputs.setdefault(config.output_zip, config.pack_name)
+        if other != config.pack_name:
+            raise ValueError(
+                f'Packs "{other}" and "{config.pack_name}" would both be written to '
+                f'"{config.output_zip}". Use "{PACK_NAME_PLACEHOLDER}" in --output-dir '
+                "or --output-name."
+            )
+
+    for config in configs:
+        PackBuilder(config).build()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,296 @@
+{
+  "nye.paper": {
+    "category": "master",
+    "sounds": [
+      "nye/paper"
+    ]
+  },
+  "nye.success": {
+    "category": "master",
+    "sounds": [
+      "nye/success"
+    ]
+  },
+  "nye.toy": {
+    "category": "master",
+    "sounds": [
+      "nye/toy"
+    ]
+  },
+  "nye.wood_hit": {
+    "category": "block",
+    "sounds": [
+      "nye/wood_hit"
+    ]
+  },
+  "nye.music.through_the_snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/through_the_snow",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.remember_winter": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/remember_winter",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.snow_fest": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/snow_fest",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.snow_stage": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/snow_stage",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.land_of_snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/land_of_snow",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.ice_shine_bells": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/ice_shine_bells",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.black_diamond": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/black_diamond",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.wintery_loop": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/wintery_loop",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.christmas_synths": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/christmas_synths",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.merry_early_christmas": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/merry_early_christmas",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.cheerful_christmas_time": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/cheerful_christmas_time",
+        "stream": true
+      }
+    ]
+  },
+  "nye.music.morning_frost": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "music/morning_frost",
+        "stream": true
+      }
+    ]
+  },
+  "nye.day_start": {
+    "category": "master",
+    "sounds": [
+      "nye/day_start"
+    ]
+  },
+  "nye.night_start": {
+    "category": "master",
+    "sounds": [
+      "nye/night_start"
+    ]
+  },
+  "nye.gift_ribbon_tie": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_ribbon_tie"
+    ]
+  },
+  "nye.gift_delivery_success": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_delivery_success"
+    ]
+  },
+  "nye.flower_collect": {
+    "category": "master",
+    "sounds": [
+      "nye/flower_collect"
+    ]
+  },
+  "nye.bells": {
+    "category": "master",
+    "sounds": [
+      "nye/bells"
+    ]
+  },
+  "nye.opencase_common": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_common"
+    ]
+  },
+  "nye.opencase_rare": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_rare"
+    ]
+  },
+  "nye.opencase_epic": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_epic"
+    ]
+  },
+  "nye.opencase_legendary": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_legendary"
+    ]
+  },
+  "nye.opencase_mythic": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_mythic"
+    ]
+  },
+  "nye.opencase_secret": {
+    "category": "master",
+    "sounds": [
+      "nye/opencase_secret"
+    ]
+  },
+  "nye.conveyor": {
+    "category": "block",
+    "sounds": [
+      "nye/conveyor"
+    ]
+  },
+  "nye.bag_fill": {
+    "category": "master",
+    "sounds": [
+      "nye/bag_fill"
+    ]
+  },
+  "nye.rebirth": {
+    "category": "master",
+    "sounds": [
+      "nye/rebirth"
+    ]
+  },
+  "nye.upgrader_success": {
+    "category": "master",
+    "sounds": [
+      "nye/upgrader_success"
+    ]
+  },
+  "nye.upgrader_failure": {
+    "category": "master",
+    "sounds": [
+      "nye/upgrader_failure"
+    ]
+  },
+  "nye.upgrader_tick": {
+    "category": "master",
+    "sounds": [
+      "nye/upgrader_tick"
+    ]
+  },
+  "nye.ui_click": {
+    "category": "master",
+    "sounds": [
+      "nye/ui_click"
+    ]
+  },
+  "nye.npc_click": {
+    "category": "master",
+    "sounds": [
+      "nye/npc_click"
+    ]
+  },
+  "nye.notification": {
+    "category": "master",
+    "sounds": [
+      "nye/notification"
+    ]
+  },
+  "nye.interface_button_click": {
+    "category": "master",
+    "sounds": [
+      "nye/interface_button_click"
+    ]
+  },
+  "nye.santa_gift_fall": {
+    "category": "master",
+    "sounds": [
+      "nye/santa_gift_fall"
+    ]
+  },
+  "nye.santa_flight": {
+    "category": "master",
+    "sounds": [
+      "nye/santa_flight"
+    ]
+  },
+  "nye.gift_roll_reward": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_roll_reward"
+    ]
+  },
+  "nye.gift_roll_spin": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_roll_spin"
+    ]
+  },
+  "nye.gift_confetti_burst": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_confetti_burst"
+    ]
+  }
+}
