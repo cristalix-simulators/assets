@@ -1,0 +1,16 @@
+{
+  "nye_recycler_deposit": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "nye_recycler_deposit"
+    ]
+  },
+  "nye_recycler_success": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "nye_recycler_success"
+    ]
+  }
+}
