@@ -1,0 +1,544 @@
+[
+  {
+    "id": "quantum-cross",
+    "displayName": "Квантовое пересечение",
+    "file": "storage/beeswarm/aura/animated/quantum-cross.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "DISAPPEARING_TRUTH"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "fold variant 0; sparks particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "xenoplasma-pattern",
+    "displayName": "Узор ксеноплазмы",
+    "file": "storage/beeswarm/aura/animated/xenoplasma-pattern.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "VIOLET_ORNAMENT"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "wave variant 1; drift particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "eye-of-the-void",
+    "displayName": "Око Пустоты",
+    "file": "storage/beeswarm/aura/animated/eye-of-the-void.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "MYSTICAL"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "blink variant 0; orbit particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "quantum-orbit",
+    "displayName": "Квантовая орбита",
+    "file": "storage/beeswarm/aura/animated/quantum-orbit.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "SOARING_SONGS"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "orbit variant 0; orbit particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "stellar-seer",
+    "displayName": "Звёздный провидец",
+    "file": "storage/beeswarm/aura/animated/stellar-seer.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "PEARL_GIN"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "blink variant 1; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "plasma-reactor",
+    "displayName": "Плазменный реактор",
+    "file": "storage/beeswarm/aura/animated/plasma-reactor.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "STRANGE_BUTTERFLY"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "pulse variant 0; sparks particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "signal-of-the-ancients",
+    "displayName": "Сигнал Древних",
+    "file": "storage/beeswarm/aura/animated/signal-of-the-ancients.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "DANCING_CLOUDS"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "runes variant 0; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "stellar-core",
+    "displayName": "Звёздное ядро",
+    "file": "storage/beeswarm/aura/animated/stellar-core.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "LOST_UMBRELLA"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "pulse variant 1; orbit particles",
+    "cycleSeconds": 4
+  },
+  {
+    "id": "crystal-matrix",
+    "displayName": "Кристальная матрица",
+    "file": "storage/beeswarm/aura/animated/crystal-matrix.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "AZTEC_AURA_ALT"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "crystal variant 0; sparks particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "supernova-burst",
+    "displayName": "Вспышка сверхновой",
+    "file": "storage/beeswarm/aura/animated/supernova-burst.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "RED_SPIDER"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "burst variant 0; burst particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "hive-overmind",
+    "displayName": "Разум улья",
+    "file": "storage/beeswarm/aura/animated/hive-overmind.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "FROST_TRIBAL_AURA"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "swarm variant 0; swarm particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "dark-matter-bloom",
+    "displayName": "Цветение тёмной материи",
+    "file": "storage/beeswarm/aura/animated/dark-matter-bloom.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "DARK_SNOWFLAKE"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "bloom variant 0; drift particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "hive-fury",
+    "displayName": "Ярость улья",
+    "file": "storage/beeswarm/aura/animated/hive-fury.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "path": "${simulator.storage}/alien/aura/hive_fury.png",
+      "hash": "877d8e5d9f36a819ff550f1979dd290e5ccd84ca"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "swarm variant 1; burst particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "rift-protocol",
+    "displayName": "Протокол разлома",
+    "file": "storage/beeswarm/aura/animated/rift-protocol.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "PINK_ORNAMENT"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "fold variant 1; sparks particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "cryo-singularity",
+    "displayName": "Криосингулярность",
+    "file": "storage/beeswarm/aura/animated/cryo-singularity.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "FROSTY_TRIBUTE"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "crystal variant 1; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "void-portal",
+    "displayName": "Портал Пустоты",
+    "file": "storage/beeswarm/aura/animated/void-portal.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "SAPPHIRE_EYE"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "vortex variant 0; orbit particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "spiral-nebula",
+    "displayName": "Спиральная туманность",
+    "file": "storage/beeswarm/aura/animated/spiral-nebula.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "WAVE"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "vortex variant 1; drift particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "psionic-gateway",
+    "displayName": "Псионические врата",
+    "file": "storage/beeswarm/aura/animated/psionic-gateway.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "BRILLIANT_BEHEMOTH"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "runes variant 1; orbit particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "event-horizon",
+    "displayName": "Горизонт событий",
+    "file": "storage/beeswarm/aura/animated/event-horizon.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "BLACK"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "vortex variant 2; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "bio-circuit",
+    "displayName": "Биоконтур",
+    "file": "storage/beeswarm/aura/animated/bio-circuit.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "EMERALD_FRAME"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "wave variant 0; sparks particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "psionic-core",
+    "displayName": "Псионическое ядро",
+    "file": "storage/beeswarm/aura/animated/psionic-core.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "SPACE"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "pulse variant 2; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "hive-empress",
+    "displayName": "Императрица улья",
+    "file": "storage/beeswarm/aura/animated/hive-empress.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "GARNET_GRIFFIN"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "swarm variant 2; swarm particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "cosmic-bloom",
+    "displayName": "Космическое цветение",
+    "file": "storage/beeswarm/aura/animated/cosmic-bloom.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "MOON_PETALS"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "bloom variant 1; stars particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "apex-mutation",
+    "displayName": "Высшая мутация",
+    "file": "storage/beeswarm/aura/animated/apex-mutation.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "WHISPERING_WALLS"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "bloom variant 2; burst particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "alien-overseer",
+    "displayName": "Инопланетный смотритель",
+    "file": "storage/beeswarm/aura/animated/alien-overseer.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "RAINBOW_KNIGHT"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "blink variant 2; orbit particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "xenon-flame",
+    "displayName": "Пламя Ксенона",
+    "file": "storage/beeswarm/aura/animated/xenon-flame.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "FLAME_ABYSS"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "flame variant 0; rise particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "phantom-swarm",
+    "displayName": "Рой фантомов",
+    "file": "storage/beeswarm/aura/animated/phantom-swarm.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "MYSTICAL_LIGHTNING"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "flame variant 1; drift particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "ancient-labyrinth",
+    "displayName": "Лабиринт Древних",
+    "file": "storage/beeswarm/aura/animated/ancient-labyrinth.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "LABYRINTH_FRAME"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "runes variant 2; sparks particles",
+    "cycleSeconds": 4
+  },
+  {
+    "id": "toxic-symbiosis",
+    "displayName": "Токсичный симбиоз",
+    "file": "storage/beeswarm/aura/animated/toxic-symbiosis.png",
+    "width": 32,
+    "height": 32,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "path": "${simulator.storage}/alien/aura/toxic_symbiosis.png",
+      "hash": "f159ae7f6f5789687641c1d7bf6c02b5350531ac"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "wave variant 2; rise particles",
+    "cycleSeconds": 2
+  },
+  {
+    "id": "hyperspace-core",
+    "displayName": "Ядро гиперпространства",
+    "file": "storage/beeswarm/aura/animated/hyperspace-core.png",
+    "width": 64,
+    "height": 64,
+    "frames": 64,
+    "fps": 16,
+    "layout": "vertical",
+    "source": {
+      "name": "DEEP"
+    },
+    "cases": [
+      "aura0"
+    ],
+    "effect": "orbit variant 1; stars particles",
+    "cycleSeconds": 4
+  }
+]
