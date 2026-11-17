@@ -866,10 +866,10 @@
       ],
       "source_sha256": "16a38bdbaceb578bc461e10e6a056dcf29983022e263a3881ecc5c9cfe8e77d7",
       "palette": [
-        "#d4dfca",
-        "#667b71"
+        "#b080ba",
+        "#5c3468"
       ],
-      "sha256": "cf360aa47d112f10d5a4de2be9faf9b04e1a90bd9cbe41b208db8a9c10838ba1",
+      "sha256": "7fd6d809b560bcc4647f7b988dd1e87de66423e64cf2b72ed6072aed296cdd9b",
       "face_remap": "Torso north face, native UV island"
     },
     {
