@@ -352,14 +352,14 @@
   "display": {
     "thirdperson_righthand": {
       "rotation": [
-        40,
+        0,
         90,
         0
       ],
       "translation": [
         -0.0,
-        6.067073,
-        5.090878
+        7.920001,
+        -1e-06
       ],
       "scale": [
         0.72,
@@ -369,14 +369,14 @@
     },
     "thirdperson_lefthand": {
       "rotation": [
-        40,
+        0,
         90,
         0
       ],
       "translation": [
         -0.0,
-        6.067073,
-        5.090878
+        7.920001,
+        -1e-06
       ],
       "scale": [
         0.72,
