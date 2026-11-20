@@ -1,0 +1,894 @@
+{
+  "start_id": 6000,
+  "count": 108,
+  "blocks": [
+    {
+      "id": 6000,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6000",
+      "java_model": "assets/minecraft/models/block/simple_block_6000.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/12_cake_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6001,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6001",
+      "java_model": "assets/minecraft/models/block/simple_block_6001.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/08_candle_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6002,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6002",
+      "java_model": "assets/minecraft/models/block/simple_block_6002.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/05_carpet_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6003,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6003",
+      "java_model": "assets/minecraft/models/block/simple_block_6003.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/15_chair_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6004,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6004",
+      "java_model": "assets/minecraft/models/block/simple_block_6004.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/01_circle_leaf_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6005,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6005",
+      "java_model": "assets/minecraft/models/block/simple_block_6005.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/07_clock_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6006,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6006",
+      "java_model": "assets/minecraft/models/block/simple_block_6006.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/11_doll_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6007,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6007",
+      "java_model": "assets/minecraft/models/block/simple_block_6007.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/09_gift_box_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6008,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6008",
+      "java_model": "assets/minecraft/models/block/simple_block_6008.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/10_holy_berries_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6009,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6009",
+      "java_model": "assets/minecraft/models/block/simple_block_6009.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/12_cake_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6010,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6010",
+      "java_model": "assets/minecraft/models/block/simple_block_6010.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/13_lantern_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6011,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6011",
+      "java_model": "assets/minecraft/models/block/simple_block_6011.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/20_mailbox_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6012,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6012",
+      "java_model": "assets/minecraft/models/block/simple_block_6012.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/14_rocking_horse_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6013,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6013",
+      "java_model": "assets/minecraft/models/block/simple_block_6013.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/16_ski_board_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6014,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6014",
+      "java_model": "assets/minecraft/models/block/simple_block_6014.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/04_snowglobe_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6015,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6015",
+      "java_model": "assets/minecraft/models/block/simple_block_6015.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/03_sock_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6016,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6016",
+      "java_model": "assets/minecraft/models/block/simple_block_6016.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/06_sofa_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6017,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6017",
+      "java_model": "assets/minecraft/models/block/simple_block_6017.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/17_soilder_doll_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6018,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6018",
+      "java_model": "assets/minecraft/models/block/simple_block_6018.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/18_soilder_doll_woman_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6019,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6019",
+      "java_model": "assets/minecraft/models/block/simple_block_6019.json",
+      "texture": "assets/minecraft/textures/christmas_furniture_v1/02_wall_calender_texture.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6020,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6020",
+      "java_model": "assets/minecraft/models/block/simple_block_6020.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/sign_1.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6021,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6021",
+      "java_model": "assets/minecraft/models/block/simple_block_6021.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/clock.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6022,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6022",
+      "java_model": "assets/minecraft/models/block/simple_block_6022.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/cookies_and_milk.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6023,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6023",
+      "java_model": "assets/minecraft/models/block/simple_block_6023.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/fireplace_with_fire.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6024,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6024",
+      "java_model": "assets/minecraft/models/block/simple_block_6024.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/fireplace_without_fire.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6025,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6025",
+      "java_model": "assets/minecraft/models/block/simple_block_6025.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/green_christmas_tree.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6026,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6026",
+      "java_model": "assets/minecraft/models/block/simple_block_6026.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/left_curtain_close.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6027,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6027",
+      "java_model": "assets/minecraft/models/block/simple_block_6027.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/left_curtain_open.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6028,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6028",
+      "java_model": "assets/minecraft/models/block/simple_block_6028.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/light_with_ribbon.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6029,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6029",
+      "java_model": "assets/minecraft/models/block/simple_block_6029.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/light_without_ribbon.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6030,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6030",
+      "java_model": "assets/minecraft/models/block/simple_block_6030.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/middle_curtain_close.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6031,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6031",
+      "java_model": "assets/minecraft/models/block/simple_block_6031.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/middle_curtain_open.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6032,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6032",
+      "java_model": "assets/minecraft/models/block/simple_block_6032.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/nutcracker.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6033,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6033",
+      "java_model": "assets/minecraft/models/block/simple_block_6033.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/right_curtain_close.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6034,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6034",
+      "java_model": "assets/minecraft/models/block/simple_block_6034.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/right_curtain_open.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6035,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6035",
+      "java_model": "assets/minecraft/models/block/simple_block_6035.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/rocking_chair.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6036,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6036",
+      "java_model": "assets/minecraft/models/block/simple_block_6036.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/rug.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6037,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6037",
+      "java_model": "assets/minecraft/models/block/simple_block_6037.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/snowman.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6038,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6038",
+      "java_model": "assets/minecraft/models/block/simple_block_6038.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/sock.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6039,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6039",
+      "java_model": "assets/minecraft/models/block/simple_block_6039.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/teddy_bear.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6040,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6040",
+      "java_model": "assets/minecraft/models/block/simple_block_6040.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/toy_train.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6041,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6041",
+      "java_model": "assets/minecraft/models/block/simple_block_6041.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_christmas_tree.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6042,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6042",
+      "java_model": "assets/minecraft/models/block/simple_block_6042.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_ribbon_dyable_flat_small_gift.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6043,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6043",
+      "java_model": "assets/minecraft/models/block/simple_block_6043.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_ribbon_dyable_long_flat_gift.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6044,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6044",
+      "java_model": "assets/minecraft/models/block/simple_block_6044.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_ribbon_dyable_long_gift.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6045,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6045",
+      "java_model": "assets/minecraft/models/block/simple_block_6045.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_ribbon_dyable_small_gift.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6046,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6046",
+      "java_model": "assets/minecraft/models/block/simple_block_6046.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/white_ribbon_dyable_small_tall_gift.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6047,
+      "category": "existing_christmas_simple_blocks",
+      "name": "simple_block_6047",
+      "java_model": "assets/minecraft/models/block/simple_block_6047.json",
+      "texture": "assets/minecraft/textures/joshs_christmas_decorations/item/wreath.png",
+      "source_archive": "existing"
+    },
+    {
+      "id": 6048,
+      "category": "spectra_candy_furniture",
+      "name": "candy_chair",
+      "java_model": "assets/minecraft/models/block/simple_block_6048.json",
+      "texture": "assets/minecraft/textures/spectra_candy_furniture/candy_chair.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6049,
+      "category": "spectra_candy_furniture",
+      "name": "candy_short_lamp",
+      "java_model": "assets/minecraft/models/block/simple_block_6049.json",
+      "texture": "assets/minecraft/textures/spectra_candy_furniture/candy_cane_short_lamp.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6050,
+      "category": "spectra_candy_furniture",
+      "name": "candy_stool",
+      "java_model": "assets/minecraft/models/block/simple_block_6050.json",
+      "texture": "assets/minecraft/textures/spectra_candy_furniture/candy_stool.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6051,
+      "category": "spectra_candy_furniture",
+      "name": "candy_tall_chair",
+      "java_model": "assets/minecraft/models/block/simple_block_6051.json",
+      "texture": "assets/minecraft/textures/spectra_candy_furniture/candy_tall_chair.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6052,
+      "category": "spectra_candy_furniture",
+      "name": "candy_tall_lamp",
+      "java_model": "assets/minecraft/models/block/simple_block_6052.json",
+      "texture": "assets/minecraft/textures/spectra_candy_furniture/candy_cane_tall_lamp.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6053,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_carpet",
+      "java_model": "assets/minecraft/models/block/simple_block_6053.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_carpet.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6054,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_crate",
+      "java_model": "assets/minecraft/models/block/simple_block_6054.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_crate.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6055,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_double_couch",
+      "java_model": "assets/minecraft/models/block/simple_block_6055.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_double_couch.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6056,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_house",
+      "java_model": "assets/minecraft/models/block/simple_block_6056.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_house.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6057,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_side_table",
+      "java_model": "assets/minecraft/models/block/simple_block_6057.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_side_table.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6058,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_single_couch",
+      "java_model": "assets/minecraft/models/block/simple_block_6058.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_single_couch.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6059,
+      "category": "spectra_gingerbread_furniture",
+      "name": "gingerbread_table",
+      "java_model": "assets/minecraft/models/block/simple_block_6059.json",
+      "texture": "assets/minecraft/textures/spectra_gingerbread_furniture/gingerbread_table.png",
+      "source_archive": "Spectra Studios Christmas Bundle.zip"
+    },
+    {
+      "id": 6060,
+      "category": "christmas_tree",
+      "name": "christmas_tree",
+      "java_model": "assets/minecraft/models/block/simple_block_6060.json",
+      "texture": "assets/minecraft/textures/christmas_tree_simple_blocks/tree.png",
+      "source_archive": "Christmas-Pack.zip"
+    },
+    {
+      "id": 6061,
+      "category": "christmas_tree",
+      "name": "christmas_tree_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6061.json",
+      "texture": "assets/minecraft/textures/christmas_tree_simple_blocks/tree.png",
+      "source_archive": "Christmas-Pack.zip"
+    },
+    {
+      "id": 6062,
+      "category": "gifts",
+      "name": "christmas_big_present",
+      "java_model": "assets/minecraft/models/block/simple_block_6062.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_big_present/green_big_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6063,
+      "category": "gifts",
+      "name": "christmas_big_present_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6063.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_big_present_java/green_big_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6064,
+      "category": "gifts",
+      "name": "christmas_big_present_white",
+      "java_model": "assets/minecraft/models/block/simple_block_6064.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_big_present_white/white_big_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6065,
+      "category": "gifts",
+      "name": "christmas_big_present_yellow",
+      "java_model": "assets/minecraft/models/block/simple_block_6065.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_big_present_yellow/yellow_big_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6066,
+      "category": "gifts",
+      "name": "christmas_gift_sack",
+      "java_model": "assets/minecraft/models/block/simple_block_6066.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_gift_sack/texture.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6067,
+      "category": "gifts",
+      "name": "christmas_long_present",
+      "java_model": "assets/minecraft/models/block/simple_block_6067.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_long_present/green_long_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6068,
+      "category": "gifts",
+      "name": "christmas_long_present_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6068.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_long_present_java/green_long_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6069,
+      "category": "gifts",
+      "name": "christmas_long_present_pink",
+      "java_model": "assets/minecraft/models/block/simple_block_6069.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_long_present_pink/pink_long_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6070,
+      "category": "gifts",
+      "name": "christmas_long_present_white",
+      "java_model": "assets/minecraft/models/block/simple_block_6070.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_long_present_white/white_long_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6071,
+      "category": "gifts",
+      "name": "christmas_presents_bundle0",
+      "java_model": "assets/minecraft/models/block/simple_block_6071.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_presents_bundle0/blue_small_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6072,
+      "category": "gifts",
+      "name": "christmas_presents_bundle1",
+      "java_model": "assets/minecraft/models/block/simple_block_6072.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_presents_bundle1/green_long_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6073,
+      "category": "gifts",
+      "name": "christmas_santa_sled_bunch_presents",
+      "java_model": "assets/minecraft/models/block/simple_block_6073.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_santa_sled_bunch_presents/santa_sled_bunch_presents.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6074,
+      "category": "gifts",
+      "name": "christmas_santa_sled_bunch_presents_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6074.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_santa_sled_bunch_presents_java/santa_sled_bunch_presents.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6075,
+      "category": "gifts",
+      "name": "christmas_santa_sled_few_presents",
+      "java_model": "assets/minecraft/models/block/simple_block_6075.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_santa_sled_few_presents/santa_sled.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6076,
+      "category": "gifts",
+      "name": "christmas_santa_sled_few_presents_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6076.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_santa_sled_few_presents_java/santa_sled.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6077,
+      "category": "gifts",
+      "name": "christmas_small_present",
+      "java_model": "assets/minecraft/models/block/simple_block_6077.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_small_present/blue_small_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6078,
+      "category": "gifts",
+      "name": "christmas_small_present_blue",
+      "java_model": "assets/minecraft/models/block/simple_block_6078.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_small_present_blue/blue_small_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6079,
+      "category": "gifts",
+      "name": "christmas_small_present_green",
+      "java_model": "assets/minecraft/models/block/simple_block_6079.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_small_present_green/blue_small_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6080,
+      "category": "gifts",
+      "name": "christmas_small_present_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6080.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_small_present_java/blue_small_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6081,
+      "category": "gifts",
+      "name": "christmas_tall_present",
+      "java_model": "assets/minecraft/models/block/simple_block_6081.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_tall_present/blue_tall_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6082,
+      "category": "gifts",
+      "name": "christmas_tall_present_blue",
+      "java_model": "assets/minecraft/models/block/simple_block_6082.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_tall_present_blue/blue_tall_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6083,
+      "category": "gifts",
+      "name": "christmas_tall_present_green",
+      "java_model": "assets/minecraft/models/block/simple_block_6083.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_tall_present_green/blue_tall_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6084,
+      "category": "gifts",
+      "name": "christmas_tall_present_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6084.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/christmas_tall_present_java/blue_tall_present.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6085,
+      "category": "gifts",
+      "name": "spirit_giftbaggreen",
+      "java_model": "assets/minecraft/models/block/simple_block_6085.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/spirit_giftbaggreen/Sleig2h1.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6086,
+      "category": "gifts",
+      "name": "spirit_giftbagred",
+      "java_model": "assets/minecraft/models/block/simple_block_6086.json",
+      "texture": "assets/minecraft/textures/gift_simple_blocks/spirit_giftbagred/Sleigh1.png",
+      "source_archive": "bedrock/gifts"
+    },
+    {
+      "id": 6087,
+      "category": "decorations",
+      "name": "spectra_snowfall2",
+      "java_model": "assets/minecraft/models/block/simple_block_6087.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/spectra_snowfall2/snow_menu_animation2.png",
+      "source_archive": "decorations/christmas_bundle/spectra_snowfall2.model"
+    },
+    {
+      "id": 6088,
+      "category": "decorations",
+      "name": "christmas_stocking_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6088.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/christmas_stocking_java/stocking.png",
+      "source_archive": "decorations/christmas_stocking_java.model"
+    },
+    {
+      "id": 6089,
+      "category": "decorations",
+      "name": "spectra_vines_lights2",
+      "java_model": "assets/minecraft/models/block/simple_block_6089.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/spectra_vines_lights2/light_menu_animation_2.png",
+      "source_archive": "decorations/christmas_bundle/spectra_vines_lights2.model"
+    },
+    {
+      "id": 6090,
+      "category": "decorations",
+      "name": "christmas_turkey",
+      "java_model": "assets/minecraft/models/block/simple_block_6090.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/christmas_turkey/turkey.png",
+      "source_archive": "decorations/christmas_turkey.model"
+    },
+    {
+      "id": 6091,
+      "category": "decorations",
+      "name": "spectra_vines_lights_929e29",
+      "java_model": "assets/minecraft/models/block/simple_block_6091.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/spectra_vines_lights_929e29/light_menu_animation.png",
+      "source_archive": "decorations/christmas_bundle/spectra_vines_lights_929e29.model"
+    },
+    {
+      "id": 6092,
+      "category": "decorations",
+      "name": "christmas_wreath_java",
+      "java_model": "assets/minecraft/models/block/simple_block_6092.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/christmas_wreath_java/wreath.png",
+      "source_archive": "decorations/christmas_wreath_java.model"
+    },
+    {
+      "id": 6093,
+      "category": "decorations",
+      "name": "stonecutter",
+      "java_model": "assets/minecraft/models/block/simple_block_6093.json",
+      "texture": "assets/minecraft/textures/decoration_simple_blocks/stonecutter/stonecutter_saw.png",
+      "source_archive": "Minecraft Java Edition 1.20.2 client: assets/minecraft/models/block/stonecutter.json"
+    },
+    {
+      "id": 6094,
+      "category": "garlands",
+      "name": "Christmas chain garland",
+      "java_model": "assets/minecraft/models/block/simple_block_6094.json",
+      "source_url": "https://modrinth.com/resourcepack/christmas-garland",
+      "source_model": "block/chain",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6095,
+      "category": "garlands",
+      "name": "Multicolour lights",
+      "java_model": "assets/minecraft/models/block/simple_block_6095.json",
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "source_model": "item/slmc",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6096,
+      "category": "garlands",
+      "name": "Chasing lights",
+      "java_model": "assets/minecraft/models/block/simple_block_6096.json",
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "source_model": "item/slm",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6097,
+      "category": "garlands",
+      "name": "Snowman and snowflake lights",
+      "java_model": "assets/minecraft/models/block/simple_block_6097.json",
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "source_model": "item/slsnow",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6098,
+      "category": "garlands_modular",
+      "name": "flat_low",
+      "java_model": "assets/minecraft/models/block/simple_block_6098.json",
+      "start_height": 8,
+      "end_height": 8,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6099,
+      "category": "garlands_modular",
+      "name": "flat_high",
+      "java_model": "assets/minecraft/models/block/simple_block_6099.json",
+      "start_height": 16,
+      "end_height": 16,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6100,
+      "category": "garlands_modular",
+      "name": "quarter_1",
+      "java_model": "assets/minecraft/models/block/simple_block_6100.json",
+      "start_height": 8,
+      "end_height": 12,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6101,
+      "category": "garlands_modular",
+      "name": "quarter_2",
+      "java_model": "assets/minecraft/models/block/simple_block_6101.json",
+      "start_height": 12,
+      "end_height": 16,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6102,
+      "category": "garlands_modular",
+      "name": "quarter_3",
+      "java_model": "assets/minecraft/models/block/simple_block_6102.json",
+      "start_height": 16,
+      "end_height": 20,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6103,
+      "category": "garlands_modular",
+      "name": "quarter_4",
+      "java_model": "assets/minecraft/models/block/simple_block_6103.json",
+      "start_height": 20,
+      "end_height": 24,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6104,
+      "category": "garlands_modular",
+      "name": "half_low",
+      "java_model": "assets/minecraft/models/block/simple_block_6104.json",
+      "start_height": 8,
+      "end_height": 16,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6105,
+      "category": "garlands_modular",
+      "name": "half_high",
+      "java_model": "assets/minecraft/models/block/simple_block_6105.json",
+      "start_height": 16,
+      "end_height": 24,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6106,
+      "category": "garlands_modular",
+      "name": "full",
+      "java_model": "assets/minecraft/models/block/simple_block_6106.json",
+      "start_height": 8,
+      "end_height": 24,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 6107,
+      "category": "garlands_modular",
+      "name": "sag",
+      "java_model": "assets/minecraft/models/block/simple_block_6107.json",
+      "start_height": 8,
+      "end_height": 8,
+      "source_url": "https://modrinth.com/resourcepack/strings-and-things",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

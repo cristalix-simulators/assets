@@ -1,0 +1,29 @@
+{
+  "eggs": [
+    {
+      "egg": "egg_common.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
+      "bedrock_texture": "texture"
+    },
+    {
+      "egg": "egg_rare.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
+      "bedrock_texture": "texture_rare"
+    },
+    {
+      "egg": "egg_epic.model",
+      "model": "assets/minecraft/bedrock/egg/egg1.model",
+      "bedrock_texture": "texture_epic"
+    },
+    {
+      "egg": "egg_legendary.model",
+      "model": "assets/minecraft/bedrock/egg/egg2.model",
+      "bedrock_texture": "texture"
+    },
+    {
+      "egg": "egg_mythic.model",
+      "model": "assets/minecraft/bedrock/egg/egg2.model",
+      "bedrock_texture": "texture_mythic"
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "description": "Visual asset catalog. Apparel stats, progression, shops and runtime attachment are not configured by this file.",
+  "items": [
+    {
+      "id": "bag_01",
+      "displayName": "Походный ранец",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_01.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_02",
+      "displayName": "Бамбуковая корзина",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_02.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_03",
+      "displayName": "Медовая банка",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_03.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_04",
+      "displayName": "Заплечный сундучок",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_04.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_05",
+      "displayName": "Чёрный саквояж",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_05.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_06",
+      "displayName": "Ракетный ранец",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_06.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_07",
+      "displayName": "Плюшевый барашек",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_07.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_08",
+      "displayName": "Стальной контейнер",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_08.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_09",
+      "displayName": "Кожаный портфель",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_09.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_10",
+      "displayName": "Сумка странника",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_10.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_11",
+      "displayName": "Шестерёнчатый ранец",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_11.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_12",
+      "displayName": "Кристальный накопитель",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_12.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked",
+        "url": "https://github.com/MrCrayfish/Backpacked",
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        },
+        "author": "MrCrayfish"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_13",
+      "displayName": "Полевой терминал",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_13.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Wet Backapacks",
+        "url": "https://modrinth.com/mod/wet-backapacks",
+        "license": {
+          "id": "LGPL-2.1-or-later",
+          "name": "GNU Lesser General Public License v2.1 or later",
+          "url": " https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+        },
+        "author": "tvRchWDU"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_14",
+      "displayName": "Рюкзак исследователя",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_14.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Wet Backapacks",
+        "url": "https://modrinth.com/mod/wet-backapacks",
+        "license": {
+          "id": "LGPL-2.1-or-later",
+          "name": "GNU Lesser General Public License v2.1 or later",
+          "url": " https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+        },
+        "author": "tvRchWDU"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_15",
+      "displayName": "Рыбацкий рюкзак",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_15.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Wet Backapacks",
+        "url": "https://modrinth.com/mod/wet-backapacks",
+        "license": {
+          "id": "LGPL-2.1-or-later",
+          "name": "GNU Lesser General Public License v2.1 or later",
+          "url": " https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+        },
+        "author": "tvRchWDU"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_16",
+      "displayName": "Двухъярусный рюкзак",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_16.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "guita's Backpacks",
+        "url": "https://modrinth.com/mod/guitas-backpacks",
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "url": null
+        },
+        "author": "SaapNZcO"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_17",
+      "displayName": "Экспедиционный рюкзак",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_17.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked Up!",
+        "url": "https://modrinth.com/mod/backpacked-up",
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "url": null
+        },
+        "author": "ZeadMo6J"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_18",
+      "displayName": "Крылатый ранец",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_18.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpack Club",
+        "url": "https://modrinth.com/mod/backpack-club",
+        "license": {
+          "id": "LicenseRef-All-Rights-Reserved",
+          "name": "",
+          "url": null
+        },
+        "author": "Wteviuqo"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_19",
+      "displayName": "Медный баллон",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_19.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Create",
+        "url": "https://github.com/Creators-of-Create/Create",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "author": "Creators-of-Create"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "bag_20",
+      "displayName": "Телевизор на спине",
+      "equipmentType": "BAG",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/bag/bag_20.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "Backpacked: Mind Palace",
+        "url": "https://modrinth.com/mod/backpacked-mind-palace",
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "url": null
+        },
+        "author": "TiFG8Psc"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "hat_01",
+      "displayName": "Соломенная шляпа",
+      "equipmentType": "HAT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/hat/hat_01.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "simple-hats",
+        "sourceEntry": "assets/simplehats/models/item/farmerbrim.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "hat_02",
+      "displayName": "Грибная шапка",
+      "equipmentType": "HAT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/hat/hat_02.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "simple-hats",
+        "sourceEntry": "assets/simplehats/models/item/redshroomcap.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "hat_03",
+      "displayName": "Сомбреро",
+      "equipmentType": "HAT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/hat/hat_03.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "simple-hats",
+        "sourceEntry": "assets/simplehats/models/item/sombrero.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-pack"
+    },
+    {
+      "id": "hat_04",
+      "displayName": "Берет с бантом",
+      "equipmentType": "HAT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/hat/hat_04.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "simple-hats",
+        "sourceEntry": "assets/simplehats/models/item/beret_ribbon.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "hat_05",
+      "displayName": "Цветочный венок",
+      "equipmentType": "HAT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/hat/hat_05.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "simple-hats",
+        "sourceEntry": "assets/simplehats/models/item/flowercrown.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "belt_01",
+      "displayName": "Пояс с карманами",
+      "equipmentType": "BELT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/belt/belt_01.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "utility-belt-source",
+        "sourceEntry": null
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "belt_02",
+      "displayName": "Круг-фламинго",
+      "equipmentType": "BELT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/belt/belt_02.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "artifacts-source",
+        "sourceEntry": null
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "belt_03",
+      "displayName": "Медные штаны",
+      "equipmentType": "BELT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/belt/belt_03.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "glowing-3d-armor",
+        "sourceEntry": "assets/minecraft/models/item/armor/copper/leggings.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "belt_04",
+      "displayName": "Пояс с ягодным тотемом",
+      "equipmentType": "BELT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/belt/belt_04.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "artifacts",
+        "sourceEntry": "createChorusTotem; CharmPose.CHORUS_TOTEM slot 0"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "belt_05",
+      "displayName": "Штаны странника",
+      "equipmentType": "BELT",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/belt/belt_05.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "irons-spells-n-spellbooks",
+        "sourceEntry": "assets/irons_spellbooks/geo/wandering_magician_armor.geo.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "boots_01",
+      "displayName": "Роликовый ботинок",
+      "equipmentType": "BOOTS",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/boots/boots_01.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "relics",
+        "sourceEntry": "RollerSkateModel"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "boots_02",
+      "displayName": "Крылатые сапоги",
+      "equipmentType": "BOOTS",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/boots/boots_02.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "artifacts-source",
+        "sourceEntry": null
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "boots_03",
+      "displayName": "Ботинок прыгуна",
+      "equipmentType": "BOOTS",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/boots/boots_03.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "relics",
+        "sourceEntry": "springy_boot"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "boots_04",
+      "displayName": "Ботинок экзоскелета",
+      "equipmentType": "BOOTS",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/boots/boots_04.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "mekanism-source",
+        "sourceEntry": "assets/mekanism/models/item/left_free_runner.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    },
+    {
+      "id": "boots_05",
+      "displayName": "Стальные сапоги",
+      "equipmentType": "BOOTS",
+      "modelDisplay": {
+        "path": "bedrock/beeswarm/equipment/boots/boots_05.model",
+        "texturePath": "texture"
+      },
+      "source": {
+        "name": "glowing-3d-armor",
+        "sourceEntry": "assets/minecraft/models/item/armor/iron/boots.json"
+      },
+      "gameplayConfigured": false,
+      "clientTested": false,
+      "sourceKind": "external-minecraft-java-mesh"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "belt_05",
+  "source": {
+    "name": "irons-spells-n-spellbooks",
+    "sourceEntry": "assets/irons_spellbooks/geo/wandering_magician_armor.geo.json"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}

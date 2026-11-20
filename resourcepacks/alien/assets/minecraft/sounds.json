@@ -1,0 +1,97 @@
+{
+  "night_start": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "night_start"
+    ]
+  },
+  "awakening_beam": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "awakening_beam"
+    ]
+  },
+  "am6_laser_beam_charge_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_charge_sfx_1"
+    ]
+  },
+  "am6_laser_beam_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_sfx_1"
+    ]
+  },
+  "am6_laser_beam_wind_sfx_1": {
+    "replace": true,
+    "sounds": [
+      "am6_laser_beam_wind_sfx_1"
+    ]
+  },
+  "alien_notification": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_notification"
+    ]
+  },
+  "alien_merge_success": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_merge_success"
+    ]
+  },
+  "alien_mining_hit": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_mining_hit"
+    ]
+  },
+  "alien_ether_sell": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_ether_sell"
+    ]
+  },
+  "alien_slot_place": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_slot_place"
+    ]
+  },
+  "alien_slot_remove": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_slot_remove"
+    ]
+  },
+  "alien_ore_load": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_ore_load"
+    ]
+  },
+  "alien_recycler_success": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_recycler_success"
+    ]
+  },
+  "alien_recycler_idle": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "alien_recycler_idle"
+    ]
+  }
+}

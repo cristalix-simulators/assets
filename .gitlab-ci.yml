@@ -1,0 +1,289 @@
+image: python:3.11-slim
+
+stages:
+  - build
+  - deploy_dirs
+  - deploy
+  - purge_cdn
+
+variables:
+  STORAGE_SOURCE_DIR: "storage"
+
+  # CDN folder (trailing '/') that deploy jobs upload "$DEPLOY_PATH/$CI_COMMIT_BRANCH" into.
+  # Mirrors such as rustorage.c7x.dev are purged together with storage.c7x.dev.
+  CDN_PURGE_URL: "https://storage.c7x.dev/matswuuu/simulators/$CI_COMMIT_BRANCH/"
+  STORAGE_SERVICE_IMAGE: "registry.gitlab.com/matswuuu_cristalix/simulators/core/storage-service:latest"
+  TOWER_IP: "tower.c7x.dev"
+  TOWER_PORT: "8587"
+  REALM_TYPE: "WWWW"
+  REALM_ID: 123
+
+.ssh_setup:
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends openssh-client
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+
+    - test -n "$SSH_PRIVATE_KEY"
+    - printf '%s' "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/deploy_key
+    - chmod 600 ~/.ssh/deploy_key
+
+    - test -n "$SSH_KNOWN_HOSTS"
+    - printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+
+    - test -n "$DEPLOY_USER"
+    - test -n "$DEPLOY_HOST"
+    - test -n "$DEPLOY_PATH"
+
+build_resourcepack:
+  stage: build
+  rules: &resourcepack_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - resourcepacks/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
+  before_script:
+    - python -m pip install --no-cache-dir Pillow
+  script:
+    # Builds every simulator pack (each layered on resourcepacks/shared).
+    - python builder.py --output-dir "build/resourcepack/{pack}" --output-name "$CI_COMMIT_SHA"
+  artifacts:
+    name: "$CI_PROJECT_NAME-resourcepack-$CI_COMMIT_SHORT_SHA"
+    paths:
+      - build/resourcepack/*/*.zip
+    expire_in: 7 days
+
+deploy_directories:
+  stage: deploy_dirs
+  extends: .ssh_setup
+  rules: &deployment_rules
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - resourcepacks/**/*
+        - builder.py
+        - rp_config.json
+        - .gitlab-ci.yml
+  script:
+    - |
+      set -eu
+      
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+      
+      # Create each component of the deployment path.
+      # SFTP mkdir does not have -p, so create them one by one.
+      ACCUM=""
+      
+      OLD_IFS="$IFS"
+      IFS='/'
+      
+      for PART in $REMOTE_BASE; do
+        [ -z "$PART" ] && continue
+      
+        ACCUM="${ACCUM:+$ACCUM/}$PART"
+      
+        printf -- '-mkdir "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
+      
+        # SFTP chmod is NOT recursive.
+        printf 'chmod 755 "%s"\n' "$ACCUM" >> "$SFTP_COMMANDS"
+      done
+      
+      IFS="$OLD_IFS"
+      
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
+
+deploy_resourcepack:
+  stage: deploy
+  extends: .ssh_setup
+  rules: *resourcepack_rules
+  needs:
+    - job: build_resourcepack
+      artifacts: true
+    - job: deploy_directories
+  script:
+    - |
+      set -eu
+      
+      REMOTE_BASE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      REMOTE_RP="$REMOTE_BASE/rp"
+      
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+      
+      # Create rp directory.
+      printf -- '-mkdir "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
+      printf 'chmod 755 "%s"\n' "$REMOTE_RP" >> "$SFTP_COMMANDS"
+      
+      # Each simulator pack is built into build/resourcepack/<simulator>/<commit>.zip
+      # and uploaded to rp/<simulator>/<commit>.zip.
+      PACK_COUNT=0
+      for PACK_SOURCE in build/resourcepack/*/*.zip; do
+        test -f "$PACK_SOURCE" || continue
+      
+        SIMULATOR="$(basename "$(dirname "$PACK_SOURCE")")"
+        PACK_NAME="$(basename "$PACK_SOURCE")"
+        REMOTE_PATH="$REMOTE_RP/$SIMULATOR"
+      
+        printf -- '-mkdir "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+        printf 'chmod 755 "%s"\n' "$REMOTE_PATH" >> "$SFTP_COMMANDS"
+      
+        printf 'put "%s" "%s/%s"\n' \
+          "$PACK_SOURCE" \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        printf 'chmod 644 "%s/%s"\n' \
+          "$REMOTE_PATH" \
+          "$PACK_NAME" >> "$SFTP_COMMANDS"
+      
+        PACK_COUNT=$((PACK_COUNT + 1))
+      done
+      test "$PACK_COUNT" -gt 0
+      
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
+
+deploy_storage:
+  stage: deploy
+  extends: .ssh_setup
+  rules:
+    - if: '$CI_COMMIT_BRANCH'
+      changes:
+        - storage/**/*
+        - .gitlab-ci.yml
+  needs:
+    - job: deploy_directories
+  script:
+    - |
+      set -eu
+      
+      test -d "$STORAGE_SOURCE_DIR"
+      
+      REMOTE_STORAGE="${DEPLOY_PATH%/}/$CI_COMMIT_BRANCH"
+      
+      SFTP_COMMANDS="$(mktemp)"
+      trap 'rm -f "$SFTP_COMMANDS"' EXIT
+
+      #
+      # Create storage/ itself.
+      #
+      printf -- '-mkdir "%s"\n' "$REMOTE_STORAGE" >> "$SFTP_COMMANDS"
+      printf 'chmod 755 "%s"\n' "$REMOTE_STORAGE" >> "$SFTP_COMMANDS"
+      
+      #
+      # Create all directories below storage/.
+      #
+      find "$STORAGE_SOURCE_DIR" -mindepth 1 -type d -print0 |
+      while IFS= read -r -d '' LOCAL_DIR; do
+        RELATIVE_DIR="${LOCAL_DIR#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_DIR="$REMOTE_STORAGE/$RELATIVE_DIR"
+      
+        printf -- '-mkdir "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
+        printf 'chmod 755 "%s"\n' "$REMOTE_DIR" >> "$SFTP_COMMANDS"
+      
+      done
+      
+      #
+      # Upload all files.
+      #
+      find "$STORAGE_SOURCE_DIR" -type f -print0 |
+      while IFS= read -r -d '' LOCAL_FILE; do
+      
+        RELATIVE_FILE="${LOCAL_FILE#"$STORAGE_SOURCE_DIR"/}"
+        REMOTE_FILE="$REMOTE_STORAGE/$RELATIVE_FILE"
+      
+        printf 'put "%s" "%s"\n' \
+          "$LOCAL_FILE" \
+          "$REMOTE_FILE" >> "$SFTP_COMMANDS"
+      
+        printf 'chmod 644 "%s"\n' "$REMOTE_FILE" >> "$SFTP_COMMANDS"
+      
+      done
+      
+      sftp \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        -b "$SFTP_COMMANDS" \
+        "$DEPLOY_USER@$DEPLOY_HOST"
+
+    - mkdir -p build/deployment
+    - touch build/deployment/storage-success
+  artifacts:
+    paths:
+      - build/deployment/storage-success
+    expire_in: 7 days
+
+purge_cdn_cache:
+  stage: purge_cdn
+  extends: .ssh_setup
+  timeout: 10 minutes
+  rules: *deployment_rules
+  needs:
+    - job: deploy_resourcepack
+      optional: true
+    - job: deploy_storage
+      optional: true
+  variables:
+    GIT_STRATEGY: none
+  script:
+    - |
+      set -eu
+
+      # TOWER_LOGIN, TOWER_PASSWORD, REALM_TYPE and REALM_ID come from CI/CD settings.
+      TOWER_ENV="TOWER_IP TOWER_PORT TOWER_LOGIN TOWER_PASSWORD REALM_TYPE REALM_ID"
+
+      for NAME in CDN_PURGE_URL CDN_PURGE_HOST CDN_PURGE_USER STORAGE_SERVICE_IMAGE $TOWER_ENV; do
+        if [ -z "${!NAME:-}" ]; then
+          echo "Missing CI variable: $NAME" >&2
+          exit 1
+        fi
+      done
+
+      # Single-quote a value for the remote login shell.
+      quote() {
+        printf "'%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"
+      }
+
+      # Tower settings arrive on stdin and are exported remotely, so `docker run -e NAME`
+      # forwards them without the values ever appearing in a command line.
+      # Rootless Docker keeps its CLI in ~/bin, which non-interactive SSH sessions leave off PATH.
+      REMOTE_COMMAND='PATH="$HOME/bin:$PATH"; while IFS= read -r line; do export "$line"; done; exec docker run --rm --pull always'
+      for NAME in $TOWER_ENV; do
+        REMOTE_COMMAND="$REMOTE_COMMAND -e $NAME"
+      done
+      REMOTE_COMMAND="$REMOTE_COMMAND $(quote "$STORAGE_SERVICE_IMAGE") $(quote "$CDN_PURGE_URL")"
+
+      echo "Purging CDN cache: $CDN_PURGE_URL"
+
+      # The container exits after the purge; its exit code is the job result.
+      for NAME in $TOWER_ENV; do
+        printf '%s=%s\n' "$NAME" "${!NAME}"
+      done |
+      ssh \
+        -o BatchMode=yes \
+        -o StrictHostKeyChecking=yes \
+        -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+        -i "$HOME/.ssh/deploy_key" \
+        "$CDN_PURGE_USER@$CDN_PURGE_HOST" \
+        "$REMOTE_COMMAND"
+

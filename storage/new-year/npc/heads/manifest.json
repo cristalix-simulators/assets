@@ -1,0 +1,108 @@
+{
+  "size": [
+    32,
+    32
+  ],
+  "view": "front",
+  "method": "orthographic render of existing Head bone and descendants",
+  "npcs": [
+    {
+      "texture": "new-year/npc/heads/npc_locations.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_locations.model",
+      "source_sha256": "7db55f3e9fac63a72c6033e2523c38a9bd0d198ab7e2cc5b780f8e8c80fec074",
+      "excluded_bones": [
+        "screen"
+      ],
+      "visible_bounds": [
+        2,
+        4,
+        30,
+        28
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_mechanics.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_mechanics.model",
+      "source_sha256": "afdbaeecede150f57bdc51f867d8d25de71f851439252744c2c057bf0f14eb27",
+      "excluded_bones": [],
+      "visible_bounds": [
+        1,
+        3,
+        31,
+        30
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_xmas_nutcracker.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_xmas_nutcracker.model",
+      "source_sha256": "ff6c46f7e6eb451d0f10d04aba689e0dac53c2ae9db138b015215bbbda14e416",
+      "excluded_bones": [],
+      "visible_bounds": [
+        7,
+        2,
+        25,
+        30
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_quests.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_quests.model",
+      "source_sha256": "ca19324c9dd8894d1d5cc5e0dbd09b0f00bf92037658cf1ca851021bf90bd458",
+      "excluded_bones": [],
+      "visible_bounds": [
+        2,
+        2,
+        30,
+        30
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_xmas_reindeer.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_xmas_reindeer.model",
+      "source_sha256": "826c70560438215d2c821dbfa9b1e1a53a4db9c091f39af86925d49ea6229a5c",
+      "excluded_bones": [],
+      "visible_bounds": [
+        2,
+        3,
+        30,
+        29
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_awakening.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_awakening.model",
+      "source_sha256": "383ae8102b1dfee9d3b2a7f90ed7e5d74f8b6f0658ae059056e3d550fc797293",
+      "excluded_bones": [],
+      "visible_bounds": [
+        2,
+        2,
+        30,
+        30
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_upgrade1.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_upgrade1.model",
+      "source_sha256": "98e4abeb4892d50fa6b1d5f23f61984903c8561d8352222e89ed962c806ed9bb",
+      "excluded_bones": [],
+      "visible_bounds": [
+        2,
+        2,
+        30,
+        30
+      ]
+    },
+    {
+      "texture": "new-year/npc/heads/npc_upgrade2.png",
+      "source": "resourcepack/assets/minecraft/bedrock/npcs/npc_upgrade2.model",
+      "source_sha256": "a935a7ebad893e0dc3289b14128c5d89e83db98566f12231a5905181ae3b9bdd",
+      "excluded_bones": [],
+      "visible_bounds": [
+        2,
+        2,
+        30,
+        30
+      ]
+    }
+  ]
+}

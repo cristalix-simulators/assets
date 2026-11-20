@@ -1,0 +1,23 @@
+Garland assets adapted under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+6094: Christmas Garland by Lexa_ru
+https://modrinth.com/resourcepack/christmas-garland
+Source version: Chain-Garland_v1.0(with animation).
+Changes: namespaced textures and Simple Block registration; original geometry,
+UV coordinates and animated/emissive texture files retained.
+
+6095-6097: Strings & Things by Emphur
+https://modrinth.com/resourcepack/strings-and-things
+Source: Strings & Things 1.21.5-10, models slmc, slm, slsnow.
+Changes: removed unresolved item parent, shifted strings vertically to hang
+from the placed block, added item display transforms and Simple Block
+registration; original geometry, UV coordinates and texture animation retained.
+The source pack credits Wondarkus's Garland for style inspiration.
+
+No endorsement by the original authors is implied.
+
+6098-6107: Additional modular adaptations of Emphur's slmc lights:
+one-block wire sections with quarter/half/full-block slopes and a sag section.
+Original bulb geometry, UVs and animated multi texture retained; bulbs moved
+to stay vertical along a new connecting wire profile.

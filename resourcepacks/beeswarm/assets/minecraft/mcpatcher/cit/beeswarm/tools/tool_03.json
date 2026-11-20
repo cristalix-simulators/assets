@@ -1,0 +1,492 @@
+{
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "1": "minecraft:beeswarm/equipment/external/adventurer/adventurer_wood-shovel",
+    "particle": "minecraft:beeswarm/equipment/external/adventurer/adventurer_wood-shovel"
+  },
+  "elements": [
+    {
+      "from": [
+        5.51553,
+        15.55025,
+        7.48
+      ],
+      "to": [
+        10.46528,
+        20.5,
+        8.52
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8.01553,
+          18,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            4.75,
+            12.25,
+            6
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            13.25,
+            4.75,
+            13.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            12.25,
+            4.75,
+            13.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            4.75,
+            12.25,
+            5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        4.48,
+        11,
+        7.5
+      ],
+      "to": [
+        11.48,
+        18,
+        8.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          10.75,
+          11.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            6,
+            11.75,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            13.25,
+            6,
+            13.5,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            11.75,
+            6,
+            13.5,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            11.75,
+            6,
+            12,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            11.75,
+            7.5,
+            13.5,
+            7.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        6.48,
+        10.98,
+        6.98
+      ],
+      "to": [
+        9.52,
+        15.02,
+        9.02
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          10.75,
+          4
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            6.75,
+            12.25,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            12.75,
+            6.75,
+            13,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            12.25,
+            6.75,
+            13,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            12.25,
+            6.75,
+            12.5,
+            7.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            12.25,
+            6.75,
+            13,
+            7
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12.25,
+            7.5,
+            13,
+            7.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        -8,
+        7
+      ],
+      "to": [
+        9,
+        11,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          21.8,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12.75,
+            7.75,
+            12.25,
+            12.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            12.5,
+            7.75,
+            12.75,
+            12.5
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            12.25,
+            7.75,
+            12.75,
+            12.5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            12.25,
+            7.75,
+            12.5,
+            12.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        6.48,
+        -10.02,
+        6.98
+      ],
+      "to": [
+        9.52,
+        -6.98,
+        9.02
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          -8.5,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12.75,
+            12.5,
+            12,
+            13.25
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            12.75,
+            12.5,
+            12.5,
+            13.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            12,
+            12.5,
+            12.75,
+            13.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            12,
+            12.5,
+            12.25,
+            13.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            12,
+            12.5,
+            12.75,
+            12.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12,
+            13,
+            12.75,
+            13.25
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -0.0,
+        7.920001,
+        -1e-06
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -0.0,
+        7.920001,
+        -1e-06
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -1.0,
+        7.94,
+        1.0
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -1.0,
+        7.94,
+        1.0
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ]
+    },
+    "gui": {
+      "scale": [
+        0.619852,
+        0.619852,
+        0.619852
+      ],
+      "translation": [
+        1.132924,
+        1.124157,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "translation": [
+        9.75,
+        7.5,
+        0.75
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        -180,
+        -45
+      ],
+      "translation": [
+        -1,
+        1,
+        0.75
+      ],
+      "scale": [
+        0.575,
+        0.575,
+        0.575
+      ]
+    }
+  },
+  "mcmodels": "4bbc5cbcbc560b755f3db62741a8f04c",
+  "credit": "Adventurer Tools; https://mcmodels.net/products/11256/adventurer-sword"
+}

@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "id": "solar-flare",
+      "name": "Солнечная вспышка",
+      "kind": "positive",
+      "texture": "simulator:textures/event/random/solar-flare.png"
+    },
+    {
+      "id": "meteor-shower",
+      "name": "Метеоритный дождь",
+      "kind": "positive",
+      "texture": "simulator:textures/event/random/meteor-shower.png"
+    },
+    {
+      "id": "cosmic-luck",
+      "name": "Космическая удача",
+      "kind": "positive",
+      "texture": "simulator:textures/event/random/cosmic-luck.png"
+    },
+    {
+      "id": "energy-surge",
+      "name": "Энергетический всплеск",
+      "kind": "positive",
+      "texture": "simulator:textures/event/random/energy-surge.png"
+    },
+    {
+      "id": "gravity-resonance",
+      "name": "Гравитационный резонанс",
+      "kind": "positive",
+      "texture": "simulator:textures/event/random/gravity-resonance.png"
+    },
+    {
+      "id": "energy-failure",
+      "name": "Энергетический сбой",
+      "kind": "negative",
+      "texture": "simulator:textures/event/random/energy-failure.png"
+    },
+    {
+      "id": "cosmic-storm",
+      "name": "Космический шторм",
+      "kind": "negative",
+      "texture": "simulator:textures/event/random/cosmic-storm.png"
+    },
+    {
+      "id": "gravity-anomaly",
+      "name": "Гравитационная аномалия",
+      "kind": "negative",
+      "texture": "simulator:textures/event/random/gravity-anomaly.png"
+    }
+  ]
+}
