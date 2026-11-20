@@ -84,6 +84,12 @@ NBT — `nye=artifact_<id>`, например `artifact_02_amber_goblet`.
 перенесённая из старых Java-моделей `pollen-mark-model.json` и `honey-mark-model.json`.
 Текстуры: `pollen-mark` (по умолчанию, также `texture`) и `honey-mark`.
 Каталог с номерами текстур: `storage/beeswarm/hive_slot/catalog.json`.
+
+Скины медвежьего воплощения (способность `bear-morph`): `storage/beeswarm/skin/bear/` —
+`black-bear`, `brown-bear`, `panda-bear`, `polar-bear`, `science-bear`, 64×64.
+Перенесены из старого режима (`entity/bear/<name>bear.png` в storage `v2.0.2`),
+байт в байт совпадают со скинами NPC-медведей. Игрок носит скин, пока длится эффект.
+
 Слот пропорционально уменьшен и отцентрирован в пределах одного блока:
 габариты с учётом поворотов деталей — 0,999 × 0,928 × 0,893 блока при масштабе 1.
 Исходные gifted-слоты используют те же текстуры, но другую геометрию звезды;
