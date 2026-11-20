@@ -1,0 +1,445 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Craftpunk by NicoTheKid; Bedrock-to-CIT adaptation for Alien Simulator",
+  "textures": {
+    "0": "./laser_pistol"
+  },
+  "elements": [
+    {
+      "name": "slide_base",
+      "from": [
+        6.5,
+        3,
+        7
+      ],
+      "to": [
+        9.5,
+        11,
+        10
+      ],
+      "rotation": {
+        "x": -90,
+        "y": 0,
+        "z": 180,
+        "origin": [
+          8,
+          5,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            6,
+            3,
+            10
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            6,
+            1.5,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            6,
+            6,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            6,
+            4.5,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            4.5,
+            3,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3,
+            4.5,
+            4.5,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "slide_top",
+      "from": [
+        7,
+        7,
+        6.5
+      ],
+      "to": [
+        9,
+        15,
+        9.5
+      ],
+      "rotation": {
+        "x": -90,
+        "y": 0,
+        "z": 180,
+        "origin": [
+          8,
+          5,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            6,
+            8.5,
+            10
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            7.5,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10,
+            6,
+            11,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            6,
+            10,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            4.5,
+            8.5,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            8.5,
+            4.5,
+            10,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "trigger",
+      "from": [
+        7.5,
+        4,
+        9
+      ],
+      "to": [
+        8.5,
+        8,
+        12
+      ],
+      "rotation": {
+        "x": -90,
+        "y": 0,
+        "z": 180,
+        "origin": [
+          8,
+          5,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            1.5,
+            10,
+            3.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8,
+            1.5,
+            9.5,
+            3.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            1.5,
+            12,
+            3.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10,
+            1.5,
+            11.5,
+            3.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            9.5,
+            0,
+            10,
+            1.5
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10,
+            0,
+            11.5,
+            1.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        3,
+        9
+      ],
+      "to": [
+        9,
+        6,
+        15
+      ],
+      "rotation": {
+        "x": -135,
+        "y": 0,
+        "z": -180,
+        "origin": [
+          8,
+          5,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            3,
+            3,
+            4.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            7,
+            3,
+            8,
+            4.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            3,
+            7,
+            4.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3,
+            0,
+            4,
+            3
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            7,
+            3
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "gui_light": "front",
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        4,
+        -0.5
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        4,
+        0.5
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        3,
+        1,
+        -2.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        3,
+        1,
+        -2.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        25,
+        135,
+        90
+      ],
+      "translation": [
+        0,
+        -3,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        -3,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "laser_pistol",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "scope": 0,
+      "color": 0,
+      "children": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

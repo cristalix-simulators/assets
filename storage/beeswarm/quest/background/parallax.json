@@ -1,0 +1,33 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "layerSize": [
+    2048,
+    1152
+  ],
+  "centerCropOrigin": [
+    64,
+    36
+  ],
+  "input": "normalized pointer or camera offset in [-1,1], smooth before applying",
+  "render": "crop origin = centerCropOrigin + 2 * round(input * maxOffsetPixels / 2); composite layers in order",
+  "layers": [
+    {
+      "file": "layers/01-hive-interior.png",
+      "maxOffsetPixels": [
+        6,
+        3
+      ]
+    },
+    {
+      "file": "layers/02-near-wax.png",
+      "maxOffsetPixels": [
+        26,
+        12
+      ]
+    }
+  ],
+  "note": "Asset manifest, not an existing game configuration schema. Runtime integration is not included."
+}

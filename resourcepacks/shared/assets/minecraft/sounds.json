@@ -1,0 +1,51 @@
+{
+  "rebirth": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "rebirth"
+    ]
+  },
+  "opencase_common": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_common"
+    ]
+  },
+  "opencase_rare": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_rare"
+    ]
+  },
+  "opencase_epic": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_epic"
+    ]
+  },
+  "opencase_legendary": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_legendary"
+    ]
+  },
+  "opencase_mythic": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_mythic"
+    ]
+  },
+  "opencase_secret": {
+    "replace": true,
+    "category": "master",
+    "sounds": [
+      "opencase_secret"
+    ]
+  }
+}

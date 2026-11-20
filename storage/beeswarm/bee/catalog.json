@@ -1,0 +1,944 @@
+{
+  "model": "minecraft:bedrock/beeswarm/bee.model",
+  "default_texture": "texture",
+  "texture_selection": "bedrockTexture / ModelDisplay.texturePath / WorldBedrockModel.setTexture",
+  "variants": [
+    {
+      "id": "original",
+      "texture_key": "texture",
+      "archive_texture": "texture.png",
+      "storage_path": "beeswarm/bee/texture.png",
+      "source": "minecraft_bee.glb",
+      "sha256": "d2c018806f66c9c5e2cbbf6dea6414edf5456ed311d06cf5bfb9eed16b5c7991"
+    },
+    {
+      "id": "basic",
+      "texture_id": 1,
+      "texture_key": "texture_1",
+      "archive_texture": "texture_1.png",
+      "storage_path": "beeswarm/bee/texture_1.png",
+      "source": "assets/minecraft/mcpatcher/cit/basic_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "9042bdd3300a2e619e14779e306d68c96334f125f0e5012044f23c70d847b7bc",
+      "palette": [
+        "#dba741",
+        "#654323"
+      ],
+      "sha256": "343f70e95141661354550e6de5b01cb0956dfc26e190df000766acb3db9b459e",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "baby",
+      "texture_id": 2,
+      "texture_key": "texture_2",
+      "archive_texture": "texture_2.png",
+      "storage_path": "beeswarm/bee/texture_2.png",
+      "source": "assets/minecraft/mcpatcher/cit/baby_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4251d461cde675d059f3f98ac42d15fa43b891ffba47b6d7dce31553c8b47ec8",
+      "palette": [
+        "#9bd8eb",
+        "#367aaf"
+      ],
+      "sha256": "3f67513983f1abb14547e0ddea4f1aaadb6952e7dd0c82c451d1db58a917cae5",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "bear",
+      "texture_id": 3,
+      "texture_key": "texture_3",
+      "archive_texture": "texture_3.png",
+      "storage_path": "beeswarm/bee/texture_3.png",
+      "source": "assets/minecraft/mcpatcher/cit/bear_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "d95f8d09a39bf6d07e1d6c4c40f0633c57adab05a9eb9041c4620aac36da504d",
+      "palette": [
+        "#aa774c",
+        "#4e3328"
+      ],
+      "sha256": "0c47a4da6c2329f079d07c71b4cb202cbea63adc9f18078456281ac18899f0de",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "bomber",
+      "texture_id": 4,
+      "texture_key": "texture_4",
+      "archive_texture": "texture_4.png",
+      "storage_path": "beeswarm/bee/texture_4.png",
+      "source": "assets/minecraft/mcpatcher/cit/bomber_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4bfc2cd8981695797909a9fea4e0ccb0f803e3868f946a2a5bf6f3820b3e231f",
+      "palette": [
+        "#757b85",
+        "#242832"
+      ],
+      "sha256": "aad2a0cc61df88faa8996a262dd25373ac7ff8036e06b562e3cccbc4cb9ecf6e",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "brave",
+      "texture_id": 5,
+      "texture_key": "texture_5",
+      "archive_texture": "texture_5.png",
+      "storage_path": "beeswarm/bee/texture_5.png",
+      "source": "assets/minecraft/mcpatcher/cit/brave_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "5ebf3c0166aa4cc02048483923a88c82da988d2d02ce9edb0777cd56b70ca820",
+      "palette": [
+        "#5b86ad",
+        "#283a58"
+      ],
+      "sha256": "a7f98d3264a853ad4c55a2a37b34da07e722bbeda372e9a62c88d9d1642f6cd3",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "bubble",
+      "texture_id": 6,
+      "texture_key": "texture_6",
+      "archive_texture": "texture_6.png",
+      "storage_path": "beeswarm/bee/texture_6.png",
+      "source": "assets/minecraft/mcpatcher/cit/bubble_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b248cf4d39b9054bc9188ef5815569f6269ac163573f5e9ffd66a9003d91b885",
+      "palette": [
+        "#55cfe1",
+        "#2679b3"
+      ],
+      "sha256": "4636f4c11f0bd49dfc7db3e34a67ad32e574e903123ca0e87b312e3c33f87fb5",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "bucko",
+      "texture_id": 7,
+      "texture_key": "texture_7",
+      "archive_texture": "texture_7.png",
+      "storage_path": "beeswarm/bee/texture_7.png",
+      "source": "assets/minecraft/mcpatcher/cit/bucko_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "ba084b781d735604a9179c2c91bfabb5b894d140d51c5daff48ee123eb846acb",
+      "palette": [
+        "#5285df",
+        "#1e3974"
+      ],
+      "sha256": "c9e952366addc29d149d2743d6cd3b230846188b56c47dc5208d038af92a26a4",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "bumble",
+      "texture_id": 8,
+      "texture_key": "texture_8",
+      "archive_texture": "texture_8.png",
+      "storage_path": "beeswarm/bee/texture_8.png",
+      "source": "assets/minecraft/mcpatcher/cit/bumble_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "74ee7be1ddd3407c265f5716ef9b2b41b932ef4eaf76e0d7c76e64819e554aba",
+      "palette": [
+        "#f4ce43",
+        "#6f4d25"
+      ],
+      "sha256": "c3cc5e69821066d47ad19d9fbd7f5701a41e7580fa47744b5076a1a4d90754f5",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "carpenter",
+      "texture_id": 9,
+      "texture_key": "texture_9",
+      "archive_texture": "texture_9.png",
+      "storage_path": "beeswarm/bee/texture_9.png",
+      "source": "assets/minecraft/mcpatcher/cit/carpenter_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "83c5038bae373d5df2830c36934f7037f66dc5bc17d2283f166eb99978e4866a",
+      "palette": [
+        "#bb8d53",
+        "#624631"
+      ],
+      "sha256": "fbabe7e55c1042b9d2b98521f0cc334b8dad1a88f32c99a069b2b9efa0c7f22a",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "cobalt",
+      "texture_id": 10,
+      "texture_key": "texture_10",
+      "archive_texture": "texture_10.png",
+      "storage_path": "beeswarm/bee/texture_10.png",
+      "source": "assets/minecraft/mcpatcher/cit/cobalt_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "a3912a6328c10e4cb081cf7cc7078d842fbb3102423d3f4a5ae9924795e03604",
+      "palette": [
+        "#4b93eb",
+        "#183a70"
+      ],
+      "sha256": "f3abd877df356f823f6164b9e14a2f187c4e3c7c0232ce9d04564aa1c17d87aa",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "commander",
+      "texture_id": 11,
+      "texture_key": "texture_11",
+      "archive_texture": "texture_11.png",
+      "storage_path": "beeswarm/bee/texture_11.png",
+      "source": "assets/minecraft/mcpatcher/cit/commander_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "7b2878139ac488e4af4520e22841cd76a405fb764c3b32e35f8941deb01922f0",
+      "palette": [
+        "#929d73",
+        "#444d3d"
+      ],
+      "sha256": "69bd10048a5bb56c5472fe6dd5a01381ac8463810b88f82f41911d0fd4fabfef",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "cool",
+      "texture_id": 12,
+      "texture_key": "texture_12",
+      "archive_texture": "texture_12.png",
+      "storage_path": "beeswarm/bee/texture_12.png",
+      "source": "assets/minecraft/mcpatcher/cit/cool_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "db1879d96b6a4f0f058e5724eaf3ec7f9723a732e81cce4e28752700b1a8c811",
+      "palette": [
+        "#9bdbe8",
+        "#4178ad"
+      ],
+      "sha256": "18f368ba7f5ff245cc75d403f4acdd61cbbb31823d61e9d59415eb78a3958147",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "crimson",
+      "texture_id": 13,
+      "texture_key": "texture_13",
+      "archive_texture": "texture_13.png",
+      "storage_path": "beeswarm/bee/texture_13.png",
+      "source": "assets/minecraft/mcpatcher/cit/crimson_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "89a90d9e3026c29bce8c0d90a4f00c6315cd434735e0c140ceddaf5713fcf7ed",
+      "palette": [
+        "#db5868",
+        "#6c2738"
+      ],
+      "sha256": "2dedacca00452b4f9cf5c044fee721c99a93c83331e22b1d3fe2b5c8cf60361d",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "demo",
+      "texture_id": 14,
+      "texture_key": "texture_14",
+      "archive_texture": "texture_14.png",
+      "storage_path": "beeswarm/bee/texture_14.png",
+      "source": "assets/minecraft/mcpatcher/cit/demo_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "4ab322bdff5cf1b756c2a47ec026f7f964335f6474c15cb1c35c2ef130d0b516",
+      "palette": [
+        "#dca46d",
+        "#694637"
+      ],
+      "sha256": "7b329bbd8e6d28cc2f2ee2d288e02338a31e5e5479553646ca5f07652b05e4be",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "demon",
+      "texture_id": 15,
+      "texture_key": "texture_15",
+      "archive_texture": "texture_15.png",
+      "storage_path": "beeswarm/bee/texture_15.png",
+      "source": "assets/minecraft/mcpatcher/cit/demon_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "3fe86c78db2b8468fccc38fe0c382a397ee82d442795ec05d7d76fad47f65457",
+      "palette": [
+        "#d3533b",
+        "#35282e"
+      ],
+      "sha256": "d83e8a19d4c4d61670903ed606547aff23e53d3e4bf1427534591d92f11a6a77",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "diamond",
+      "texture_id": 16,
+      "texture_key": "texture_16",
+      "archive_texture": "texture_16.png",
+      "storage_path": "beeswarm/bee/texture_16.png",
+      "source": "assets/minecraft/mcpatcher/cit/diamond_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "bd4f00cef987b88d0b3da0ccc9240988ef0989c58676e27d63db65f043d8c3d1",
+      "palette": [
+        "#b7e7f1",
+        "#5d9cca"
+      ],
+      "sha256": "0e2605b35f9bfcb3c442730615861e4ba62fb472a0e7a06e759cba36a5b758cd",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "easter",
+      "texture_id": 17,
+      "texture_key": "texture_17",
+      "archive_texture": "texture_17.png",
+      "storage_path": "beeswarm/bee/texture_17.png",
+      "source": "assets/minecraft/mcpatcher/cit/easter_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "c0030a04bd9ec504e6cb713d946fd51798935b10956c79f5484687566f83a7b8",
+      "palette": [
+        "#d4b4e7",
+        "#8471af"
+      ],
+      "sha256": "588cb97418989ce19e96f348ce4d9922265256ac238480fe9297e2f8304c7043",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "exhausted",
+      "texture_id": 19,
+      "texture_key": "texture_19",
+      "archive_texture": "texture_19.png",
+      "storage_path": "beeswarm/bee/texture_19.png",
+      "source": "assets/minecraft/mcpatcher/cit/exhausted_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "62d8221b234664de7cbf63a00c2aea071f9a123071616132734446d02345fc0e",
+      "palette": [
+        "#94a5b3",
+        "#495c73"
+      ],
+      "sha256": "1a65f3e4cff47ae8de1cbdcf51928d67e1e8f84dd3ee856d1c92633ee2209c76",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "festive",
+      "texture_id": 20,
+      "texture_key": "texture_20",
+      "archive_texture": "texture_20.png",
+      "storage_path": "beeswarm/bee/texture_20.png",
+      "source": "assets/minecraft/mcpatcher/cit/festive_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "319882f4541a8128167269633f691e477504dfd2293171a3faf229568dfaf3fc",
+      "palette": [
+        "#cc4b46",
+        "#3d7049"
+      ],
+      "sha256": "d9312c26e1286ff19242e7d17219a88f6255509332274392d7b9fc00292e48fa",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "fire",
+      "texture_id": 21,
+      "texture_key": "texture_21",
+      "archive_texture": "texture_21.png",
+      "storage_path": "beeswarm/bee/texture_21.png",
+      "source": "assets/minecraft/mcpatcher/cit/fire_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "24a45522af5d7f6a314e1917ba8eafd32e813b9f248e89517f3de81e0eec405e",
+      "palette": [
+        "#f3a13f",
+        "#a33228"
+      ],
+      "sha256": "b0a7f3fd009c86e9c7283f15b593e00f1973089136b746c213bf2f5cccc6ee4d",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "flower",
+      "texture_id": 22,
+      "texture_key": "texture_22",
+      "archive_texture": "texture_22.png",
+      "storage_path": "beeswarm/bee/texture_22.png",
+      "source": "assets/minecraft/mcpatcher/cit/flower_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "fae0660e65c55744043659fea5851bf86391479ee7db9cc3685846a1948cd77f",
+      "palette": [
+        "#edacd7",
+        "#698a4d"
+      ],
+      "sha256": "01f1b038e0f649271dfb7d055e7b14460bb62b9df2f560a225f02a95b184e6f0",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "frosty",
+      "texture_id": 23,
+      "texture_key": "texture_23",
+      "archive_texture": "texture_23.png",
+      "storage_path": "beeswarm/bee/texture_23.png",
+      "source": "assets/minecraft/mcpatcher/cit/frosty_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "118d3891bcec24d349573f1d863d589f0ae55b97ed1619174213e5ad579e09a0",
+      "palette": [
+        "#d9eef0",
+        "#74a3d2"
+      ],
+      "sha256": "9533a4f8baa0b8c5ed876df5949510ca4ea26a6ff95b1f7c518822c62c97f2bd",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "gummy",
+      "texture_id": 24,
+      "texture_key": "texture_24",
+      "archive_texture": "texture_24.png",
+      "storage_path": "beeswarm/bee/texture_24.png",
+      "source": "assets/minecraft/mcpatcher/cit/gummy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "a2309ebb889122d3b9a2a69718dac11fa05457a46e2fdc5d002ba78d7abd8fc9",
+      "palette": [
+        "#ef9ce3",
+        "#76d7c2"
+      ],
+      "sha256": "46733ba84b6addf757fbcd8968c877cd1a3d2b9bde83ed6b04fbc87af50c7969",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "hasty",
+      "texture_id": 25,
+      "texture_key": "texture_25",
+      "archive_texture": "texture_25.png",
+      "storage_path": "beeswarm/bee/texture_25.png",
+      "source": "assets/minecraft/mcpatcher/cit/hasty_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "685994dde93f95b267efba9fc48beb8e4ab3146a74d008ede9912e72bfb45121",
+      "palette": [
+        "#9ace61",
+        "#477c46"
+      ],
+      "sha256": "919723fe40978534040708eba3cb44a45a54a859c7ac143b03eee28b5a187a23",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "honey",
+      "texture_id": 26,
+      "texture_key": "texture_26",
+      "archive_texture": "texture_26.png",
+      "storage_path": "beeswarm/bee/texture_26.png",
+      "source": "assets/minecraft/mcpatcher/cit/honey_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "91c978bceaaf9e82d3ee23e3c4b77bfae5a22614deab50b1cdc1f0a95b724ad4",
+      "palette": [
+        "#ecc667",
+        "#a06b24"
+      ],
+      "sha256": "9e2e10a6544d666a1a1bf0bdaf1d91b9ed9ef6fdd75ac7da54898e19b9edcdfe",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "lion",
+      "texture_id": 27,
+      "texture_key": "texture_27",
+      "archive_texture": "texture_27.png",
+      "storage_path": "beeswarm/bee/texture_27.png",
+      "source": "assets/minecraft/mcpatcher/cit/lion_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "8f1a5482c7eba4c54eaf8f2ded50dc32434f3e30b06e3ab6f9d589e4c39e0897",
+      "palette": [
+        "#d9b465",
+        "#795333"
+      ],
+      "sha256": "964bec0891ab6374583445d57dc3f7687e8216f5478f8c128838dfffe2e7e8bb",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "looker",
+      "texture_id": 28,
+      "texture_key": "texture_28",
+      "archive_texture": "texture_28.png",
+      "storage_path": "beeswarm/bee/texture_28.png",
+      "source": "assets/minecraft/mcpatcher/cit/looker_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "ec96ea67db0a837fea4d6b685eaf5b94b0688073c2a9bfd1c5c5efee22226fee",
+      "palette": [
+        "#c4b68f",
+        "#615f5a"
+      ],
+      "sha256": "892351e1fc58a2e1149cb5f5940a28f697b191124b495a83fa326cd47215d42b",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "love",
+      "texture_id": 29,
+      "texture_key": "texture_29",
+      "archive_texture": "texture_29.png",
+      "storage_path": "beeswarm/bee/texture_29.png",
+      "source": "assets/minecraft/mcpatcher/cit/love_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "95498dbf13b2c55f75ab135d3068a8b7c8692a052ffdb3654941207f6f3aade3",
+      "palette": [
+        "#e7a6c0",
+        "#ae557d"
+      ],
+      "sha256": "017a182f8cd6be07f78980fb2b9d080cfd477d2e46e28ff109be46aab88a94ec",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "music",
+      "texture_id": 30,
+      "texture_key": "texture_30",
+      "archive_texture": "texture_30.png",
+      "storage_path": "beeswarm/bee/texture_30.png",
+      "source": "assets/minecraft/mcpatcher/cit/music_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2cb109497bad37d60116039cd728f582cfc3854b0563275916c9f19aa7ae27ef",
+      "palette": [
+        "#a5a0d6",
+        "#52537e"
+      ],
+      "sha256": "71902ff4b80800c773d3c1734fb9c3b87073c62f0b8fc952f5667e187c88895d",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "ninja",
+      "texture_id": 31,
+      "texture_key": "texture_31",
+      "archive_texture": "texture_31.png",
+      "storage_path": "beeswarm/bee/texture_31.png",
+      "source": "assets/minecraft/mcpatcher/cit/ninja_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "3bb4fd46f25bda6d92cd280314f384906af56e88a31b4d89176411982b9fb2a5",
+      "palette": [
+        "#606e8a",
+        "#262e47"
+      ],
+      "sha256": "405ea4bc6001bfcad813dda54fa5f606a715391abb9857e4decb9a975f778657",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "photon",
+      "texture_id": 32,
+      "texture_key": "texture_32",
+      "archive_texture": "texture_32.png",
+      "storage_path": "beeswarm/bee/texture_32.png",
+      "source": "assets/minecraft/mcpatcher/cit/photon_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b650785715a55541d588bebc9ca1d7f0ec3d5995fdf0c8c6f60202cb5c4bd09d",
+      "palette": [
+        "#edee8b",
+        "#b7af38"
+      ],
+      "sha256": "6e3df9539ecb5d9b0a4cc92c81d0e4169a6bf6f50bd2dc1a404c75507c34dc35",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "puppy",
+      "texture_id": 33,
+      "texture_key": "texture_33",
+      "archive_texture": "texture_33.png",
+      "storage_path": "beeswarm/bee/texture_33.png",
+      "source": "assets/minecraft/mcpatcher/cit/puppy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "24c1933ab7208aa322a15914adf29ba207d803c8574f8a31774cfcf22b97735a",
+      "palette": [
+        "#c89a6d",
+        "#72523d"
+      ],
+      "sha256": "48cdd65132acf92eaaa87ac57fab06959ba2138d7bc3897be63a81ae791dd032",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "rage",
+      "texture_id": 34,
+      "texture_key": "texture_34",
+      "archive_texture": "texture_34.png",
+      "storage_path": "beeswarm/bee/texture_34.png",
+      "source": "assets/minecraft/mcpatcher/cit/rage_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "43f52374144f9f4f4abe2d25408f5df5b18ba1f85894beb877327194cb01ebc6",
+      "palette": [
+        "#c26c68",
+        "#5c3f4f"
+      ],
+      "sha256": "57f23f1cccb3adf383593d89116f18ea4c8e44f5a44d8b88e016e494546465ab",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "rascal",
+      "texture_id": 35,
+      "texture_key": "texture_35",
+      "archive_texture": "texture_35.png",
+      "storage_path": "beeswarm/bee/texture_35.png",
+      "source": "assets/minecraft/mcpatcher/cit/rascal_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2586bafb883841fd39540be8f82a5729b02ab0344784a3eb3410baba1012193c",
+      "palette": [
+        "#d38b72",
+        "#7b493a"
+      ],
+      "sha256": "c84814ad1472addb88ce23c0233a8cd73683974e7628ba3cf3b2684cb06476c5",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "red",
+      "texture_id": 36,
+      "texture_key": "texture_36",
+      "archive_texture": "texture_36.png",
+      "storage_path": "beeswarm/bee/texture_36.png",
+      "source": "assets/minecraft/mcpatcher/cit/red_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "b8ad283fb1f2685ba883460ee6955103b563fd624217e884934f8e26273bf3ae",
+      "palette": [
+        "#dd6562",
+        "#782f3e"
+      ],
+      "sha256": "3d15cf33482ee8b289d2f5d6a1e8bfde251fe9aac20afcfdae0ec7e817e8a18f",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "riley",
+      "texture_id": 37,
+      "texture_key": "texture_37",
+      "archive_texture": "texture_37.png",
+      "storage_path": "beeswarm/bee/texture_37.png",
+      "source": "assets/minecraft/mcpatcher/cit/riley_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "46cf9e5a6343c36bb3e5f6f9a5f01531e9270dab7b70eba0d7130cbe59b29942",
+      "palette": [
+        "#df6469",
+        "#922e42"
+      ],
+      "sha256": "de5ccd6e99ef7e142ad9de1c3306057b53be118faf28100ac654e0e7837947ca",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "shocked",
+      "texture_id": 38,
+      "texture_key": "texture_38",
+      "archive_texture": "texture_38.png",
+      "storage_path": "beeswarm/bee/texture_38.png",
+      "source": "assets/minecraft/mcpatcher/cit/shocked_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "1be0ae09994a452559a97c1116f5179451cb956b4b8133e4b31a923bbe1d05e0",
+      "palette": [
+        "#e2d58e",
+        "#746c55"
+      ],
+      "sha256": "47878048f3b37e79d51b612de987ebccec3b41be1a7c87204cb4f23438bea904",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "shy",
+      "texture_id": 39,
+      "texture_key": "texture_39",
+      "archive_texture": "texture_39.png",
+      "storage_path": "beeswarm/bee/texture_39.png",
+      "source": "assets/minecraft/mcpatcher/cit/shy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "11000718adb1a2d6d10761390892faa542dd49373be04e12479a1b7c0e555478",
+      "palette": [
+        "#c3a19d",
+        "#72555c"
+      ],
+      "sha256": "9831ca3396a93ea67f3b8a11b30d74a87acc43f1c1ef687b35f07318e2de6b2c",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "stubborn",
+      "texture_id": 40,
+      "texture_key": "texture_40",
+      "archive_texture": "texture_40.png",
+      "storage_path": "beeswarm/bee/texture_40.png",
+      "source": "assets/minecraft/mcpatcher/cit/stubborn_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "c39a87fd0195340f1a12bb7236bb9d908622d602c0a0a0a24cfaeb28cd8fd242",
+      "palette": [
+        "#a3b1be",
+        "#4b5b75"
+      ],
+      "sha256": "fc2ab35c6468a8b999855b0311be162a41a8269866bdb240c0ffcc9b5b1deaf7",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "tabby",
+      "texture_id": 41,
+      "texture_key": "texture_41",
+      "archive_texture": "texture_41.png",
+      "storage_path": "beeswarm/bee/texture_41.png",
+      "source": "assets/minecraft/mcpatcher/cit/tabby_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "2282d21714e89a0f8499810cc2a4d46d9af05f86917731413d1f89fa51d3113c",
+      "palette": [
+        "#df974c",
+        "#775038"
+      ],
+      "sha256": "8d548bbfb886aa257cbbc93b1321c3674d97b0bdaa2d70e2b1de0955b02ffe98",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "vector",
+      "texture_id": 42,
+      "texture_key": "texture_42",
+      "archive_texture": "texture_42.png",
+      "storage_path": "beeswarm/bee/texture_42.png",
+      "source": "assets/minecraft/mcpatcher/cit/vector_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "16a38bdbaceb578bc461e10e6a056dcf29983022e263a3881ecc5c9cfe8e77d7",
+      "palette": [
+        "#b080ba",
+        "#5c3468"
+      ],
+      "sha256": "7fd6d809b560bcc4647f7b988dd1e87de66423e64cf2b72ed6072aed296cdd9b",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "vicious",
+      "texture_id": 43,
+      "texture_key": "texture_43",
+      "archive_texture": "texture_43.png",
+      "storage_path": "beeswarm/bee/texture_43.png",
+      "source": "assets/minecraft/mcpatcher/cit/vicious_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "source_sha256": "996ae2ff019a08169dcf77ec530ef76cf0b4051abc3ffba0a6635dd4dae8a24c",
+      "palette": [
+        "#287d8b",
+        "#102c42"
+      ],
+      "sha256": "d89fabdcc4e8dae3ec4d7702120ef86dbbf4d356bd906703f6d7b18195173ed5",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "windy",
+      "texture_id": 44,
+      "texture_key": "texture_44",
+      "archive_texture": "texture_44.png",
+      "storage_path": "beeswarm/bee/texture_44.png",
+      "source": "storage/beeswarm/hive_slot/windy_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "palette": [
+        "#dfe8ef",
+        "#768aa0"
+      ],
+      "sha256": "7048d4c93fd9d43259ad44cb584e2d047e62a913e0aff0eaf36f35fcfeb96c44",
+      "face_remap": "Torso north face, native UV island"
+    },
+    {
+      "id": "electro",
+      "texture_id": 45,
+      "texture_key": "texture_45",
+      "archive_texture": "texture_45.png",
+      "storage_path": "beeswarm/bee/texture_45.png",
+      "source": "storage/beeswarm/hive_slot/electro_icon.png",
+      "source_face_rect": [
+        99,
+        3,
+        125,
+        29
+      ],
+      "palette": [
+        "#1a3fa8",
+        "#f2cc3a"
+      ],
+      "sha256": "908472481dd04b3984143edc579d0b5ded6c49a4b968284d0d589224770b6200",
+      "face_remap": "Torso north face, native UV island"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "empty_hive_slot",
+      "texture_id": 18,
+      "reason": "Empty hive slot; not a bee skin"
+    }
+  ]
+}

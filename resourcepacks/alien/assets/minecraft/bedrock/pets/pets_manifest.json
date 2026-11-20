@@ -1,0 +1,1171 @@
+{
+  "schema_version": 2,
+  "model": "assets/minecraft/bedrock/pets/pet.model",
+  "rarities": [
+    {
+      "id": "common",
+      "name_ru": "Обычный",
+      "order": 1,
+      "per_planet": 4
+    },
+    {
+      "id": "rare",
+      "name_ru": "Редкий",
+      "order": 2,
+      "per_planet": 3
+    },
+    {
+      "id": "epic",
+      "name_ru": "Эпический",
+      "order": 3,
+      "per_planet": 2
+    },
+    {
+      "id": "legendary",
+      "name_ru": "Легендарный",
+      "order": 4,
+      "per_planet": 1
+    },
+    {
+      "id": "mythic",
+      "name_ru": "Мифический",
+      "order": 5,
+      "per_planet": 1
+    },
+    {
+      "id": "secret",
+      "name_ru": "Секретный",
+      "order": 6,
+      "per_planet": 1
+    }
+  ],
+  "planets": [
+    {
+      "id": "lunar_outpost",
+      "name_ru": "Лунный аванпост",
+      "order": 1
+    },
+    {
+      "id": "martian_ruins",
+      "name_ru": "Марсианские руины",
+      "order": 2
+    },
+    {
+      "id": "acid_swamps",
+      "name_ru": "Кислотные болота",
+      "order": 3
+    },
+    {
+      "id": "ice_station",
+      "name_ru": "Ледяная станция",
+      "order": 4
+    },
+    {
+      "id": "crystal_caves",
+      "name_ru": "Кристальные пещеры",
+      "order": 5
+    },
+    {
+      "id": "derelict_ship",
+      "name_ru": "Заброшенный космический корабль",
+      "order": 6
+    },
+    {
+      "id": "hive_planet",
+      "name_ru": "Планета улья",
+      "order": 7
+    },
+    {
+      "id": "neon_megacity",
+      "name_ru": "Неоновый мегаполис",
+      "order": 8
+    },
+    {
+      "id": "ancient_core",
+      "name_ru": "Ядро древней планеты",
+      "order": 9
+    }
+  ],
+  "pets": [
+    {
+      "id": 1,
+      "key": "lunar_fennec",
+      "name": "Fennec",
+      "name_ru": "Фенек",
+      "planet": "lunar_outpost",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture"
+    },
+    {
+      "id": 2,
+      "key": "moon_sprite",
+      "name": "Moonling",
+      "name_ru": "Лунник",
+      "planet": "lunar_outpost",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_2"
+    },
+    {
+      "id": 3,
+      "key": "orbit_imp",
+      "name": "Orbitimp",
+      "name_ru": "Орбитобес",
+      "planet": "lunar_outpost",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_3"
+    },
+    {
+      "id": 4,
+      "key": "starless_wisp",
+      "name": "Starwisp",
+      "name_ru": "Звездодух",
+      "planet": "lunar_outpost",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_4"
+    },
+    {
+      "id": 5,
+      "key": "eclipse_cub",
+      "name": "Eclipup",
+      "name_ru": "Затмёныш",
+      "planet": "lunar_outpost",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_5"
+    },
+    {
+      "id": 6,
+      "key": "dark_comet",
+      "name": "Darkcomet",
+      "name_ru": "Темнокомета",
+      "planet": "lunar_outpost",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_6"
+    },
+    {
+      "id": 7,
+      "key": "moonshade",
+      "name": "Moonshade",
+      "name_ru": "Лунотень",
+      "planet": "lunar_outpost",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_7"
+    },
+    {
+      "id": 8,
+      "key": "nebula_slime",
+      "name": "Nebulime",
+      "name_ru": "Туманслизь",
+      "planet": "lunar_outpost",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_8"
+    },
+    {
+      "id": 9,
+      "key": "aurora_specter",
+      "name": "Aurorgeist",
+      "name_ru": "Авроропризрак",
+      "planet": "lunar_outpost",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_9"
+    },
+    {
+      "id": 10,
+      "key": "void_rover",
+      "name": "Voidrover",
+      "name_ru": "Пустоход",
+      "planet": "lunar_outpost",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_10"
+    },
+    {
+      "id": 11,
+      "key": "lunar_invader",
+      "name": "Moonraider",
+      "name_ru": "Лунозахватчик",
+      "planet": "lunar_outpost",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_11"
+    },
+    {
+      "id": 12,
+      "key": "red_eye_singularity",
+      "name": "Singularity",
+      "name_ru": "Сингулярность",
+      "planet": "lunar_outpost",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_12"
+    },
+    {
+      "id": 13,
+      "key": "dust_blob",
+      "name": "Dustling",
+      "name_ru": "Пылевик",
+      "planet": "martian_ruins",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_13"
+    },
+    {
+      "id": 14,
+      "key": "ruin_grub",
+      "name": "Ruinworm",
+      "name_ru": "Руиноличинка",
+      "planet": "martian_ruins",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_14"
+    },
+    {
+      "id": 15,
+      "key": "dust_mite",
+      "name": "Dustmite",
+      "name_ru": "Пылеклещ",
+      "planet": "martian_ruins",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_15"
+    },
+    {
+      "id": 16,
+      "key": "rust_pebble",
+      "name": "Rustshard",
+      "name_ru": "Ржавоосколок",
+      "planet": "martian_ruins",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_16"
+    },
+    {
+      "id": 17,
+      "key": "survey_drone",
+      "name": "Surveyor",
+      "name_ru": "Разведчик",
+      "planet": "martian_ruins",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_17"
+    },
+    {
+      "id": 18,
+      "key": "rose_martian",
+      "name": "Rosemartian",
+      "name_ru": "Розомарсианин",
+      "planet": "martian_ruins",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_18"
+    },
+    {
+      "id": 19,
+      "key": "ruin_shapeshifter",
+      "name": "Ruinshifter",
+      "name_ru": "Руиноперевёртыш",
+      "planet": "martian_ruins",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_19"
+    },
+    {
+      "id": 20,
+      "key": "sporeling",
+      "name": "Sporeling",
+      "name_ru": "Споровик",
+      "planet": "martian_ruins",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_20"
+    },
+    {
+      "id": 21,
+      "key": "crimson_seer",
+      "name": "Crimsonseer",
+      "name_ru": "Багропровидец",
+      "planet": "martian_ruins",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_21"
+    },
+    {
+      "id": 22,
+      "key": "rift_martian",
+      "name": "Riftian",
+      "name_ru": "Разломарсианин",
+      "planet": "martian_ruins",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_22"
+    },
+    {
+      "id": 23,
+      "key": "ancient_sentinel",
+      "name": "Sentinel",
+      "name_ru": "Древнестраж",
+      "planet": "martian_ruins",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_23"
+    },
+    {
+      "id": 24,
+      "key": "psionic_larva",
+      "name": "Psilarva",
+      "name_ru": "Псиоличинка",
+      "planet": "martian_ruins",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_24"
+    },
+    {
+      "id": 25,
+      "key": "acid_slime",
+      "name": "Acidslime",
+      "name_ru": "Кислослизень",
+      "planet": "acid_swamps",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_25"
+    },
+    {
+      "id": 26,
+      "key": "bog_ooze",
+      "name": "Bogooze",
+      "name_ru": "Болотожижа",
+      "planet": "acid_swamps",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_26"
+    },
+    {
+      "id": 27,
+      "key": "rust_ooze",
+      "name": "Rustooze",
+      "name_ru": "Ржавожижа",
+      "planet": "acid_swamps",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_27"
+    },
+    {
+      "id": 28,
+      "key": "swamp_maw",
+      "name": "Swampmaw",
+      "name_ru": "Болотопасть",
+      "planet": "acid_swamps",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_28"
+    },
+    {
+      "id": 29,
+      "key": "hazmat_slime",
+      "name": "Chemislime",
+      "name_ru": "Химислизень",
+      "planet": "acid_swamps",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_29"
+    },
+    {
+      "id": 30,
+      "key": "berry_mutant",
+      "name": "Berrymutant",
+      "name_ru": "Ягомутант",
+      "planet": "acid_swamps",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_30"
+    },
+    {
+      "id": 31,
+      "key": "bog_hopper",
+      "name": "Boghopper",
+      "name_ru": "Болотопрыгун",
+      "planet": "acid_swamps",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_31"
+    },
+    {
+      "id": 32,
+      "key": "sulfur_cube",
+      "name": "Sulfurcube",
+      "name_ru": "Серокуб",
+      "planet": "acid_swamps",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_32"
+    },
+    {
+      "id": 33,
+      "key": "frog_alchemist",
+      "name": "Alchetoad",
+      "name_ru": "Алхиляга",
+      "planet": "acid_swamps",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_33"
+    },
+    {
+      "id": 34,
+      "key": "mutant_gel",
+      "name": "Mutagel",
+      "name_ru": "Мутагель",
+      "planet": "acid_swamps",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_34"
+    },
+    {
+      "id": 35,
+      "key": "toxic_abomination",
+      "name": "Toxomaly",
+      "name_ru": "Токсаномалия",
+      "planet": "acid_swamps",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_35"
+    },
+    {
+      "id": 36,
+      "key": "croak_king",
+      "name": "Croakking",
+      "name_ru": "Квакокороль",
+      "planet": "acid_swamps",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_36"
+    },
+    {
+      "id": 37,
+      "key": "frost_penguin",
+      "name": "Frostpenguin",
+      "name_ru": "Морозопингвин",
+      "planet": "ice_station",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_37"
+    },
+    {
+      "id": 38,
+      "key": "frost_sprite",
+      "name": "Frostling",
+      "name_ru": "Ледодух",
+      "planet": "ice_station",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_38"
+    },
+    {
+      "id": 39,
+      "key": "snowcap_pebble",
+      "name": "Snowshard",
+      "name_ru": "Снегоосколок",
+      "planet": "ice_station",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_39"
+    },
+    {
+      "id": 40,
+      "key": "polar_owl",
+      "name": "Polarowl",
+      "name_ru": "Полярносова",
+      "planet": "ice_station",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_40"
+    },
+    {
+      "id": 41,
+      "key": "snow_specter",
+      "name": "Snowgeist",
+      "name_ru": "Снегопризрак",
+      "planet": "ice_station",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_41"
+    },
+    {
+      "id": 42,
+      "key": "frost_panda",
+      "name": "Frostpanda",
+      "name_ru": "Морозопанда",
+      "planet": "ice_station",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_42"
+    },
+    {
+      "id": 43,
+      "key": "black_ice_shade",
+      "name": "Iceshade",
+      "name_ru": "Черноледотень",
+      "planet": "ice_station",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_43"
+    },
+    {
+      "id": 44,
+      "key": "ice_ogre",
+      "name": "Iceogre",
+      "name_ru": "Ледоогр",
+      "planet": "ice_station",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_44"
+    },
+    {
+      "id": 45,
+      "key": "frosthorn",
+      "name": "Frosthorn",
+      "name_ru": "Ледорог",
+      "planet": "ice_station",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_45"
+    },
+    {
+      "id": 46,
+      "key": "glacier_elemental",
+      "name": "Glaciental",
+      "name_ru": "Ледоэлементаль",
+      "planet": "ice_station",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_46"
+    },
+    {
+      "id": 47,
+      "key": "cryo_core",
+      "name": "Cryocore",
+      "name_ru": "Криоядро",
+      "planet": "ice_station",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_47"
+    },
+    {
+      "id": 48,
+      "key": "aurora_star",
+      "name": "Aurorastar",
+      "name_ru": "Авроразвезда",
+      "planet": "ice_station",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_48"
+    },
+    {
+      "id": 49,
+      "key": "prismarine_slime",
+      "name": "Prismaslime",
+      "name_ru": "Призмослизень",
+      "planet": "crystal_caves",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_49"
+    },
+    {
+      "id": 50,
+      "key": "twin_shard",
+      "name": "Twinshard",
+      "name_ru": "Двоескол",
+      "planet": "crystal_caves",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_50"
+    },
+    {
+      "id": 51,
+      "key": "citrine_chick",
+      "name": "Citrichick",
+      "name_ru": "Цитроптенец",
+      "planet": "crystal_caves",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_51"
+    },
+    {
+      "id": 52,
+      "key": "aquamarine_sprite",
+      "name": "Aquasprite",
+      "name_ru": "Аквадух",
+      "planet": "crystal_caves",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_52"
+    },
+    {
+      "id": 53,
+      "key": "amethyst_specter",
+      "name": "Amethgeist",
+      "name_ru": "Аметопризрак",
+      "planet": "crystal_caves",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_53"
+    },
+    {
+      "id": 54,
+      "key": "quartz_hound",
+      "name": "Quartzhound",
+      "name_ru": "Кварцегончая",
+      "planet": "crystal_caves",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_54"
+    },
+    {
+      "id": 55,
+      "key": "spectrum_shard",
+      "name": "Spectrashard",
+      "name_ru": "Спектроосколок",
+      "planet": "crystal_caves",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_55"
+    },
+    {
+      "id": 56,
+      "key": "diamond_sentinel",
+      "name": "Diamondguard",
+      "name_ru": "Алмазостраж",
+      "planet": "crystal_caves",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_56"
+    },
+    {
+      "id": 57,
+      "key": "prism_crown",
+      "name": "Prismcrown",
+      "name_ru": "Призмокорона",
+      "planet": "crystal_caves",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_57"
+    },
+    {
+      "id": 58,
+      "key": "cosmic_quartz",
+      "name": "Cosmoquartz",
+      "name_ru": "Космокварц",
+      "planet": "crystal_caves",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_58"
+    },
+    {
+      "id": 59,
+      "key": "geode_core",
+      "name": "Geodeheart",
+      "name_ru": "Жеодосердце",
+      "planet": "crystal_caves",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_59"
+    },
+    {
+      "id": 60,
+      "key": "golden_geode",
+      "name": "Goldgeode",
+      "name_ru": "Златожеода",
+      "planet": "crystal_caves",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_60"
+    },
+    {
+      "id": 61,
+      "key": "maintenance_blob",
+      "name": "Maintblob",
+      "name_ru": "Ремсгусток",
+      "planet": "derelict_ship",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_61"
+    },
+    {
+      "id": 62,
+      "key": "bronze_bot",
+      "name": "Bronzebot",
+      "name_ru": "Бронзобот",
+      "planet": "derelict_ship",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_62"
+    },
+    {
+      "id": 63,
+      "key": "service_terminal",
+      "name": "Serviterm",
+      "name_ru": "Сервотерминал",
+      "planet": "derelict_ship",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_63"
+    },
+    {
+      "id": 64,
+      "key": "cargo_drone",
+      "name": "Cargodrone",
+      "name_ru": "Грузодрон",
+      "planet": "derelict_ship",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_64"
+    },
+    {
+      "id": 65,
+      "key": "monitor_drone",
+      "name": "Monidrone",
+      "name_ru": "Монитородрон",
+      "planet": "derelict_ship",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_65"
+    },
+    {
+      "id": 66,
+      "key": "tv_unit",
+      "name": "Teleblock",
+      "name_ru": "Телеблок",
+      "planet": "derelict_ship",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_66"
+    },
+    {
+      "id": 67,
+      "key": "reactor_monitor",
+      "name": "Reactron",
+      "name_ru": "Реакторник",
+      "planet": "derelict_ship",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_67"
+    },
+    {
+      "id": 68,
+      "key": "magenta_drone",
+      "name": "Magentadrone",
+      "name_ru": "Пурпуродрон",
+      "planet": "derelict_ship",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_68"
+    },
+    {
+      "id": 69,
+      "key": "security_automaton",
+      "name": "Securiton",
+      "name_ru": "Охранавтомат",
+      "planet": "derelict_ship",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_69"
+    },
+    {
+      "id": 70,
+      "key": "armored_automaton",
+      "name": "Armator",
+      "name_ru": "Бронеавтомат",
+      "planet": "derelict_ship",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_70"
+    },
+    {
+      "id": 71,
+      "key": "golden_cyclops",
+      "name": "Goldcyclops",
+      "name_ru": "Златоциклоп",
+      "planet": "derelict_ship",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_71"
+    },
+    {
+      "id": 72,
+      "key": "berserker_chassis",
+      "name": "Berserker",
+      "name_ru": "Берсеркер",
+      "planet": "derelict_ship",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_72"
+    },
+    {
+      "id": 73,
+      "key": "spore_grub",
+      "name": "Sporegrub",
+      "name_ru": "Спороличинка",
+      "planet": "hive_planet",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_73"
+    },
+    {
+      "id": 74,
+      "key": "hive_worker",
+      "name": "Hiveworker",
+      "name_ru": "Ульераб",
+      "planet": "hive_planet",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_74"
+    },
+    {
+      "id": 75,
+      "key": "burrow_grub",
+      "name": "Burrower",
+      "name_ru": "Землерой",
+      "planet": "hive_planet",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_75"
+    },
+    {
+      "id": 76,
+      "key": "drone_cocoon",
+      "name": "Dronecocoon",
+      "name_ru": "Дронококон",
+      "planet": "hive_planet",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_76"
+    },
+    {
+      "id": 77,
+      "key": "ember_mantis",
+      "name": "Embermantis",
+      "name_ru": "Огнебогомол",
+      "planet": "hive_planet",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_77"
+    },
+    {
+      "id": 78,
+      "key": "nectar_mimic",
+      "name": "Nectarmimic",
+      "name_ru": "Нектармимик",
+      "planet": "hive_planet",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_78"
+    },
+    {
+      "id": 79,
+      "key": "hive_raptor",
+      "name": "Hiveraptor",
+      "name_ru": "Ульехищник",
+      "planet": "hive_planet",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_79"
+    },
+    {
+      "id": 80,
+      "key": "azure_beetle",
+      "name": "Azurebeetle",
+      "name_ru": "Лазурожук",
+      "planet": "hive_planet",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_80"
+    },
+    {
+      "id": 81,
+      "key": "royal_cell",
+      "name": "Royalcell",
+      "name_ru": "Королеячейка",
+      "planet": "hive_planet",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_81"
+    },
+    {
+      "id": 82,
+      "key": "chitin_oracle",
+      "name": "Chitinoracle",
+      "name_ru": "Хитиноракул",
+      "planet": "hive_planet",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_82"
+    },
+    {
+      "id": 83,
+      "key": "brood_sovereign",
+      "name": "Broodlord",
+      "name_ru": "Выводковладыка",
+      "planet": "hive_planet",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_83"
+    },
+    {
+      "id": 84,
+      "key": "amber_broodmother",
+      "name": "Broodmother",
+      "name_ru": "Янтароматерь",
+      "planet": "hive_planet",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_84"
+    },
+    {
+      "id": 85,
+      "key": "street_bot",
+      "name": "Streetbot",
+      "name_ru": "Уличнобот",
+      "planet": "neon_megacity",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_85"
+    },
+    {
+      "id": 86,
+      "key": "cyan_drone",
+      "name": "Cyandrone",
+      "name_ru": "Цианодрон",
+      "planet": "neon_megacity",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_86"
+    },
+    {
+      "id": 87,
+      "key": "pixel_duck",
+      "name": "Pixelduck",
+      "name_ru": "Пикселеутка",
+      "planet": "neon_megacity",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_87"
+    },
+    {
+      "id": 88,
+      "key": "orange_byte",
+      "name": "Orangebyte",
+      "name_ru": "Оранжебайт",
+      "planet": "neon_megacity",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_88"
+    },
+    {
+      "id": 89,
+      "key": "neon_visor",
+      "name": "Neonvisor",
+      "name_ru": "Неоновизор",
+      "planet": "neon_megacity",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_89"
+    },
+    {
+      "id": 90,
+      "key": "split_circuit",
+      "name": "Splitcircuit",
+      "name_ru": "Двоесхема",
+      "planet": "neon_megacity",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_90"
+    },
+    {
+      "id": 91,
+      "key": "red_glitch",
+      "name": "Redglitch",
+      "name_ru": "Красноглитч",
+      "planet": "neon_megacity",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_91"
+    },
+    {
+      "id": 92,
+      "key": "shadow_pixel",
+      "name": "Shadowpixel",
+      "name_ru": "Тенепиксель",
+      "planet": "neon_megacity",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_92"
+    },
+    {
+      "id": 93,
+      "key": "neon_totem",
+      "name": "Neontotem",
+      "name_ru": "Неонототем",
+      "planet": "neon_megacity",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_93"
+    },
+    {
+      "id": 94,
+      "key": "scarlet_mask",
+      "name": "Scarletmask",
+      "name_ru": "Аломаска",
+      "planet": "neon_megacity",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_94"
+    },
+    {
+      "id": 95,
+      "key": "synth_skull",
+      "name": "Synthskull",
+      "name_ru": "Синточереп",
+      "planet": "neon_megacity",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_95"
+    },
+    {
+      "id": 96,
+      "key": "hollow_mask",
+      "name": "Hollowmask",
+      "name_ru": "Пустомаска",
+      "planet": "neon_megacity",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_96"
+    },
+    {
+      "id": 97,
+      "key": "ancient_pebble",
+      "name": "Ancientshard",
+      "name_ru": "Древнеосколок",
+      "planet": "ancient_core",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_97"
+    },
+    {
+      "id": 98,
+      "key": "rune_skull",
+      "name": "Runeskull",
+      "name_ru": "Руночереп",
+      "planet": "ancient_core",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_98"
+    },
+    {
+      "id": 99,
+      "key": "stone_idol",
+      "name": "Stoneidol",
+      "name_ru": "Камнеидол",
+      "planet": "ancient_core",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_99"
+    },
+    {
+      "id": 100,
+      "key": "ash_watcher",
+      "name": "Ashwatcher",
+      "name_ru": "Пеплосмотр",
+      "planet": "ancient_core",
+      "rarity": "common",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_100"
+    },
+    {
+      "id": 101,
+      "key": "obsidian_seer",
+      "name": "Obsidianseer",
+      "name_ru": "Обсипровидец",
+      "planet": "ancient_core",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_101"
+    },
+    {
+      "id": 102,
+      "key": "ruin_acolyte",
+      "name": "Ruinacolyte",
+      "name_ru": "Руинопослушник",
+      "planet": "ancient_core",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_102"
+    },
+    {
+      "id": 103,
+      "key": "obsidian_mask",
+      "name": "Obsidianmask",
+      "name_ru": "Обсимаска",
+      "planet": "ancient_core",
+      "rarity": "rare",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_103"
+    },
+    {
+      "id": 104,
+      "key": "void_lynx",
+      "name": "Voidlynx",
+      "name_ru": "Пусторысь",
+      "planet": "ancient_core",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_104"
+    },
+    {
+      "id": 105,
+      "key": "pale_oracle",
+      "name": "Paleoracle",
+      "name_ru": "Бледноракул",
+      "planet": "ancient_core",
+      "rarity": "epic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_105"
+    },
+    {
+      "id": 106,
+      "key": "rift_bat",
+      "name": "Riftbat",
+      "name_ru": "Разломышь",
+      "planet": "ancient_core",
+      "rarity": "legendary",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_106"
+    },
+    {
+      "id": 107,
+      "key": "core_devourer",
+      "name": "Coredevourer",
+      "name_ru": "Ядроед",
+      "planet": "ancient_core",
+      "rarity": "mythic",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_107"
+    },
+    {
+      "id": 108,
+      "key": "core_keeper",
+      "name": "Corekeeper",
+      "name_ru": "Ядрохран",
+      "planet": "ancient_core",
+      "rarity": "secret",
+      "model": "assets/minecraft/bedrock/pets/pet.model",
+      "bedrock_texture": "texture_108"
+    }
+  ]
+}

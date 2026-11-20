@@ -1,0 +1,70 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "name": "Лунный аванпост",
+      "color": "blue",
+      "texturePath": "texture_1"
+    },
+    {
+      "id": 2,
+      "name": "Планета брейнротов",
+      "color": "rainbow",
+      "texturePath": "texture_2"
+    },
+    {
+      "id": 3,
+      "name": "Планета SCP",
+      "color": "red",
+      "texturePath": "texture_3"
+    },
+    {
+      "id": 4,
+      "name": "Кислотные болота",
+      "color": "lime",
+      "texturePath": "texture_4"
+    },
+    {
+      "id": 5,
+      "name": "Заброшенный корабль",
+      "color": "amber",
+      "texturePath": "texture_5"
+    },
+    {
+      "id": 6,
+      "name": "Ледяная станция",
+      "color": "ice",
+      "texturePath": "texture_6"
+    },
+    {
+      "id": 7,
+      "name": "Марсианские руины",
+      "color": "orange",
+      "texturePath": "texture_7"
+    },
+    {
+      "id": 8,
+      "name": "Супернова",
+      "color": "magenta",
+      "texturePath": "texture_8"
+    },
+    {
+      "id": 9,
+      "name": "Планета улья",
+      "color": "gold",
+      "texturePath": "texture_9"
+    }
+  ],
+  "models": {
+    "lazer": {
+      "path": "bedrock/lazer/lazer.model",
+      "sha256": "88460a6995e4b8e5e4702ff9fc593f37f09520d605141592126a6db0a7db80aa"
+    },
+    "portal": {
+      "path": "bedrock/portal/portal.model",
+      "sha256": "36398982cf2b19454ba09b93e169cc2a0d54a16ec17daeb5482775c8238d8b90"
+    }
+  },
+  "texturePath": "texture_<location ID>",
+  "default": "texture and model.png alias location 1"
+}

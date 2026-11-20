@@ -1,0 +1,11 @@
+{
+  "id": "belt_03",
+  "source": {
+    "name": "glowing-3d-armor",
+    "sourceEntry": "assets/minecraft/models/item/armor/copper/leggings.json"
+  },
+  "intendedBodyPart": "body",
+  "coordinateSystem": "Model source coordinates preserved by native Bedrock conversion; Java apparel uses 24-unit player basis.",
+  "clientTested": false,
+  "runtimeAttachmentConfigured": false
+}
