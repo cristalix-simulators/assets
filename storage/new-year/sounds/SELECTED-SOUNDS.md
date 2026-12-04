@@ -27,3 +27,45 @@
 Первый Notify выбран по порядку карточек на сайте. Старые ui_click.ogg и bells.ogg сохранены.
 - Notify: https://freesound.org/people/heyheytheree/sounds/871924/
 - Pop: https://freesound.org/people/heyheytheree/sounds/871926/
+
+## Ивенты (issue «звуки»), круг 1
+
+| Файл | Действие | Выбор на сайте |
+|---|---|---|
+| `nye/event_player_eliminated.ogg` | Игрок выбыл из ивента | Выбывший игрок · Аркадный game over |
+| `nye/snowball_hit.ogg` | Попадание по игроку снежком | Попадание снежком · Снег об бетон |
+| `nye/race_ring_pass.ogg` | Пролёт через кольцо в гонке | Пролёт в кольцо · Искры |
+| `nye/race_nitro.ogg` | Нитро: 100 мс, играть каждый тик, пока зажато | Нитро (тик) · Реактивное пламя — 100 мс |
+| `nye/gift_drop_success.ogg` | Удачный сброс подарка | Сброс подарка: удачно · Подтверждение |
+| `nye/gift_drop_fail.ogg` | Неудачный сброс подарка | Сброс подарка: неудачно · Глухой удар о землю |
+| `nye/artifact_obtain.ogg` | Получение артефакта | Получение артефакта · Открытие сокровища |
+
+Источники (все CC0):
+
+- `event_player_eliminated`: Freesound · Mountain_Man · CC0 · превью — https://freesound.org/people/Mountain_Man/sounds/382310/
+- `snowball_hit`: Freesound · Julien_Matthey · CC0 · превью — https://freesound.org/people/Julien_Matthey/sounds/167080/
+- `race_ring_pass`: Freesound · Qvantor · CC0 · превью — https://freesound.org/people/Qvantor/sounds/880771/
+- `race_nitro`: Kenney sci-fi-sounds · CC0 · thrusterFire_000 · вырезано 100 мс — https://kenney.nl/assets/sci-fi-sounds
+- `gift_drop_success`: Kenney interface-sounds · CC0 · confirmation_002 — https://kenney.nl/assets/interface-sounds
+- `gift_drop_fail`: Kenney impact-sounds · CC0 · impactSoft_heavy_002 — https://kenney.nl/assets/impact-sounds
+- `artifact_obtain`: Freesound · Qvantor · CC0 · превью — https://freesound.org/people/Qvantor/sounds/878615/
+
+## Ивенты (issue «звуки»), круг 1
+
+| Файл | Действие | Выбор на сайте |
+|---|---|---|
+| `nye/abuse_roll_money_x3.ogg` | Рулетка абузов: выпал x3 монеты | Рулетка: x3 монеты · Джекпот · 2.5 с |
+| `nye/abuse_roll_production_x2.ogg` | Рулетка абузов: выпал x2 производство | Рулетка: x2 производство · Игровой пауэрап · 1.1 с |
+| `nye/abuse_roll_sleigh_race.ogg` | Рулетка абузов: выпала Гонка на санях | Рулетка: Гонка на санях · Удар бубенцов · 0.9 с |
+| `nye/event_join.ogg` | Запись на ивент | Запись на ивент · Магическое сияние · 1.5 с |
+| `nye/event_end.ogg` | Окончание ивента | Окончание ивента · Фанфары трубы · 4.0 с |
+| `nye/zone_shrink.ogg` | Сужение зоны | Сужение зоны · Туманный горн · 3.0 с |
+
+Источники (все CC0):
+
+- `abuse_roll_money_x3`: Freesound · Qvantor · CC0 · превью · обрезано 2.9 → 2.5 с — https://freesound.org/people/Qvantor/sounds/878618/
+- `abuse_roll_production_x2`: Freesound · Jofae · CC0 · превью — https://freesound.org/people/Jofae/sounds/368651/
+- `abuse_roll_sleigh_race`: Freesound · Selector · CC0 · превью — https://freesound.org/people/Selector/sounds/369506/
+- `event_join`: Freesound · newagesoup · CC0 · превью · обрезано 3.9 → 1.5 с — https://freesound.org/people/newagesoup/sounds/351408/
+- `event_end`: Freesound · FunWithSound · CC0 · превью · обрезано 4.4 → 4.0 с — https://freesound.org/people/FunWithSound/sounds/456966/
+- `zone_shrink`: Freesound · tec_studio · CC0 · превью · обрезано 8.0 → 3.0 с — https://freesound.org/people/tec_studio/sounds/99630/
