@@ -370,5 +370,35 @@
     "sounds": [
       "nye/zone_shrink"
     ]
+  },
+  "nye.event_leave": {
+    "category": "master",
+    "sounds": [
+      "nye/event_leave"
+    ]
+  },
+  "nye.abuse_roll_snow_sumo": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_snow_sumo"
+    ]
+  },
+  "nye.abuse_roll_frost_hydra": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_frost_hydra"
+    ]
+  },
+  "nye.event_player_killed": {
+    "category": "master",
+    "sounds": [
+      "nye/event_player_killed"
+    ]
+  },
+  "nye.boss_hit": {
+    "category": "master",
+    "sounds": [
+      "nye/snowball_hit"
+    ]
   }
 }
