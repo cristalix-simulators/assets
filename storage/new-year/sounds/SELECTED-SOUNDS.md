@@ -69,3 +69,20 @@
 - `event_join`: Freesound · newagesoup · CC0 · превью · обрезано 3.9 → 1.5 с — https://freesound.org/people/newagesoup/sounds/351408/
 - `event_end`: Freesound · FunWithSound · CC0 · превью · обрезано 4.4 → 4.0 с — https://freesound.org/people/FunWithSound/sounds/456966/
 - `zone_shrink`: Freesound · tec_studio · CC0 · превью · обрезано 8.0 → 3.0 с — https://freesound.org/people/tec_studio/sounds/99630/
+
+## Ивенты (issue «звуки»), круг 3
+
+| Файл | Действие | Выбор на сайте |
+|---|---|---|
+| `nye/event_leave.ogg` | Отписка от ивента | Отписка от ивента · Магия исчезает · 1.5 с |
+| `nye/abuse_roll_snow_sumo.ogg` | Рулетка абузов: выпало Снежное сумо | Рулетка: Снежное сумо · Гонг · 2.5 с |
+| `nye/abuse_roll_frost_hydra.ogg` | Рулетка абузов: выпала Ледяная гидра | Рулетка: Ледяная гидра · Ледяное заклинание — заморозка · 2.3 с |
+| `nye/event_player_killed.ogg` | Убийство игрока | Убийство игрока · Гонг-сигнал · 1.5 с |
+| `nye/snowball_hit.ogg` (событие `nye.boss_hit`) | Попадание по боссу | A — как снежок по игроку · 0.85 с |
+
+Источники (все CC0):
+
+- `event_leave`: Freesound · Tetoszka · CC0 · превью · обрезано 2.2 → 1.5 с — https://freesound.org/people/Tetoszka/sounds/538013/
+- `abuse_roll_snow_sumo`: Freesound · BOSS%20MUSIC · CC0 · превью · обрезано 5.9 → 2.5 с — https://freesound.org/people/BOSS%20MUSIC/sounds/121800/
+- `abuse_roll_frost_hydra`: Freesound · Qvantor · CC0 · превью — https://freesound.org/people/Qvantor/sounds/880760/
+- `event_player_killed`: Freesound · Mateusz_Chenc · CC0 · превью · обрезано 32.7 → 1.5 с — https://freesound.org/people/Mateusz_Chenc/sounds/520998/

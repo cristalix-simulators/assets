@@ -187,5 +187,50 @@
     "source": "https://freesound.org/people/tec_studio/sounds/99630/",
     "license_note": "Freesound · tec_studio · CC0 · превью · обрезано 8.0 → 3.0 с",
     "sha256": "2dc3f395a2219478dc9918a2216a07713a872665e432cd4d37001576fac9cc3d"
+  },
+  {
+    "id": "minecraft:nye.event_leave",
+    "file": "nye/event_leave.ogg",
+    "purpose": "Отписка от ивента",
+    "selection": "Отписка от ивента · Магия исчезает · 1.5 с",
+    "source": "https://freesound.org/people/Tetoszka/sounds/538013/",
+    "license_note": "Freesound · Tetoszka · CC0 · превью · обрезано 2.2 → 1.5 с",
+    "sha256": "193aa6febdf41ce481f18065ad519f205b9f8016e9aca5fd6d48c53beb5c89da"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_snow_sumo",
+    "file": "nye/abuse_roll_snow_sumo.ogg",
+    "purpose": "Рулетка абузов: выпало Снежное сумо",
+    "selection": "Рулетка: Снежное сумо · Гонг · 2.5 с",
+    "source": "https://freesound.org/people/BOSS%20MUSIC/sounds/121800/",
+    "license_note": "Freesound · BOSS%20MUSIC · CC0 · превью · обрезано 5.9 → 2.5 с",
+    "sha256": "fdd27ef033ebbd1f7bc0769f61af8bd39696dae0f4669553941348b853480363"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_frost_hydra",
+    "file": "nye/abuse_roll_frost_hydra.ogg",
+    "purpose": "Рулетка абузов: выпала Ледяная гидра",
+    "selection": "Рулетка: Ледяная гидра · Ледяное заклинание — заморозка · 2.3 с",
+    "source": "https://freesound.org/people/Qvantor/sounds/880760/",
+    "license_note": "Freesound · Qvantor · CC0 · превью",
+    "sha256": "545cd3f4c58a14e27ff8a0d1e8e5a5ae48a462b04d5864d957d733741cbb2016"
+  },
+  {
+    "id": "minecraft:nye.event_player_killed",
+    "file": "nye/event_player_killed.ogg",
+    "purpose": "Убийство игрока",
+    "selection": "Убийство игрока · Гонг-сигнал · 1.5 с",
+    "source": "https://freesound.org/people/Mateusz_Chenc/sounds/520998/",
+    "license_note": "Freesound · Mateusz_Chenc · CC0 · превью · обрезано 32.7 → 1.5 с",
+    "sha256": "9521d69a7c8f48fd96b6b0867d788fb916a325194a9d1b3951626ea0d747d63e"
+  },
+  {
+    "id": "minecraft:nye.boss_hit",
+    "file": "nye/snowball_hit.ogg",
+    "purpose": "Попадание по боссу (тот же звук, что снежок по игроку)",
+    "selection": "Попадание по боссу · A — как снежок по игроку · 0.85 с",
+    "source": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "license_note": "Freesound · Julien_Matthey · CC0 · превью",
+    "sha256": "f1c845d28e89ffb0626d9623f0a49f936c99bd24084d92b867876439585f4ae2"
   }
 ]
