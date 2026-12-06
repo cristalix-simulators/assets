@@ -1,7 +1,0 @@
-{
-  "credit": "Flat item model for the NYE wood resource: LOG is a block item, so a texture-only CIT rule is ignored",
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "./wood"
-  }
-}

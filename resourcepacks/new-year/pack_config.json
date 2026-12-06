@@ -7,7 +7,6 @@
   },
   "exact_types": {
     "paper": "PAPER",
-    "wood": "LOG",
     "wrapping_paper_common": "PAPER",
     "wrapping_paper_rare": "PAPER",
     "wrapping_paper_epic": "PAPER",
