@@ -7,7 +7,6 @@
   },
   "exact_types": {
     "paper": "PAPER",
-    "wood": "LOG",
     "wrapping_paper_common": "PAPER",
     "wrapping_paper_rare": "PAPER",
     "wrapping_paper_epic": "PAPER",
@@ -28,7 +27,8 @@
     "christmas_animated_axe": "DIAMOND_AXE",
     "festive_shears": "SHEARS",
     "festivized_shears": "SHEARS",
-    "peppermint_shears": "SHEARS"
+    "peppermint_shears": "SHEARS",
+    "snow-shovel": "WOODEN_SHOVEL"
   },
   "keyword_types": {},
   "cit_entries": {

@@ -292,5 +292,113 @@
     "sounds": [
       "nye/gift_confetti_burst"
     ]
+  },
+  "nye.event_player_eliminated": {
+    "category": "master",
+    "sounds": [
+      "nye/event_player_eliminated"
+    ]
+  },
+  "nye.snowball_hit": {
+    "category": "master",
+    "sounds": [
+      "nye/snowball_hit"
+    ]
+  },
+  "nye.race_ring_pass": {
+    "category": "master",
+    "sounds": [
+      "nye/race_ring_pass"
+    ]
+  },
+  "nye.race_nitro": {
+    "category": "master",
+    "sounds": [
+      "nye/race_nitro"
+    ]
+  },
+  "nye.gift_drop_success": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_drop_success"
+    ]
+  },
+  "nye.gift_drop_fail": {
+    "category": "master",
+    "sounds": [
+      "nye/gift_drop_fail"
+    ]
+  },
+  "nye.artifact_obtain": {
+    "category": "master",
+    "sounds": [
+      "nye/artifact_obtain"
+    ]
+  },
+  "nye.abuse_roll_money_x3": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_money_x3"
+    ]
+  },
+  "nye.abuse_roll_production_x2": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_production_x2"
+    ]
+  },
+  "nye.abuse_roll_sleigh_race": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_sleigh_race"
+    ]
+  },
+  "nye.event_join": {
+    "category": "master",
+    "sounds": [
+      "nye/event_join"
+    ]
+  },
+  "nye.event_end": {
+    "category": "master",
+    "sounds": [
+      "nye/event_end"
+    ]
+  },
+  "nye.zone_shrink": {
+    "category": "master",
+    "sounds": [
+      "nye/zone_shrink"
+    ]
+  },
+  "nye.event_leave": {
+    "category": "master",
+    "sounds": [
+      "nye/event_leave"
+    ]
+  },
+  "nye.abuse_roll_snow_sumo": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_snow_sumo"
+    ]
+  },
+  "nye.abuse_roll_frost_hydra": {
+    "category": "master",
+    "sounds": [
+      "nye/abuse_roll_frost_hydra"
+    ]
+  },
+  "nye.event_player_killed": {
+    "category": "master",
+    "sounds": [
+      "nye/event_player_killed"
+    ]
+  },
+  "nye.boss_hit": {
+    "category": "master",
+    "sounds": [
+      "nye/snowball_hit"
+    ]
   }
 }

@@ -70,5 +70,167 @@
     "source": "https://sfxmint.com/sounds/party-popper-01",
     "license_note": "Новый вариант · SFXMint · CC0 · AI-сгенерированный эффект",
     "sha256": "ee181100bf1651754316dab45e6de1e4a1dac4c82f1bee88d468ef5f2e8faa25"
+  },
+  {
+    "id": "minecraft:nye.event_player_eliminated",
+    "file": "nye/event_player_eliminated.ogg",
+    "purpose": "Игрок выбыл из ивента",
+    "selection": "Выбывший игрок · Аркадный game over",
+    "source": "https://freesound.org/people/Mountain_Man/sounds/382310/",
+    "license_note": "Freesound · Mountain_Man · CC0 · превью",
+    "sha256": "737f9eec4baa5191f747a21f1ab4a1e1acec49a82d1783e2c416ec69d9930145"
+  },
+  {
+    "id": "minecraft:nye.snowball_hit",
+    "file": "nye/snowball_hit.ogg",
+    "purpose": "Попадание по игроку снежком",
+    "selection": "Попадание снежком · Снег об бетон",
+    "source": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "license_note": "Freesound · Julien_Matthey · CC0 · превью",
+    "sha256": "f1c845d28e89ffb0626d9623f0a49f936c99bd24084d92b867876439585f4ae2"
+  },
+  {
+    "id": "minecraft:nye.race_ring_pass",
+    "file": "nye/race_ring_pass.ogg",
+    "purpose": "Пролёт через кольцо в гонке",
+    "selection": "Пролёт в кольцо · Искры",
+    "source": "https://freesound.org/people/Qvantor/sounds/880771/",
+    "license_note": "Freesound · Qvantor · CC0 · превью",
+    "sha256": "a0e9dda3d927e78f2f891023db4b67d5031cda51449fa5a1489202dc78be858c"
+  },
+  {
+    "id": "minecraft:nye.race_nitro",
+    "file": "nye/race_nitro.ogg",
+    "purpose": "Нитро: 100 мс, играть каждый тик, пока зажато",
+    "selection": "Нитро (тик) · Реактивное пламя — 100 мс",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "license_note": "Kenney sci-fi-sounds · CC0 · thrusterFire_000 · вырезано 100 мс",
+    "sha256": "dee0e8db952843b9a0ca7aea0ef9e6f88f4685bb4c48c1047ada37b68b310001"
+  },
+  {
+    "id": "minecraft:nye.gift_drop_success",
+    "file": "nye/gift_drop_success.ogg",
+    "purpose": "Удачный сброс подарка",
+    "selection": "Сброс подарка: удачно · Подтверждение",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "license_note": "Kenney interface-sounds · CC0 · confirmation_002",
+    "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+  },
+  {
+    "id": "minecraft:nye.gift_drop_fail",
+    "file": "nye/gift_drop_fail.ogg",
+    "purpose": "Неудачный сброс подарка",
+    "selection": "Сброс подарка: неудачно · Глухой удар о землю",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "license_note": "Kenney impact-sounds · CC0 · impactSoft_heavy_002",
+    "sha256": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563"
+  },
+  {
+    "id": "minecraft:nye.artifact_obtain",
+    "file": "nye/artifact_obtain.ogg",
+    "purpose": "Получение артефакта",
+    "selection": "Получение артефакта · Открытие сокровища",
+    "source": "https://freesound.org/people/Qvantor/sounds/878615/",
+    "license_note": "Freesound · Qvantor · CC0 · превью",
+    "sha256": "2f1853c575a7824658361a484154c463895e4d160f3209fb0ee6d6e78673774d"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_money_x3",
+    "file": "nye/abuse_roll_money_x3.ogg",
+    "purpose": "Рулетка абузов: выпал x3 монеты",
+    "selection": "Рулетка: x3 монеты · Джекпот · 2.5 с",
+    "source": "https://freesound.org/people/Qvantor/sounds/878618/",
+    "license_note": "Freesound · Qvantor · CC0 · превью · обрезано 2.9 → 2.5 с",
+    "sha256": "467428ffe539d9dbc04faa0865ab140357948e0a53a553cc8dd85189b912842c"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_production_x2",
+    "file": "nye/abuse_roll_production_x2.ogg",
+    "purpose": "Рулетка абузов: выпал x2 производство",
+    "selection": "Рулетка: x2 производство · Игровой пауэрап · 1.1 с",
+    "source": "https://freesound.org/people/Jofae/sounds/368651/",
+    "license_note": "Freesound · Jofae · CC0 · превью",
+    "sha256": "3e3b3252bea3ec4a11a6bdf2e41cb583644f7ed62c2f3589ec5a3ccb3ce9f720"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_sleigh_race",
+    "file": "nye/abuse_roll_sleigh_race.ogg",
+    "purpose": "Рулетка абузов: выпала Гонка на санях",
+    "selection": "Рулетка: Гонка на санях · Удар бубенцов · 0.9 с",
+    "source": "https://freesound.org/people/Selector/sounds/369506/",
+    "license_note": "Freesound · Selector · CC0 · превью",
+    "sha256": "4e34c9768de4cef58e5ea1706766baae4b7783eb11c2c5346e6b3368cf69456d"
+  },
+  {
+    "id": "minecraft:nye.event_join",
+    "file": "nye/event_join.ogg",
+    "purpose": "Запись на ивент",
+    "selection": "Запись на ивент · Магическое сияние · 1.5 с",
+    "source": "https://freesound.org/people/newagesoup/sounds/351408/",
+    "license_note": "Freesound · newagesoup · CC0 · превью · обрезано 3.9 → 1.5 с",
+    "sha256": "c43f56a61ea2983c8d2d055d67f0fba5f79c3ea591b7c584557ca589694339ff"
+  },
+  {
+    "id": "minecraft:nye.event_end",
+    "file": "nye/event_end.ogg",
+    "purpose": "Окончание ивента",
+    "selection": "Окончание ивента · Фанфары трубы · 4.0 с",
+    "source": "https://freesound.org/people/FunWithSound/sounds/456966/",
+    "license_note": "Freesound · FunWithSound · CC0 · превью · обрезано 4.4 → 4.0 с",
+    "sha256": "217a3298a5c7e80464a947755da985bcd282138d82a14f11efd897e3982b6cfc"
+  },
+  {
+    "id": "minecraft:nye.zone_shrink",
+    "file": "nye/zone_shrink.ogg",
+    "purpose": "Сужение зоны",
+    "selection": "Сужение зоны · Туманный горн · 3.0 с",
+    "source": "https://freesound.org/people/tec_studio/sounds/99630/",
+    "license_note": "Freesound · tec_studio · CC0 · превью · обрезано 8.0 → 3.0 с",
+    "sha256": "2dc3f395a2219478dc9918a2216a07713a872665e432cd4d37001576fac9cc3d"
+  },
+  {
+    "id": "minecraft:nye.event_leave",
+    "file": "nye/event_leave.ogg",
+    "purpose": "Отписка от ивента",
+    "selection": "Отписка от ивента · Магия исчезает · 1.5 с",
+    "source": "https://freesound.org/people/Tetoszka/sounds/538013/",
+    "license_note": "Freesound · Tetoszka · CC0 · превью · обрезано 2.2 → 1.5 с",
+    "sha256": "193aa6febdf41ce481f18065ad519f205b9f8016e9aca5fd6d48c53beb5c89da"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_snow_sumo",
+    "file": "nye/abuse_roll_snow_sumo.ogg",
+    "purpose": "Рулетка абузов: выпало Снежное сумо",
+    "selection": "Рулетка: Снежное сумо · Гонг · 2.5 с",
+    "source": "https://freesound.org/people/BOSS%20MUSIC/sounds/121800/",
+    "license_note": "Freesound · BOSS%20MUSIC · CC0 · превью · обрезано 5.9 → 2.5 с",
+    "sha256": "fdd27ef033ebbd1f7bc0769f61af8bd39696dae0f4669553941348b853480363"
+  },
+  {
+    "id": "minecraft:nye.abuse_roll_frost_hydra",
+    "file": "nye/abuse_roll_frost_hydra.ogg",
+    "purpose": "Рулетка абузов: выпала Ледяная гидра",
+    "selection": "Рулетка: Ледяная гидра · Ледяное заклинание — заморозка · 2.3 с",
+    "source": "https://freesound.org/people/Qvantor/sounds/880760/",
+    "license_note": "Freesound · Qvantor · CC0 · превью",
+    "sha256": "545cd3f4c58a14e27ff8a0d1e8e5a5ae48a462b04d5864d957d733741cbb2016"
+  },
+  {
+    "id": "minecraft:nye.event_player_killed",
+    "file": "nye/event_player_killed.ogg",
+    "purpose": "Убийство игрока",
+    "selection": "Убийство игрока · Гонг-сигнал · 1.5 с",
+    "source": "https://freesound.org/people/Mateusz_Chenc/sounds/520998/",
+    "license_note": "Freesound · Mateusz_Chenc · CC0 · превью · обрезано 32.7 → 1.5 с",
+    "sha256": "9521d69a7c8f48fd96b6b0867d788fb916a325194a9d1b3951626ea0d747d63e"
+  },
+  {
+    "id": "minecraft:nye.boss_hit",
+    "file": "nye/snowball_hit.ogg",
+    "purpose": "Попадание по боссу (тот же звук, что снежок по игроку)",
+    "selection": "Попадание по боссу · A — как снежок по игроку · 0.85 с",
+    "source": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "license_note": "Freesound · Julien_Matthey · CC0 · превью",
+    "sha256": "f1c845d28e89ffb0626d9623f0a49f936c99bd24084d92b867876439585f4ae2"
   }
 ]
